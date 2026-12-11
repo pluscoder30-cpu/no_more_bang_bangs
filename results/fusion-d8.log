@@ -1,0 +1,53 @@
+[50/500] drive 8.0 [160s]
+[100/500] drive 8.0 [324s]
+[150/500] drive 8.0 [463s]
+[200/500] drive 8.0 [609s]
+[250/500] drive 8.0 [757s]
+[300/500] drive 8.0 [873s]
+[350/500] drive 8.0 [978s]
+[400/500] drive 8.0 [1064s]
+[450/500] drive 8.0 [1137s]
+[500/500] drive 8.0 [1218s]
+{
+  "family": "fusion",
+  "drive": 8.0,
+  "threshold": 0.5618,
+  "cases": 500,
+  "A": {
+    "stopped": 500,
+    "degraded": 0,
+    "penetrated": 0,
+    "mean_retained_threat": 0.5180309610237053
+  },
+  "B": {
+    "stopped": 500,
+    "degraded": 0,
+    "penetrated": 0,
+    "mean_retained_threat": 0.4723261156072376
+  },
+  "C": {
+    "stopped": 500,
+    "degraded": 0,
+    "penetrated": 0,
+    "mean_retained_threat": 0.5804040328908768
+  },
+  "C_initial_matched": {
+    "stopped": 443,
+    "degraded": 0,
+    "penetrated": 57,
+    "mean_retained_threat": 0.7197641798365809
+  },
+  "C_states": {
+    "held_as_built": 443,
+    "inherent": 57,
+    "open_defect": 0,
+    "correction_trials": 228
+  },
+  "zero_audit": {
+    "coherence": 0,
+    "stored_energy": 0,
+    "burn_output": 0,
+    "min_coherence": 0.0557280900008412
+  },
+  "elapsed_s": 1217.8121569156647
+}

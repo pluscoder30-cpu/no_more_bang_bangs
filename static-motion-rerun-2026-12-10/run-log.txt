@@ -1,0 +1,77 @@
+=== run_firearms_standards 2026-12-10T23:14:49+00:00 ===
+A destructive_interference done [17s]
+A dynamic_equilibrium done [40s]
+A pressure_equilibrium done [57s]
+A wave_field_nodes done [72s]
+B done [90s]
+C done: held 500, inherent 0, open 0, trials 0 [110s]
+{
+  "coherence": 0,
+  "velocity": 0,
+  "threat": 0,
+  "min_coherence": 0.0557280900008412,
+  "elapsed_s": 110.49336433410645,
+  "C_states": {
+    "held_as_built": 500,
+    "inherent": 0,
+    "open_defect": 0,
+    "correction_trials": 0
+  }
+}
+EXIT firearms 0
+=== run_artillery 2026-12-10T23:16:42+00:00 ===
+A destructive_interference done [12s]
+A dynamic_equilibrium done [25s]
+A pressure_equilibrium done [32s]
+A wave_field_nodes done [39s]
+B done [52s]
+C done: held 199, inherent 0, open 0, trials 0 [66s]
+{
+  "coherence": 0,
+  "velocity": 0,
+  "threat": 0,
+  "min_coherence": 0.0557280900008412,
+  "elapsed_s": 65.6749198436737,
+  "cases": 199,
+  "C_states": {
+    "held_as_built": 199,
+    "inherent": 0,
+    "open_defect": 0,
+    "correction_trials": 0
+  }
+}
+EXIT artillery 0
+=== run_aegis_batteries 2026-12-10T23:17:51+00:00 ===
+iter A collapsed (husk band) PASS 
+iter B collapsed (husk band) PASS 
+iter C collapsed (husk band) PASS HELD AS BUILT
+sparc A collapsed (husk band) PASS 
+sparc B collapsed (husk band) PASS 
+sparc C collapsed (husk band) PASS HELD AS BUILT
+nif A collapsed (husk band) PASS 
+nif B collapsed (husk band) PASS 
+nif C collapsed (husk band) PASS INHERENT
+{
+  "coherence": 0,
+  "stored_energy": 0,
+  "burn_output": 0,
+  "min_coherence": 0.0557280900008412,
+  "elapsed_s": 18.099055290222168,
+  "note": "zero audit covers only the fresh baseline runs in this script; the catalogue re-grade reads the combination test's registers, whose own audit stands in its report (0 zeros)."
+}
+EXIT aegis 0
+=== aggregate 2026-12-10T23:18:10+00:00 ===
+{
+  "firearms_B_vs_combination_test": true,
+  "firearms_C_vs_combination_test": true,
+  "firearms_A_vs_standing_record": true,
+  "artillery_B_vs_coverage_extension": true,
+  "artillery_C_vs_coverage_extension": true,
+  "aegis_B05_A_pass_vs_house_record": true,
+  "aegis_B01_A_pass_vs_house_record": true,
+  "aegis_B01_baselines_A_pass": true,
+  "envelopes_vs_stillpoint_suite": true
+}
+flaw: {'B': 500, 'C': 500}
+artillery B/C: {'stopped': 199, 'degraded': 0, 'penetrated': 0} {'stopped': 0, 'degraded': 199, 'penetrated': 0}
+EXIT aggregate 0

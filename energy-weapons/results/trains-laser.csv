@@ -1,0 +1,11 @@
+train_id,weapon_class,kind,anchor_id,config,packets,pkt_stopped,pkt_degraded,pkt_penetrated,verdict,retained_agg,worst_packet_retained,pkt_held,pkt_inherent,pkt_open,correction_trials
+LASN01-ACC6,laser,accumulation /6,LASN01,B,6,6,0,0,stopped,0.0032245292877696717,0.0032245292877696712,,,,
+LASN01-ACC6,laser,accumulation /6,LASN01,C,6,6,0,0,stopped,0.013605529124334173,0.013605529124334173,6,0,0,0
+LASN01-ACC24,laser,accumulation /24,LASN01,B,24,24,0,0,stopped,0.003365173813367882,0.003365173813367882,,,,
+LASN01-ACC24,laser,accumulation /24,LASN01,C,24,24,0,0,stopped,0.010960404389240086,0.010960404389240088,24,0,0,0
+LASN03-ACC6,laser,accumulation /6,LASN03,B,6,6,0,0,stopped,0.0031347434055606703,0.0031347434055606703,,,,
+LASN03-ACC6,laser,accumulation /6,LASN03,C,6,6,0,0,stopped,0.029652484509897114,0.029652484509897117,6,0,0,0
+LASN03-ACC24,laser,accumulation /24,LASN03,B,24,24,0,0,stopped,0.00324687556726202,0.00324687556726202,,,,
+LASN03-ACC24,laser,accumulation /24,LASN03,C,24,24,0,0,stopped,0.013033222439594783,0.013033222439594785,24,0,0,0
+LASN02-JIT6,laser,jitter (sigma 10 deg),LASN02,B,6,6,0,0,stopped,0.0031596733147904866,0.0031614067122598018,,,,
+LASN02-JIT6,laser,jitter (sigma 10 deg),LASN02,C,6,6,0,0,stopped,0.015792092008387215,0.015806519212013103,6,0,0,0

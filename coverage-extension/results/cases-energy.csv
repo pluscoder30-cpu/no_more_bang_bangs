@@ -1,0 +1,121 @@
+case_id,case_kind,name,threat_class,source,n_m3,t_kev,tau_e_s,volume_m3,duration_s,c0,w0_j,ref_yield_j,extra
+FISN01,named,Sub-kt primary class (~0.2 kt),fission,published reference ranges,3e+28,3,1e-06,8e-05,1e-05,0.983871,3.4607e+09,8.368e+11,
+FISN02,named,Tactical primary class (~1 kt),fission,published reference ranges,4e+28,4,8e-07,0.0001,8e-06,0.98855,7.69045e+09,4.184e+12,
+FISN03,named,Gun-type U class (~15 kt),fission,published reference ranges,5e+28,5,1e-06,0.0002,1e-05,0.994071,2.40326e+10,6.276e+13,
+FISN04,named,Implosion Pu class (~21 kt),fission,published reference ranges,8e+28,8,5e-07,0.00015,5e-06,0.995356,4.61427e+10,8.7864e+13,
+FISN05,named,Boosted primary class (~50 kt),fission,published reference ranges,1e+29,10,4e-07,0.0002,4e-06,0.996278,9.61306e+10,2.092e+14,
+FISN06,named,Large primary class (~100 kt),fission,published reference ranges,1.2e+29,10,6e-07,0.0003,6e-06,0.997925,1.73035e+11,4.184e+14,
+FISV001,variant,fission variant 001 (seed 528 sweep),fission,reference-parameter sweep,3.63534e+28,8.25545,1.4831e-06,0.000260735,1.4831e-05,0.996653,3.76112e+10,1.67971e+14,
+FISV002,variant,fission variant 002 (seed 528 sweep),fission,reference-parameter sweep,1.06596e+29,5.59232,3.33675e-07,5.84902e-05,3.33675e-06,0.992571,1.67589e+10,3.72105e+12,
+FISV003,variant,fission variant 003 (seed 528 sweep),fission,reference-parameter sweep,5.83179e+28,5.88896,8.97256e-07,0.00026652,8.97256e-06,0.995179,4.39948e+10,4.60039e+11,
+FISV004,variant,fission variant 004 (seed 528 sweep),fission,reference-parameter sweep,2.6796e+28,3.27608,9.02168e-07,5.02511e-05,9.02168e-06,0.981751,2.12032e+09,7.34906e+13,
+FISV005,variant,fission variant 005 (seed 528 sweep),fission,reference-parameter sweep,7.64136e+28,6.01834,4.31832e-07,0.000106764,4.31832e-06,0.992559,2.35996e+10,3.85358e+13,
+FISV006,variant,fission variant 006 (seed 528 sweep),fission,reference-parameter sweep,1.26284e+29,9.75259,7.09453e-07,6.891e-05,7.09453e-06,0.998289,4.07927e+10,2.7662e+13,
+FISV007,variant,fission variant 007 (seed 528 sweep),fission,reference-parameter sweep,3.79193e+28,3.95258,1.28773e-06,8.695e-05,1.28773e-05,0.992347,6.26387e+09,1.1298e+13,
+FISV008,variant,fission variant 008 (seed 528 sweep),fission,reference-parameter sweep,2.64011e+28,8.20338,9.34837e-07,5.52795e-05,9.34837e-06,0.9927,5.75454e+09,1.3408e+13,
+FISV009,variant,fission variant 009 (seed 528 sweep),fission,reference-parameter sweep,2.77376e+28,4.44016,6.2431e-07,0.000470297,6.2431e-06,0.981224,2.78402e+10,9.61565e+11,
+FISV010,variant,fission variant 010 (seed 528 sweep),fission,reference-parameter sweep,1.1712e+29,4.53393,6.79758e-07,6.50041e-05,6.79758e-06,0.995879,1.65913e+10,1.08614e+13,
+FISV011,variant,fission variant 011 (seed 528 sweep),fission,reference-parameter sweep,2.67285e+28,9.7267,3.1016e-07,5.32735e-05,3.1016e-06,0.982065,6.65707e+09,1.27714e+12,
+FISV012,variant,fission variant 012 (seed 528 sweep),fission,reference-parameter sweep,3.44439e+28,8.88461,4.09422e-07,0.000183367,4.09422e-06,0.988308,2.69714e+10,1.13892e+13,
+FISV013,variant,fission variant 013 (seed 528 sweep),fission,reference-parameter sweep,1.08541e+29,5.04997,4.67898e-07,7.37069e-05,4.67898e-06,0.994219,1.94188e+10,1.56276e+12,
+FISV014,variant,fission variant 014 (seed 528 sweep),fission,reference-parameter sweep,2.6489e+28,9.39784,5.08871e-07,5.36692e-05,5.08871e-06,0.988433,6.4217e+09,3.77213e+12,
+FISV015,variant,fission variant 015 (seed 528 sweep),fission,reference-parameter sweep,3.26922e+28,9.41774,4.50762e-07,0.000206031,4.50762e-06,0.989421,3.04899e+10,1.92624e+12,
+FISV016,variant,fission variant 016 (seed 528 sweep),fission,reference-parameter sweep,1.44657e+29,6.34838,3.08101e-07,0.000391977,3.08101e-06,0.994754,1.73019e+11,8.01401e+12,
+FISV017,variant,fission variant 017 (seed 528 sweep),fission,reference-parameter sweep,3.61096e+28,4.62171,9.65796e-07,0.000190397,9.65796e-06,0.990864,1.52727e+10,1.18633e+14,
+FISV018,variant,fission variant 018 (seed 528 sweep),fission,reference-parameter sweep,5.1538e+28,5.66436,3.3037e-07,6.27354e-05,3.3037e-06,0.984916,8.80285e+09,1.2684e+14,
+FISV019,variant,fission variant 019 (seed 528 sweep),fission,reference-parameter sweep,1.23866e+29,4.47721,1.11751e-06,7.41607e-05,1.11751e-05,0.997591,1.97682e+10,6.5407e+13,
+FISV020,variant,fission variant 020 (seed 528 sweep),fission,reference-parameter sweep,2.1478e+28,3.23273,1.24834e-06,0.000229578,1.24834e-05,0.983273,7.66169e+09,2.31709e+14,
+FISV021,variant,fission variant 021 (seed 528 sweep),fission,reference-parameter sweep,4.21834e+28,6.9472,3.2835e-07,0.000481532,3.2835e-06,0.984883,6.7828e+10,2.44701e+13,
+FISV022,variant,fission variant 022 (seed 528 sweep),fission,reference-parameter sweep,1.20268e+29,8.90888,4.24426e-07,0.000271735,4.24426e-06,0.996723,1.39943e+11,2.05925e+14,
+FISV023,variant,fission variant 023 (seed 528 sweep),fission,reference-parameter sweep,1.41689e+29,3.05012,6.57365e-07,0.000199094,6.57365e-06,0.994775,4.13564e+10,9.17604e+12,
+FISV024,variant,fission variant 024 (seed 528 sweep),fission,reference-parameter sweep,2.91178e+28,6.55503,1.16863e-06,0.000143563,1.16863e-05,0.993364,1.31706e+10,8.96992e+13,
+FISV025,variant,fission variant 025 (seed 528 sweep),fission,reference-parameter sweep,4.07038e+28,7.05976,5.12098e-07,6.35367e-05,5.12098e-06,0.99001,8.77569e+09,2.25445e+12,
+FISV026,variant,fission variant 026 (seed 528 sweep),fission,reference-parameter sweep,3.72687e+28,3.44148,6.73845e-07,0.000321119,6.73845e-06,0.983227,1.97964e+10,6.69047e+12,
+FISV027,variant,fission variant 027 (seed 528 sweep),fission,reference-parameter sweep,1.46201e+29,6.68271,6.95342e-07,0.000153527,6.95342e-06,0.997802,7.2097e+10,7.84182e+12,
+FISV028,variant,fission variant 028 (seed 528 sweep),fission,reference-parameter sweep,1.44279e+29,5.95257,5.38356e-07,6.65371e-05,5.38356e-06,0.996777,2.74666e+10,5.74503e+12,
+FISV029,variant,fission variant 029 (seed 528 sweep),fission,reference-parameter sweep,4.27643e+28,4.66139,6.47175e-07,0.000279507,6.47175e-06,0.988637,2.67806e+10,7.27485e+11,
+FISV030,variant,fission variant 030 (seed 528 sweep),fission,reference-parameter sweep,9.90762e+28,3.92345,4.05228e-07,0.000115589,4.05228e-06,0.990655,2.15967e+10,3.73843e+12,
+FISV031,variant,fission variant 031 (seed 528 sweep),fission,reference-parameter sweep,2.34366e+28,7.41433,6.5908e-07,0.000420782,6.5908e-06,0.987237,3.51444e+10,4.6125e+13,
+FISV032,variant,fission variant 032 (seed 528 sweep),fission,reference-parameter sweep,2.72834e+28,6.93152,1.11305e-06,5.15821e-05,1.11305e-05,0.992974,4.68875e+09,1.54877e+14,
+FISV033,variant,fission variant 033 (seed 528 sweep),fission,reference-parameter sweep,4.57179e+28,8.21489,1.49876e-06,8.60999e-05,1.49876e-05,0.997349,1.55426e+10,2.18445e+14,
+FISV034,variant,fission variant 034 (seed 528 sweep),fission,reference-parameter sweep,1.40068e+29,9.82005,8.79745e-07,0.000213429,8.79745e-06,0.998763,1.41103e+11,1.15635e+13,
+BMBN01,named,"15 kt fission weapon, whole",bomb_one_case,published reference ranges,6e+28,6,1.2e-06,0.0005,1.2e-05,0.996552,8.65175e+10,6.276e+13,
+BMBN02,named,"100 kt two-stage weapon, whole",bomb_one_case,published reference ranges,3e+29,10,1.5e-06,0.002,1.5e-05,0.999667,2.88392e+12,4.184e+14,
+BMBN03,named,"300 kt two-stage weapon, whole",bomb_one_case,published reference ranges,5e+29,12,2e-06,0.004,2e-05,0.999875,1.15357e+13,1.2552e+15,
+BMBN04,named,"500 kt two-stage weapon, whole",bomb_one_case,published reference ranges,6e+29,12,2.2e-06,0.006,2.2e-05,0.999905,2.07642e+13,2.092e+15,
+BMBN05,named,"1 Mt two-stage weapon, whole",bomb_one_case,published reference ranges,8e+29,12,2.5e-06,0.008,2.5e-05,0.999938,3.69141e+13,4.184e+15,
+BMBN06,named,"10 Mt two-stage weapon, whole",bomb_one_case,published reference ranges,1.5e+30,15,3e-06,0.03,3e-05,0.999978,3.24441e+14,4.184e+16,
+BMBV001,variant,bomb-as-one-case variant 001 (seed 528 sweep),bomb_one_case,reference-parameter sweep,1.10765e+30,10.242,2.6587e-06,0.00059847,2.6587e-05,0.99995,3.26332e+12,1.65053e+16,
+BMBV002,variant,bomb-as-one-case variant 002 (seed 528 sweep),bomb_one_case,reference-parameter sweep,2.4343e+29,11.5388,1.17161e-06,0.000853674,1.17161e-05,0.999545,1.15254e+12,4.92854e+13,
+BMBV003,variant,bomb-as-one-case variant 003 (seed 528 sweep),bomb_one_case,reference-parameter sweep,6.47895e+29,13.0711,1.10549e-06,0.0107906,1.10549e-05,0.99984,4.39234e+13,2.93076e+15,
+BMBV004,variant,bomb-as-one-case variant 004 (seed 528 sweep),bomb_one_case,reference-parameter sweep,2.82589e+29,8.60781,1.12654e-06,0.00427126,1.12654e-05,0.999453,4.99385e+12,1.64727e+16,
+BMBV005,variant,bomb-as-one-case variant 005 (seed 528 sweep),bomb_one_case,reference-parameter sweep,1.61462e+29,7.88951,3.06908e-06,0.00148684,3.06908e-05,0.999617,9.10368e+11,8.70714e+14,
+BMBV006,variant,bomb-as-one-case variant 006 (seed 528 sweep),bomb_one_case,reference-parameter sweep,7.13022e+28,13.6578,1.05394e-06,0.00510003,1.05394e-05,0.998543,2.3872e+12,2.12941e+15,
+BMBV007,variant,bomb-as-one-case variant 007 (seed 528 sweep),bomb_one_case,reference-parameter sweep,9.37018e+29,10.4325,1.95248e-06,0.0153154,1.95248e-05,0.999921,7.19608e+13,5.72368e+13,
+BMBV008,variant,bomb-as-one-case variant 008 (seed 528 sweep),bomb_one_case,reference-parameter sweep,6.73686e+28,13.2048,1.95009e-06,0.00662746,1.95009e-05,0.999137,2.83379e+12,4.93807e+14,
+BMBV009,variant,bomb-as-one-case variant 009 (seed 528 sweep),bomb_one_case,reference-parameter sweep,6.87275e+29,11.2589,1.5106e-06,0.0407244,1.5106e-05,0.999872,1.51464e+14,3.38245e+15,
+BMBV010,variant,bomb-as-one-case variant 010 (seed 528 sweep),bomb_one_case,reference-parameter sweep,4.19477e+29,7.57236,1.18252e-06,0.0306619,1.18252e-05,0.999601,4.68134e+13,1.14676e+14,
+BMBV011,variant,bomb-as-one-case variant 011 (seed 528 sweep),bomb_one_case,reference-parameter sweep,8.19684e+29,8.53921,1.13184e-06,0.0327956,1.13184e-05,0.999811,1.10334e+14,2.03796e+16,
+BMBV012,variant,bomb-as-one-case variant 012 (seed 528 sweep),bomb_one_case,reference-parameter sweep,1.53538e+30,8.5022,1.48105e-06,0.000533718,1.48105e-05,0.999922,3.34881e+12,9.64235e+14,
+BMBV013,variant,bomb-as-one-case variant 013 (seed 528 sweep),bomb_one_case,reference-parameter sweep,5.00858e+29,7.78192,3.82215e-06,0.0121394,3.82215e-05,0.999899,2.27421e+13,4.6553e+13,
+BMBV014,variant,bomb-as-one-case variant 014 (seed 528 sweep),bomb_one_case,reference-parameter sweep,1.17793e+30,12.7312,1.56627e-06,0.0116069,1.56627e-05,0.999936,8.36631e+13,7.53586e+15,
+BMBV015,variant,bomb-as-one-case variant 015 (seed 528 sweep),bomb_one_case,reference-parameter sweep,6.66579e+28,8.22104,1.35487e-06,0.0145039,1.35487e-05,0.997988,3.82029e+12,4.18009e+16,
+BMBV016,variant,bomb-as-one-case variant 016 (seed 528 sweep),bomb_one_case,reference-parameter sweep,6.38445e+28,14.2127,2.39761e-06,0.0225625,2.39761e-05,0.999311,9.84054e+12,4.39045e+14,
+BMBV017,variant,bomb-as-one-case variant 017 (seed 528 sweep),bomb_one_case,reference-parameter sweep,7.7243e+29,9.61759,3.21903e-06,0.00421384,3.21903e-05,0.999937,1.50465e+13,9.61977e+15,
+BMBV018,variant,bomb-as-one-case variant 018 (seed 528 sweep),bomb_one_case,reference-parameter sweep,7.72405e+28,7.64184,1.16366e-06,0.00221431,1.16366e-05,0.997826,6.28223e+11,2.22789e+14,
+BMBV019,variant,bomb-as-one-case variant 019 (seed 528 sweep),bomb_one_case,reference-parameter sweep,4.14906e+29,12.9403,1.07178e-06,0.00366355,1.07178e-05,0.999739,9.45431e+12,7.74501e+13,
+BMBV020,variant,bomb-as-one-case variant 020 (seed 528 sweep),bomb_one_case,reference-parameter sweep,7.95037e+28,13.1328,2.08413e-06,0.00175604,2.08413e-05,0.999312,8.81271e+11,1.10694e+16,
+BMBV021,variant,bomb-as-one-case variant 021 (seed 528 sweep),bomb_one_case,reference-parameter sweep,6.10239e+28,9.14033,2.93021e-06,0.00969904,2.93021e-05,0.999084,2.60029e+12,1.41251e+14,
+BMBV022,variant,bomb-as-one-case variant 022 (seed 528 sweep),bomb_one_case,reference-parameter sweep,3.24002e+29,13.4534,2.39285e-06,0.000584334,2.39285e-05,0.999856,1.22425e+12,3.63686e+14,
+BMBV023,variant,bomb-as-one-case variant 023 (seed 528 sweep),bomb_one_case,reference-parameter sweep,5.21333e+29,14.6261,1.87801e-06,0.0099286,1.87801e-05,0.999895,3.63886e+13,1.69761e+16,
+BMBV024,variant,bomb-as-one-case variant 024 (seed 528 sweep),bomb_one_case,reference-parameter sweep,7.81002e+29,12.3636,1.97723e-06,0.000599558,1.97723e-05,0.999921,2.78267e+12,6.83049e+14,
+BMBV025,variant,bomb-as-one-case variant 025 (seed 528 sweep),bomb_one_case,reference-parameter sweep,1.51844e+29,6.58015,1.77197e-06,0.0225069,1.77197e-05,0.999154,1.08089e+13,6.62217e+14,
+BMBV026,variant,bomb-as-one-case variant 026 (seed 528 sweep),bomb_one_case,reference-parameter sweep,5.18043e+29,7.96651,2.59472e-06,0.0400391,2.59472e-05,0.99986,7.94238e+13,1.01755e+16,
+BMBV027,variant,bomb-as-one-case variant 027 (seed 528 sweep),bomb_one_case,reference-parameter sweep,2.19981e+29,7.95338,1.97618e-06,0.00987734,1.97618e-05,0.999567,8.30632e+12,6.44307e+15,
+BMBV028,variant,bomb-as-one-case variant 028 (seed 528 sweep),bomb_one_case,reference-parameter sweep,7.2406e+28,11.515,1.66049e-06,0.0012797,1.66049e-05,0.998919,5.12833e+11,1.81924e+14,
+BMBV029,variant,bomb-as-one-case variant 029 (seed 528 sweep),bomb_one_case,reference-parameter sweep,1.91449e+29,9.601,1.20402e-06,0.021198,1.20402e-05,0.999323,1.87282e+13,4.96227e+16,
+BMBV030,variant,bomb-as-one-case variant 030 (seed 528 sweep),bomb_one_case,reference-parameter sweep,7.79596e+29,12.2422,2.61459e-06,0.000607087,2.61459e-05,0.99994,2.78492e+12,8.36512e+13,
+BMBV031,variant,bomb-as-one-case variant 031 (seed 528 sweep),bomb_one_case,reference-parameter sweep,1.51747e+29,9.31709,2.8561e-06,0.00129867,2.8561e-05,0.999629,8.82536e+11,6.65539e+15,
+BMBV032,variant,bomb-as-one-case variant 032 (seed 528 sweep),bomb_one_case,reference-parameter sweep,6.87981e+29,13.3175,1.37319e-06,0.0104589,1.37319e-05,0.999881,4.60591e+13,1.16954e+15,
+BMBV033,variant,bomb-as-one-case variant 033 (seed 528 sweep),bomb_one_case,reference-parameter sweep,8.20568e+28,13.7276,2.15571e-06,0.00361749,2.15571e-05,0.999383,1.95861e+12,1.20911e+15,
+BMBV034,variant,bomb-as-one-case variant 034 (seed 528 sweep),bomb_one_case,reference-parameter sweep,5.21448e+29,7.9653,1.19784e-06,0.00270182,1.19784e-05,0.999699,5.39388e+12,1.20191e+15,
+CHMN01,named,1 kg charge class,chemical,published reference ranges,4e+25,0.35,1.55998e-05,0.000625,0.000155998,0.533929,4.20571e+06,4.184e+06,fill 1 kg TNT-eq
+CHMN02,named,Mk 82 class (~87 kg fill),chemical,published reference ranges,4e+25,0.37,6.91233e-05,0.054375,0.000691233,0.627146,3.86805e+08,3.64008e+08,fill 87 kg TNT-eq
+CHMN03,named,500 kg bomb class (~250 kg fill),chemical,published reference ranges,4e+25,0.37,9.82724e-05,0.15625,0.000982724,0.663257,1.11151e+09,1.046e+09,fill 250 kg TNT-eq
+CHMN04,named,"1,000 kg bomb class (~500 kg fill)",chemical,published reference ranges,4e+25,0.39,0.000123815,0.3125,0.00123815,0.695834,2.34318e+09,2.092e+09,fill 500 kg TNT-eq
+CHMN05,named,"GBU-57 class (~2,400 kg fill)",chemical,published reference ranges,4e+25,0.4,0.00020886,1.5,0.0020886,0.763473,1.15357e+10,1.00416e+10,fill 2400 kg TNT-eq
+CHMN06,named,"MOAB class (~8,500 kg fill)",chemical,published reference ranges,4e+25,0.4,0.000318364,5.3125,0.00318364,0.814674,4.08555e+10,3.5564e+10,fill 8500 kg TNT-eq
+CHMV001,variant,chemical variant 001 (seed 528 sweep),chemical,reference-parameter sweep,2.62646e+25,0.355254,8.75641e-05,0.110536,0.000875641,0.607024,4.95728e+08,7.39971e+08,fill 176.9 kg TNT-eq
+CHMV002,variant,chemical variant 002 (seed 528 sweep),chemical,reference-parameter sweep,2.73177e+25,0.319367,2.39007e-05,0.00224779,0.000239007,0.532494,9.42587e+06,1.50476e+07,fill 3.596 kg TNT-eq
+CHMV003,variant,chemical variant 003 (seed 528 sweep),chemical,reference-parameter sweep,5.34691e+25,0.410494,7.17903e-05,0.0609148,0.000717903,0.672182,6.42636e+08,4.07788e+08,fill 97.46 kg TNT-eq
+CHMV004,variant,chemical variant 004 (seed 528 sweep),chemical,reference-parameter sweep,2.66777e+25,0.333739,7.75822e-05,0.0768796,0.000775822,0.593578,3.29002e+08,5.14663e+08,fill 123 kg TNT-eq
+CHMV005,variant,chemical variant 005 (seed 528 sweep),chemical,reference-parameter sweep,4.68841e+25,0.392167,1.27638e-05,0.000342343,0.000127638,0.536276,3.02545e+06,2.29178e+06,fill 0.5477 kg TNT-eq
+CHMV006,variant,chemical variant 006 (seed 528 sweep),chemical,reference-parameter sweep,7.62494e+25,0.416581,7.19017e-05,0.0611987,0.000719017,0.716118,9.34349e+08,4.09689e+08,fill 97.92 kg TNT-eq
+CHMV007,variant,chemical variant 007 (seed 528 sweep),chemical,reference-parameter sweep,3.95925e+25,0.429241,0.000190215,1.13307,0.00190215,0.759332,9.25558e+09,7.58525e+09,fill 1813 kg TNT-eq
+CHMV008,variant,chemical variant 008 (seed 528 sweep),chemical,reference-parameter sweep,4.86378e+25,0.390393,6.96074e-05,0.0555254,0.000696074,0.652914,5.06756e+08,3.71709e+08,fill 88.84 kg TNT-eq
+CHMV009,variant,chemical variant 009 (seed 528 sweep),chemical,reference-parameter sweep,5.64761e+25,0.280105,1.58063e-05,0.000650151,0.000158063,0.538468,4.94346e+06,4.35237e+06,fill 1.04 kg TNT-eq
+CHMV010,variant,chemical variant 010 (seed 528 sweep),chemical,reference-parameter sweep,2.54119e+25,0.273368,0.000276709,3.48816,0.00276709,0.695261,1.16469e+10,2.33511e+10,fill 5581 kg TNT-eq
+CHMV011,variant,chemical variant 011 (seed 528 sweep),chemical,reference-parameter sweep,4.16562e+25,0.36088,3.15626e-05,0.00517659,0.000315626,0.56828,3.7404e+07,3.46542e+07,fill 8.283 kg TNT-eq
+CHMV012,variant,chemical variant 012 (seed 528 sweep),chemical,reference-parameter sweep,4.87385e+25,0.385867,1.60877e-05,0.000685494,0.000160877,0.545806,6.19649e+06,4.58897e+06,fill 1.097 kg TNT-eq
+CHMV013,variant,chemical variant 013 (seed 528 sweep),chemical,reference-parameter sweep,4.00047e+25,0.320663,0.000170274,0.812778,0.00170274,0.710664,5.01144e+09,5.44106e+09,fill 1300 kg TNT-eq
+CHMV014,variant,chemical variant 014 (seed 528 sweep),chemical,reference-parameter sweep,5.78674e+25,0.300791,7.35367e-05,0.0654694,0.000735367,0.649531,5.47732e+08,4.38278e+08,fill 104.8 kg TNT-eq
+CHMV015,variant,chemical variant 015 (seed 528 sweep),chemical,reference-parameter sweep,3.77715e+25,0.262818,0.00027414,3.3919,0.0027414,0.737826,1.61843e+10,2.27067e+10,fill 5427 kg TNT-eq
+CHMV016,variant,chemical variant 016 (seed 528 sweep),chemical,reference-parameter sweep,4.01121e+25,0.411025,1.29269e-05,0.000355642,0.000129269,0.533165,2.81831e+06,2.38081e+06,fill 0.569 kg TNT-eq
+CHMV017,variant,chemical variant 017 (seed 528 sweep),chemical,reference-parameter sweep,2.5873e+25,0.353063,4.37122e-05,0.013751,0.000437122,0.558733,6.0376e+07,9.20546e+07,fill 22 kg TNT-eq
+CHMV018,variant,chemical variant 018 (seed 528 sweep),chemical,reference-parameter sweep,6.29602e+25,0.397657,1.91177e-05,0.00115036,0.000191177,0.568797,1.38433e+07,7.70096e+06,fill 1.841 kg TNT-eq
+CHMV019,variant,chemical variant 019 (seed 528 sweep),chemical,reference-parameter sweep,4.45885e+25,0.283069,0.000172945,0.851623,0.00172945,0.710584,5.16647e+09,5.7011e+09,fill 1363 kg TNT-eq
+CHMV020,variant,chemical variant 020 (seed 528 sweep),chemical,reference-parameter sweep,5.51319e+25,0.36334,8.07181e-05,0.0865842,0.000807181,0.675108,8.33655e+08,5.7963e+08,fill 138.5 kg TNT-eq
+CHMV021,variant,chemical variant 021 (seed 528 sweep),chemical,reference-parameter sweep,7.45137e+25,0.425216,0.000275079,3.42685,0.00275079,0.871967,5.21882e+10,2.29407e+10,fill 5483 kg TNT-eq
+CHMV022,variant,chemical variant 022 (seed 528 sweep),chemical,reference-parameter sweep,2.03354e+25,0.387155,6.31228e-05,0.0414079,0.000631228,0.571056,1.56694e+08,2.77201e+08,fill 66.25 kg TNT-eq
+CHMV023,variant,chemical variant 023 (seed 528 sweep),chemical,reference-parameter sweep,5.13792e+25,0.304741,5.00747e-05,0.0206719,0.000500747,0.603598,1.55572e+08,1.38386e+08,fill 33.07 kg TNT-eq
+CHMV024,variant,chemical variant 024 (seed 528 sweep),chemical,reference-parameter sweep,3.23649e+25,0.263747,3.49905e-05,0.00705302,0.000349905,0.545273,2.8938e+07,4.72157e+07,fill 11.28 kg TNT-eq
+CHMV025,variant,chemical variant 025 (seed 528 sweep),chemical,reference-parameter sweep,3.85534e+25,0.261486,0.000253337,2.67684,0.00253337,0.729921,1.29708e+10,1.79199e+10,fill 4283 kg TNT-eq
+CHMV026,variant,chemical variant 026 (seed 528 sweep),chemical,reference-parameter sweep,2.21626e+25,0.368121,0.000106397,0.198298,0.00106397,0.612208,7.77613e+08,1.32749e+09,fill 317.3 kg TNT-eq
+CHMV027,variant,chemical variant 027 (seed 528 sweep),chemical,reference-parameter sweep,3.48457e+25,0.26208,2.73262e-05,0.0033594,0.000273262,0.538398,1.4746e+07,2.24891e+07,fill 5.375 kg TNT-eq
+CHMV028,variant,chemical variant 028 (seed 528 sweep),chemical,reference-parameter sweep,2.18332e+25,0.371272,0.000228515,1.96459,0.00228515,0.690872,7.65443e+09,1.31518e+10,fill 3143 kg TNT-eq
+CHMV029,variant,chemical variant 029 (seed 528 sweep),chemical,reference-parameter sweep,2.6605e+25,0.26373,0.000130654,0.36719,0.00130654,0.617028,1.23835e+09,2.45812e+09,fill 587.5 kg TNT-eq
+CHMV030,variant,chemical variant 030 (seed 528 sweep),chemical,reference-parameter sweep,2.96372e+25,0.380764,0.000258244,2.83543,0.00258244,0.746375,1.53796e+10,1.89815e+10,fill 4537 kg TNT-eq
+CHMV031,variant,chemical variant 031 (seed 528 sweep),chemical,reference-parameter sweep,6.32491e+25,0.371703,0.000114952,0.250077,0.00114952,0.736958,2.82589e+09,1.67412e+09,fill 400.1 kg TNT-eq
+CHMV032,variant,chemical variant 032 (seed 528 sweep),chemical,reference-parameter sweep,6.81353e+25,0.344607,5.29542e-05,0.024447,0.000529542,0.646507,2.75902e+08,1.63658e+08,fill 39.12 kg TNT-eq
+CHMV033,variant,chemical variant 033 (seed 528 sweep),chemical,reference-parameter sweep,5.73812e+25,0.290451,0.000124653,0.318885,0.00124653,0.70458,2.55451e+09,2.13475e+09,fill 510.2 kg TNT-eq
+CHMV034,variant,chemical variant 034 (seed 528 sweep),chemical,reference-parameter sweep,7.54738e+25,0.273666,9.21437e-05,0.128802,0.000921437,0.694077,1.2787e+09,8.6225e+08,fill 206.1 kg TNT-eq

@@ -1,0 +1,3 @@
+train_id,weapon_class,kind,anchor_id,config,packets,pkt_stopped,pkt_degraded,pkt_penetrated,verdict,retained_agg,worst_packet_retained,pkt_held,pkt_inherent,pkt_open,correction_trials
+PLSN01-BURST6,plasma,burst x6,PLSN01,B,6,6,0,0,stopped,0.021853635316391323,0.021853635316391323,,,,
+PLSN01-BURST6,plasma,burst x6,PLSN01,C,6,6,0,0,stopped,0.39423633697552146,0.39423633697552146,6,0,0,0

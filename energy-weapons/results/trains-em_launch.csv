@@ -1,0 +1,3 @@
+train_id,weapon_class,kind,anchor_id,config,packets,pkt_stopped,pkt_degraded,pkt_penetrated,verdict,retained_agg,worst_packet_retained,pkt_held,pkt_inherent,pkt_open,correction_trials
+EMN01-SALVO6,em_launch,salvo x6,EMN01,B,6,6,0,0,stopped,0.034270007088402006,0.03427000708840201,,,,
+EMN01-SALVO6,em_launch,salvo x6,EMN01,C,6,0,6,0,degraded,0.34165536256176915,0.34165536256176915,6,0,0,0

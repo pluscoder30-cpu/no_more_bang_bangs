@@ -1,0 +1,1696 @@
+{
+  "road": "packet (Stillpoint engine)",
+  "drive": 8.0,
+  "threshold": 0.5618,
+  "classes": {
+    "artillery": {
+      "cases": 199,
+      "A": {
+        "destructive_interference": {
+          "stopped": 88,
+          "degraded": 96,
+          "penetrated": 15,
+          "mean_retained_threat": 0.3294214826280632,
+          "worst_retained": 0.6110626806129676
+        },
+        "dynamic_equilibrium": {
+          "stopped": 0,
+          "degraded": 199,
+          "penetrated": 0,
+          "mean_retained_threat": 0.28990869111071366,
+          "worst_retained": 0.2995901069559795
+        },
+        "pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 10,
+          "penetrated": 189,
+          "mean_retained_threat": 0.6397861525887997,
+          "worst_retained": 0.9047545431257852
+        },
+        "wave_field_nodes": {
+          "stopped": 0,
+          "degraded": 152,
+          "penetrated": 47,
+          "mean_retained_threat": 0.5046651395905023,
+          "worst_retained": 0.7203719086474698
+        }
+      },
+      "A_aegis_alone": "NO ROAD",
+      "B": {
+        "stopped": 199,
+        "degraded": 0,
+        "penetrated": 0,
+        "mean_retained_threat": 0.034098519849785465,
+        "worst_retained": 0.05063872881714597
+      },
+      "C": {
+        "stopped": 0,
+        "degraded": 199,
+        "penetrated": 0,
+        "mean_retained_threat": 0.3443707067143742,
+        "worst_retained": 0.37894579755259766
+      },
+      "C_initial_matched": {
+        "stopped": 0,
+        "degraded": 199,
+        "penetrated": 0,
+        "mean_retained_threat": 0.3443707067143742,
+        "worst_retained": 0.37894579755259766
+      },
+      "C_states": {
+        "held_as_built": 199,
+        "inherent": 0,
+        "open_defect": 0,
+        "correction_trials": 0
+      },
+      "sub_matrix": {
+        "artillery-100": {
+          "cases": 8,
+          "A_best": {
+            "method": "destructive_interference",
+            "stopped": 5,
+            "degraded": 3,
+            "penetrated": 0,
+            "mean_retained_threat": 0.25266362322857583,
+            "worst_retained": 0.40452939847307806
+          },
+          "B": {
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.035251899973465506,
+            "worst_retained": 0.04183100561954437
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.3504041164254622,
+            "worst_retained": 0.3631350492699742
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 5,
+              "degraded": 3,
+              "penetrated": 0,
+              "mean_retained_threat": 0.25266362322857583,
+              "worst_retained": 0.40452939847307806
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.28907750391061127,
+              "worst_retained": 0.2899624839654997
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 0,
+              "penetrated": 8,
+              "mean_retained_threat": 0.6747435676759378,
+              "worst_retained": 0.6932508831256443
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 7,
+              "penetrated": 1,
+              "mean_retained_threat": 0.5005402468241779,
+              "worst_retained": 0.6721649075746149
+            }
+          }
+        },
+        "artillery-105": {
+          "cases": 8,
+          "A_best": {
+            "method": "dynamic_equilibrium",
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.29175792743562723,
+            "worst_retained": 0.2943609559922089
+          },
+          "B": {
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.029726398626491263,
+            "worst_retained": 0.03235750028687298
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.33600076416025687,
+            "worst_retained": 0.3599597843140327
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 6,
+              "degraded": 1,
+              "penetrated": 1,
+              "mean_retained_threat": 0.2513634594791724,
+              "worst_retained": 0.5823582948350068
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.29175792743562723,
+              "worst_retained": 0.2943609559922089
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 1,
+              "penetrated": 7,
+              "mean_retained_threat": 0.40990529261954584,
+              "worst_retained": 0.5736593094599336
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 6,
+              "penetrated": 2,
+              "mean_retained_threat": 0.5155286885800773,
+              "worst_retained": 0.7203719086474698
+            }
+          }
+        },
+        "artillery-122": {
+          "cases": 8,
+          "A_best": {
+            "method": "dynamic_equilibrium",
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.29124959720639965,
+            "worst_retained": 0.29290865481773787
+          },
+          "B": {
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.030942413279215836,
+            "worst_retained": 0.032782192155897914
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.33689427634731045,
+            "worst_retained": 0.35269074396072453
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 2,
+              "degraded": 6,
+              "penetrated": 0,
+              "mean_retained_threat": 0.38237935251219823,
+              "worst_retained": 0.5496092093083644
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.29124959720639965,
+              "worst_retained": 0.29290865481773787
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 0,
+              "penetrated": 8,
+              "mean_retained_threat": 0.47553783816075684,
+              "worst_retained": 0.6154021562624133
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 7,
+              "penetrated": 1,
+              "mean_retained_threat": 0.46066374229996165,
+              "worst_retained": 0.598513522004012
+            }
+          }
+        },
+        "artillery-130": {
+          "cases": 8,
+          "A_best": {
+            "method": "destructive_interference",
+            "stopped": 5,
+            "degraded": 3,
+            "penetrated": 0,
+            "mean_retained_threat": 0.25914127535186615,
+            "worst_retained": 0.5175345149964853
+          },
+          "B": {
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.03765119872149336,
+            "worst_retained": 0.04519510867578965
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.34229121867967094,
+            "worst_retained": 0.36308323261222053
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 5,
+              "degraded": 3,
+              "penetrated": 0,
+              "mean_retained_threat": 0.25914127535186615,
+              "worst_retained": 0.5175345149964853
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.2889301735348965,
+              "worst_retained": 0.290022289253595
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 0,
+              "penetrated": 8,
+              "mean_retained_threat": 0.7279821632879658,
+              "worst_retained": 0.7438029370340293
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 6,
+              "penetrated": 2,
+              "mean_retained_threat": 0.49311132083065806,
+              "worst_retained": 0.6714530731186849
+            }
+          }
+        },
+        "artillery-152": {
+          "cases": 8,
+          "A_best": {
+            "method": "dynamic_equilibrium",
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.28934807117409556,
+            "worst_retained": 0.29065742546042206
+          },
+          "B": {
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.03390750227768009,
+            "worst_retained": 0.041901308017849276
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.34485393680889304,
+            "worst_retained": 0.3522754077995034
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 3,
+              "degraded": 4,
+              "penetrated": 1,
+              "mean_retained_threat": 0.30029731112340363,
+              "worst_retained": 0.5661277511492758
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.28934807117409556,
+              "worst_retained": 0.29065742546042206
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 0,
+              "penetrated": 8,
+              "mean_retained_threat": 0.6189294354794092,
+              "worst_retained": 0.676451741484458
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 7,
+              "penetrated": 1,
+              "mean_retained_threat": 0.5223568939463761,
+              "worst_retained": 0.637836981388554
+            }
+          }
+        },
+        "artillery-155": {
+          "cases": 8,
+          "A_best": {
+            "method": "dynamic_equilibrium",
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.2902178223665326,
+            "worst_retained": 0.2915858606385865
+          },
+          "B": {
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.03270164662072182,
+            "worst_retained": 0.03692743179423288
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.34565856907178877,
+            "worst_retained": 0.35921395871046086
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 3,
+              "degraded": 4,
+              "penetrated": 1,
+              "mean_retained_threat": 0.3687068321725029,
+              "worst_retained": 0.5914427670579547
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.2902178223665326,
+              "worst_retained": 0.2915858606385865
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 0,
+              "penetrated": 8,
+              "mean_retained_threat": 0.5626788822659139,
+              "worst_retained": 0.674576925997093
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.46959575832403916,
+              "worst_retained": 0.5619798214929415
+            }
+          }
+        },
+        "artillery-170": {
+          "cases": 8,
+          "A_best": {
+            "method": "dynamic_equilibrium",
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.2886578175787974,
+            "worst_retained": 0.28992006532071435
+          },
+          "B": {
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.037429897740394416,
+            "worst_retained": 0.0479840946760815
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.34851562957522153,
+            "worst_retained": 0.36786334108160784
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 3,
+              "degraded": 4,
+              "penetrated": 1,
+              "mean_retained_threat": 0.3707638270417888,
+              "worst_retained": 0.6052127468860283
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.2886578175787974,
+              "worst_retained": 0.28992006532071435
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 0,
+              "penetrated": 8,
+              "mean_retained_threat": 0.7441819688441846,
+              "worst_retained": 0.7575842130679902
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 4,
+              "penetrated": 4,
+              "mean_retained_threat": 0.5594329530394654,
+              "worst_retained": 0.7034651681707027
+            }
+          }
+        },
+        "artillery-180": {
+          "cases": 8,
+          "A_best": {
+            "method": "dynamic_equilibrium",
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.2885280746961849,
+            "worst_retained": 0.2900754111294493
+          },
+          "B": {
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.03660961852852146,
+            "worst_retained": 0.042995016312573096
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.3475918509402396,
+            "worst_retained": 0.3653655918838219
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 3,
+              "degraded": 5,
+              "penetrated": 0,
+              "mean_retained_threat": 0.3244895996279463,
+              "worst_retained": 0.5178339915012261
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.2885280746961849,
+              "worst_retained": 0.2900754111294493
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 0,
+              "penetrated": 8,
+              "mean_retained_threat": 0.7459604506521458,
+              "worst_retained": 0.7631163167755929
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 7,
+              "penetrated": 1,
+              "mean_retained_threat": 0.4843249665944458,
+              "worst_retained": 0.6655800395237872
+            }
+          }
+        },
+        "artillery-203": {
+          "cases": 8,
+          "A_best": {
+            "method": "dynamic_equilibrium",
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.2890227324079244,
+            "worst_retained": 0.290301253125079
+          },
+          "B": {
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.035513424821724246,
+            "worst_retained": 0.047669049150739995
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.3530391596362903,
+            "worst_retained": 0.36130547808819696
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 3,
+              "degraded": 4,
+              "penetrated": 1,
+              "mean_retained_threat": 0.3803494700020427,
+              "worst_retained": 0.5851972106082728
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.2890227324079244,
+              "worst_retained": 0.290301253125079
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 0,
+              "penetrated": 8,
+              "mean_retained_threat": 0.6623874376413067,
+              "worst_retained": 0.7568575481887748
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 4,
+              "penetrated": 4,
+              "mean_retained_threat": 0.5428477420086003,
+              "worst_retained": 0.6427096839765529
+            }
+          }
+        },
+        "artillery-210": {
+          "cases": 8,
+          "A_best": {
+            "method": "dynamic_equilibrium",
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.28878044212501036,
+            "worst_retained": 0.29042048259771813
+          },
+          "B": {
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.03505385574261831,
+            "worst_retained": 0.04056026305825321
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.3404911865111465,
+            "worst_retained": 0.3629265849864851
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 3,
+              "degraded": 5,
+              "penetrated": 0,
+              "mean_retained_threat": 0.38472105405483625,
+              "worst_retained": 0.5311029916344532
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.28878044212501036,
+              "worst_retained": 0.29042048259771813
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 0,
+              "penetrated": 8,
+              "mean_retained_threat": 0.7058122497890207,
+              "worst_retained": 0.7904115243242458
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 7,
+              "penetrated": 1,
+              "mean_retained_threat": 0.4605121600572055,
+              "worst_retained": 0.6286468539197455
+            }
+          }
+        },
+        "artillery-240": {
+          "cases": 8,
+          "A_best": {
+            "method": "dynamic_equilibrium",
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.28966028923813564,
+            "worst_retained": 0.2909430187400198
+          },
+          "B": {
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.0325366944540982,
+            "worst_retained": 0.03307795011091545
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.33812411306483864,
+            "worst_retained": 0.3552620451187015
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 1,
+              "degraded": 7,
+              "penetrated": 0,
+              "mean_retained_threat": 0.3774245647673519,
+              "worst_retained": 0.5581838430174964
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.28966028923813564,
+              "worst_retained": 0.2909430187400198
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 0,
+              "penetrated": 8,
+              "mean_retained_threat": 0.5938447780004801,
+              "worst_retained": 0.6510114263084108
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 6,
+              "penetrated": 2,
+              "mean_retained_threat": 0.4909916852257528,
+              "worst_retained": 0.7105701856139495
+            }
+          }
+        },
+        "artillery-280": {
+          "cases": 8,
+          "A_best": {
+            "method": "dynamic_equilibrium",
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.28842592724906585,
+            "worst_retained": 0.2899269558612579
+          },
+          "B": {
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.03460517483916485,
+            "worst_retained": 0.03821863270718236
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.3379881719876819,
+            "worst_retained": 0.35919653509251415
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 4,
+              "degraded": 4,
+              "penetrated": 0,
+              "mean_retained_threat": 0.29867704138228857,
+              "worst_retained": 0.45520538566592816
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.28842592724906585,
+              "worst_retained": 0.2899269558612579
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 0,
+              "penetrated": 8,
+              "mean_retained_threat": 0.7866506316637009,
+              "worst_retained": 0.8219377814291415
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 7,
+              "penetrated": 1,
+              "mean_retained_threat": 0.44349474511137804,
+              "worst_retained": 0.5839521127365709
+            }
+          }
+        },
+        "artillery-305": {
+          "cases": 8,
+          "A_best": {
+            "method": "dynamic_equilibrium",
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.2894294163619341,
+            "worst_retained": 0.28992590458620776
+          },
+          "B": {
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.03444349692742812,
+            "worst_retained": 0.038713641631303225
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.3450333943334969,
+            "worst_retained": 0.3604705659369175
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 2,
+              "degraded": 4,
+              "penetrated": 2,
+              "mean_retained_threat": 0.42230510657559917,
+              "worst_retained": 0.5788043209386424
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.2894294163619341,
+              "worst_retained": 0.28992590458620776
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 0,
+              "penetrated": 8,
+              "mean_retained_threat": 0.7291114809161802,
+              "worst_retained": 0.8402244879878259
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 7,
+              "penetrated": 1,
+              "mean_retained_threat": 0.48467314047372395,
+              "worst_retained": 0.7141091816168379
+            }
+          }
+        },
+        "artillery-356": {
+          "cases": 8,
+          "A_best": {
+            "method": "destructive_interference",
+            "stopped": 7,
+            "degraded": 1,
+            "penetrated": 0,
+            "mean_retained_threat": 0.19488055465501866,
+            "worst_retained": 0.40420569196167544
+          },
+          "B": {
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.035830079532304174,
+            "worst_retained": 0.040738193431097705
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.3451406607539329,
+            "worst_retained": 0.3578909251486455
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 7,
+              "degraded": 1,
+              "penetrated": 0,
+              "mean_retained_threat": 0.19488055465501866,
+              "worst_retained": 0.40420569196167544
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.2891557582232574,
+              "worst_retained": 0.2897056514669243
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 0,
+              "penetrated": 8,
+              "mean_retained_threat": 0.8253675169713338,
+              "worst_retained": 0.8490069307642132
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 6,
+              "penetrated": 2,
+              "mean_retained_threat": 0.5132835921965225,
+              "worst_retained": 0.6963186884715874
+            }
+          }
+        },
+        "artillery-37": {
+          "cases": 7,
+          "A_best": {
+            "method": "dynamic_equilibrium",
+            "stopped": 0,
+            "degraded": 7,
+            "penetrated": 0,
+            "mean_retained_threat": 0.291627687641443,
+            "worst_retained": 0.2942719404208542
+          },
+          "B": {
+            "stopped": 7,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.02896821296847995,
+            "worst_retained": 0.030011193541933615
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 7,
+            "penetrated": 0,
+            "mean_retained_threat": 0.3300825864519186,
+            "worst_retained": 0.3464472290895372
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 3,
+              "degraded": 1,
+              "penetrated": 3,
+              "mean_retained_threat": 0.36583527940447047,
+              "worst_retained": 0.6110626806129676
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 7,
+              "penetrated": 0,
+              "mean_retained_threat": 0.291627687641443,
+              "worst_retained": 0.2942719404208542
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 2,
+              "penetrated": 5,
+              "mean_retained_threat": 0.36758946990898794,
+              "worst_retained": 0.41589651917984544
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 6,
+              "penetrated": 1,
+              "mean_retained_threat": 0.4816732289035151,
+              "worst_retained": 0.6291379432131825
+            }
+          }
+        },
+        "artillery-380": {
+          "cases": 8,
+          "A_best": {
+            "method": "dynamic_equilibrium",
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.2887792839498273,
+            "worst_retained": 0.28966963515569605
+          },
+          "B": {
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.03503550322930846,
+            "worst_retained": 0.03900065675189338
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.34636209715636135,
+            "worst_retained": 0.3631676066546916
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 3,
+              "degraded": 5,
+              "penetrated": 0,
+              "mean_retained_threat": 0.36166787084399094,
+              "worst_retained": 0.4812710900538209
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.2887792839498273,
+              "worst_retained": 0.28966963515569605
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 0,
+              "penetrated": 8,
+              "mean_retained_threat": 0.8494826463926587,
+              "worst_retained": 0.8621887804490871
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 6,
+              "penetrated": 2,
+              "mean_retained_threat": 0.48470192116450583,
+              "worst_retained": 0.5920902011787578
+            }
+          }
+        },
+        "artillery-406": {
+          "cases": 8,
+          "A_best": {
+            "method": "dynamic_equilibrium",
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.28916594701946075,
+            "worst_retained": 0.28951163463656415
+          },
+          "B": {
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.03970233879718542,
+            "worst_retained": 0.04978399025114978
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.3567261541674468,
+            "worst_retained": 0.37894579755259766
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 2,
+              "degraded": 5,
+              "penetrated": 1,
+              "mean_retained_threat": 0.39329472511255603,
+              "worst_retained": 0.584917181825439
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.28916594701946075,
+              "worst_retained": 0.28951163463656415
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 0,
+              "penetrated": 8,
+              "mean_retained_threat": 0.8556356940933467,
+              "worst_retained": 0.8699846230932086
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 5,
+              "penetrated": 3,
+              "mean_retained_threat": 0.5603043914048419,
+              "worst_retained": 0.7191020801455514
+            }
+          }
+        },
+        "artillery-460": {
+          "cases": 8,
+          "A_best": {
+            "method": "destructive_interference",
+            "stopped": 4,
+            "degraded": 4,
+            "penetrated": 0,
+            "mean_retained_threat": 0.2759286640768426,
+            "worst_retained": 0.41036441113315797
+          },
+          "B": {
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.04012310383865232,
+            "worst_retained": 0.047153172957014614
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.34784556943758976,
+            "worst_retained": 0.3669120099547869
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 4,
+              "degraded": 4,
+              "penetrated": 0,
+              "mean_retained_threat": 0.2759286640768426,
+              "worst_retained": 0.41036441113315797
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.28875479456647907,
+              "worst_retained": 0.28953649838697604
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 0,
+              "penetrated": 8,
+              "mean_retained_threat": 0.8567170909418013,
+              "worst_retained": 0.8667149383055925
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 5,
+              "penetrated": 3,
+              "mean_retained_threat": 0.4932741576423335,
+              "worst_retained": 0.5924904708413395
+            }
+          }
+        },
+        "artillery-57": {
+          "cases": 8,
+          "A_best": {
+            "method": "dynamic_equilibrium",
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.2901802187211898,
+            "worst_retained": 0.29204112112655506
+          },
+          "B": {
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.03157887746304602,
+            "worst_retained": 0.03253506554652628
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.34477837298546865,
+            "worst_retained": 0.36296762427945806
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 4,
+              "degraded": 3,
+              "penetrated": 1,
+              "mean_retained_threat": 0.2756261414267256,
+              "worst_retained": 0.6036080104506777
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.2901802187211898,
+              "worst_retained": 0.29204112112655506
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 0,
+              "penetrated": 8,
+              "mean_retained_threat": 0.5175989684416146,
+              "worst_retained": 0.5961559887640248
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 7,
+              "penetrated": 1,
+              "mean_retained_threat": 0.48789384247361467,
+              "worst_retained": 0.6845715464675629
+            }
+          }
+        },
+        "artillery-600": {
+          "cases": 8,
+          "A_best": {
+            "method": "destructive_interference",
+            "stopped": 6,
+            "degraded": 2,
+            "penetrated": 0,
+            "mean_retained_threat": 0.23878677862395337,
+            "worst_retained": 0.5498337107336182
+          },
+          "B": {
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.0286987633006796,
+            "worst_retained": 0.030059686892786056
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.3374748772315693,
+            "worst_retained": 0.344620589529903
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 6,
+              "degraded": 2,
+              "penetrated": 0,
+              "mean_retained_threat": 0.23878677862395337,
+              "worst_retained": 0.5498337107336182
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.2925447544221953,
+              "worst_retained": 0.29421001650063644
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 3,
+              "penetrated": 5,
+              "mean_retained_threat": 0.35124524584245365,
+              "worst_retained": 0.4133445007703666
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 6,
+              "penetrated": 2,
+              "mean_retained_threat": 0.5031660438596459,
+              "worst_retained": 0.6982397129616784
+            }
+          }
+        },
+        "artillery-75": {
+          "cases": 8,
+          "A_best": {
+            "method": "dynamic_equilibrium",
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.294066710819089,
+            "worst_retained": 0.2995901069559795
+          },
+          "B": {
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.02763759968042297,
+            "worst_retained": 0.03203680445393872
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.33790914673610084,
+            "worst_retained": 0.35365765040369906
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 3,
+              "degraded": 4,
+              "penetrated": 1,
+              "mean_retained_threat": 0.3597089144588406,
+              "worst_retained": 0.5937036954378659
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.294066710819089,
+              "worst_retained": 0.2995901069559795
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 4,
+              "penetrated": 4,
+              "mean_retained_threat": 0.3535926189453905,
+              "worst_retained": 0.5493193162994997
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 6,
+              "penetrated": 2,
+              "mean_retained_threat": 0.5172531430593155,
+              "worst_retained": 0.6727947214124675
+            }
+          }
+        },
+        "artillery-76": {
+          "cases": 8,
+          "A_best": {
+            "method": "dynamic_equilibrium",
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.2913865255629704,
+            "worst_retained": 0.2926906110882194
+          },
+          "B": {
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.030937174156823195,
+            "worst_retained": 0.0323101819946714
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.34985689259015795,
+            "worst_retained": 0.36776754319124777
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 2,
+              "degraded": 6,
+              "penetrated": 0,
+              "mean_retained_threat": 0.39676013197688786,
+              "worst_retained": 0.5099981780183208
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.2913865255629704,
+              "worst_retained": 0.2926906110882194
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 0,
+              "penetrated": 8,
+              "mean_retained_threat": 0.47254497654104266,
+              "worst_retained": 0.5744427217458313
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 5,
+              "penetrated": 3,
+              "mean_retained_threat": 0.5642221134456655,
+              "worst_retained": 0.7011636011051084
+            }
+          }
+        },
+        "artillery-800": {
+          "cases": 8,
+          "A_best": {
+            "method": "dynamic_equilibrium",
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.28883775162147707,
+            "worst_retained": 0.2893479483695452
+          },
+          "B": {
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.03870393862446036,
+            "worst_retained": 0.05063872881714597
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.3468007517645805,
+            "worst_retained": 0.3663637239856288
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 4,
+              "degraded": 4,
+              "penetrated": 0,
+              "mean_retained_threat": 0.3737851467305787,
+              "worst_retained": 0.5584953721554164
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.28883775162147707,
+              "worst_retained": 0.2893479483695452
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 0,
+              "penetrated": 8,
+              "mean_retained_threat": 0.8874118198764644,
+              "worst_retained": 0.9047545431257852
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 7,
+              "penetrated": 1,
+              "mean_retained_threat": 0.48789846101216144,
+              "worst_retained": 0.7079841192595748
+            }
+          }
+        },
+        "artillery-85": {
+          "cases": 8,
+          "A_best": {
+            "method": "dynamic_equilibrium",
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.29042183626021467,
+            "worst_retained": 0.2911026577626093
+          },
+          "B": {
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.03442577390499075,
+            "worst_retained": 0.04080897081898131
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.34972160872513147,
+            "worst_retained": 0.37332447662119855
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 4,
+              "degraded": 2,
+              "penetrated": 2,
+              "mean_retained_threat": 0.309736288719182,
+              "worst_retained": 0.6072912445510342
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.29042183626021467,
+              "worst_retained": 0.2911026577626093
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 0,
+              "penetrated": 8,
+              "mean_retained_threat": 0.5991002699264825,
+              "worst_retained": 0.6844640533985222
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 5,
+              "penetrated": 3,
+              "mean_retained_threat": 0.5697696613065839,
+              "worst_retained": 0.7084616615713352
+            }
+          }
+        },
+        "artillery-88": {
+          "cases": 8,
+          "A_best": {
+            "method": "dynamic_equilibrium",
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.28992508824136204,
+            "worst_retained": 0.29097090715116714
+          },
+          "B": {
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.03380711983510288,
+            "worst_retained": 0.03901404867891344
+          },
+          "C": {
+            "stopped": 0,
+            "degraded": 8,
+            "penetrated": 0,
+            "mean_retained_threat": 0.34789654728399033,
+            "worst_retained": 0.35972022777228274
+          },
+          "A_all": {
+            "destructive_interference": {
+              "stopped": 3,
+              "degraded": 5,
+              "penetrated": 0,
+              "mean_retained_threat": 0.3207957769500108,
+              "worst_retained": 0.5411217380021902
+            },
+            "dynamic_equilibrium": {
+              "stopped": 0,
+              "degraded": 8,
+              "penetrated": 0,
+              "mean_retained_threat": 0.28992508824136204,
+              "worst_retained": 0.29097090715116714
+            },
+            "pressure_equilibrium": {
+              "stopped": 0,
+              "degraded": 0,
+              "penetrated": 8,
+              "mean_retained_threat": 0.5866167345068884,
+              "worst_retained": 0.6717126391181288
+            },
+            "wave_field_nodes": {
+              "stopped": 0,
+              "degraded": 5,
+              "penetrated": 3,
+              "mean_retained_threat": 0.5222399011421159,
+              "worst_retained": 0.6539091408362582
+            }
+          }
+        }
+      }
+    },
+    "mortars": {
+      "cases": 40,
+      "A": {
+        "destructive_interference": {
+          "stopped": 24,
+          "degraded": 15,
+          "penetrated": 1,
+          "mean_retained_threat": 0.36821714681533,
+          "worst_retained": 0.6151631150043435
+        },
+        "dynamic_equilibrium": {
+          "stopped": 0,
+          "degraded": 40,
+          "penetrated": 0,
+          "mean_retained_threat": 0.33583881130094984,
+          "worst_retained": 0.4960832597216745
+        },
+        "pressure_equilibrium": {
+          "stopped": 24,
+          "degraded": 8,
+          "penetrated": 8,
+          "mean_retained_threat": 0.19259506199376575,
+          "worst_retained": 0.8555306545532188
+        },
+        "wave_field_nodes": {
+          "stopped": 7,
+          "degraded": 27,
+          "penetrated": 6,
+          "mean_retained_threat": 0.526726580674044,
+          "worst_retained": 0.7345456603402445
+        }
+      },
+      "A_aegis_alone": "NO ROAD",
+      "B": {
+        "stopped": 40,
+        "degraded": 0,
+        "penetrated": 0,
+        "mean_retained_threat": 0.015591866187729602,
+        "worst_retained": 0.034476108565066464
+      },
+      "C": {
+        "stopped": 21,
+        "degraded": 19,
+        "penetrated": 0,
+        "mean_retained_threat": 0.24401387642829167,
+        "worst_retained": 0.3647916228694084
+      },
+      "C_initial_matched": {
+        "stopped": 21,
+        "degraded": 19,
+        "penetrated": 0,
+        "mean_retained_threat": 0.24401387642829167,
+        "worst_retained": 0.3647916228694084
+      },
+      "C_states": {
+        "held_as_built": 40,
+        "inherent": 0,
+        "open_defect": 0,
+        "correction_trials": 0
+      }
+    },
+    "rockets_missiles": {
+      "cases": 40,
+      "A": {
+        "destructive_interference": {
+          "stopped": 17,
+          "degraded": 18,
+          "penetrated": 5,
+          "mean_retained_threat": 0.3335781648597661,
+          "worst_retained": 0.621526677184671
+        },
+        "dynamic_equilibrium": {
+          "stopped": 0,
+          "degraded": 40,
+          "penetrated": 0,
+          "mean_retained_threat": 0.29708371733817734,
+          "worst_retained": 0.32810647780780383
+        },
+        "pressure_equilibrium": {
+          "stopped": 10,
+          "degraded": 8,
+          "penetrated": 22,
+          "mean_retained_threat": 0.4135915808746552,
+          "worst_retained": 0.9799823293029079
+        },
+        "wave_field_nodes": {
+          "stopped": 0,
+          "degraded": 31,
+          "penetrated": 9,
+          "mean_retained_threat": 0.4980917847437974,
+          "worst_retained": 0.7098866500825499
+        }
+      },
+      "A_aegis_alone": "NO ROAD",
+      "B": {
+        "stopped": 40,
+        "degraded": 0,
+        "penetrated": 0,
+        "mean_retained_threat": 0.02729492362915032,
+        "worst_retained": 0.049274164027317054
+      },
+      "C": {
+        "stopped": 5,
+        "degraded": 35,
+        "penetrated": 0,
+        "mean_retained_threat": 0.32295168848886807,
+        "worst_retained": 0.3743085499491713
+      },
+      "C_initial_matched": {
+        "stopped": 5,
+        "degraded": 35,
+        "penetrated": 0,
+        "mean_retained_threat": 0.32295168848886807,
+        "worst_retained": 0.3743085499491713
+      },
+      "C_states": {
+        "held_as_built": 40,
+        "inherent": 0,
+        "open_defect": 0,
+        "correction_trials": 0
+      }
+    },
+    "grenades": {
+      "cases": 36,
+      "A": {
+        "destructive_interference": {
+          "stopped": 32,
+          "degraded": 4,
+          "penetrated": 0,
+          "mean_retained_threat": 0.3971041899595203,
+          "worst_retained": 0.6251649134916617
+        },
+        "dynamic_equilibrium": {
+          "stopped": 0,
+          "degraded": 36,
+          "penetrated": 0,
+          "mean_retained_threat": 0.46171878742890915,
+          "worst_retained": 0.5362279507017162
+        },
+        "pressure_equilibrium": {
+          "stopped": 36,
+          "degraded": 0,
+          "penetrated": 0,
+          "mean_retained_threat": 0.02552187023664205,
+          "worst_retained": 0.03755256224338953
+        },
+        "wave_field_nodes": {
+          "stopped": 20,
+          "degraded": 16,
+          "penetrated": 0,
+          "mean_retained_threat": 0.5965388439261639,
+          "worst_retained": 0.823966219376315
+        }
+      },
+      "A_aegis_alone": "NO ROAD",
+      "B": {
+        "stopped": 36,
+        "degraded": 0,
+        "penetrated": 0,
+        "mean_retained_threat": 0.0038289799095821827,
+        "worst_retained": 0.00540993357141093
+      },
+      "C": {
+        "stopped": 36,
+        "degraded": 0,
+        "penetrated": 0,
+        "mean_retained_threat": 0.055743356485741344,
+        "worst_retained": 0.1767731601483129
+      },
+      "C_initial_matched": {
+        "stopped": 36,
+        "degraded": 0,
+        "penetrated": 0,
+        "mean_retained_threat": 0.055743356485741344,
+        "worst_retained": 0.1767731601483129
+      },
+      "C_states": {
+        "held_as_built": 36,
+        "inherent": 0,
+        "open_defect": 0,
+        "correction_trials": 0
+      }
+    },
+    "autocannon": {
+      "cases": 40,
+      "A": {
+        "destructive_interference": {
+          "stopped": 10,
+          "degraded": 18,
+          "penetrated": 12,
+          "mean_retained_threat": 0.43141926645825723,
+          "worst_retained": 0.7373473997796978
+        },
+        "dynamic_equilibrium": {
+          "stopped": 0,
+          "degraded": 40,
+          "penetrated": 0,
+          "mean_retained_threat": 0.2920604700829353,
+          "worst_retained": 0.30015191797299084
+        },
+        "pressure_equilibrium": {
+          "stopped": 1,
+          "degraded": 13,
+          "penetrated": 26,
+          "mean_retained_threat": 0.4168103342477217,
+          "worst_retained": 0.7642432155030731
+        },
+        "wave_field_nodes": {
+          "stopped": 0,
+          "degraded": 32,
+          "penetrated": 8,
+          "mean_retained_threat": 0.48927158037553475,
+          "worst_retained": 0.7239446104801301
+        }
+      },
+      "A_aegis_alone": "NO ROAD",
+      "B": {
+        "stopped": 40,
+        "degraded": 0,
+        "penetrated": 0,
+        "mean_retained_threat": 0.028910091289419692,
+        "worst_retained": 0.033971794351267404
+      },
+      "C": {
+        "stopped": 0,
+        "degraded": 40,
+        "penetrated": 0,
+        "mean_retained_threat": 0.3320129896951477,
+        "worst_retained": 0.3658902658488781
+      },
+      "C_initial_matched": {
+        "stopped": 0,
+        "degraded": 40,
+        "penetrated": 0,
+        "mean_retained_threat": 0.3320129896951477,
+        "worst_retained": 0.3658902658488781
+      },
+      "C_states": {
+        "held_as_built": 40,
+        "inherent": 0,
+        "open_defect": 0,
+        "correction_trials": 0
+      }
+    }
+  },
+  "zero_audit": {
+    "coherence": 0,
+    "velocity": 0,
+    "threat": 0,
+    "min_coherence": 0.0557280900008412
+  },
+  "elapsed_s": 69.80675411224365
+}

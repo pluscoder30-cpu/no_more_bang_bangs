@@ -1,0 +1,444 @@
+road,threat_class,drive,config,case_id,name,method,status,state,retained,defect,why
+packet,artillery,8,A,ART37V001,artillery-37 variant 001 (seed 528 sweep),destructive_interference,penetrated,,0.5977373901146792,,penetrated
+packet,artillery,8,A,ART37V002,artillery-37 variant 002 (seed 528 sweep),destructive_interference,penetrated,,0.5829215335821644,,penetrated
+packet,artillery,8,A,ART37V004,artillery-37 variant 004 (seed 528 sweep),destructive_interference,penetrated,,0.6110626806129676,,penetrated
+packet,artillery,8,A,ART57N2,57mm HE-FRAG (S-60 AA),destructive_interference,penetrated,,0.6036080104506777,,penetrated
+packet,artillery,8,A,ART75V002,artillery-75 variant 002 (seed 528 sweep),destructive_interference,penetrated,,0.5937036954378659,,penetrated
+packet,artillery,8,A,ART85V004,artillery-85 variant 004 (seed 528 sweep),destructive_interference,penetrated,,0.6051417312184187,,penetrated
+packet,artillery,8,A,ART85V005,artillery-85 variant 005 (seed 528 sweep),destructive_interference,penetrated,,0.6072912445510342,,penetrated
+packet,artillery,8,A,ART105V003,artillery-105 variant 003 (seed 528 sweep),destructive_interference,penetrated,,0.5823582948350068,,penetrated
+packet,artillery,8,A,ART152V004,artillery-152 variant 004 (seed 528 sweep),destructive_interference,penetrated,,0.5661277511492758,,penetrated
+packet,artillery,8,A,ART155V005,artillery-155 variant 005 (seed 528 sweep),destructive_interference,penetrated,,0.5914427670579547,,penetrated
+packet,artillery,8,A,ART170V003,artillery-170 variant 003 (seed 528 sweep),destructive_interference,penetrated,,0.6052127468860283,,penetrated
+packet,artillery,8,A,ART203N1,203mm F-625 HE (B-4),destructive_interference,penetrated,,0.5851972106082728,,penetrated
+packet,artillery,8,A,ART305N1,305mm AP (12in/45 naval),destructive_interference,penetrated,,0.5669664249089181,,penetrated
+packet,artillery,8,A,ART305V003,artillery-305 variant 003 (seed 528 sweep),destructive_interference,penetrated,,0.5788043209386424,,penetrated
+packet,artillery,8,A,ART406V006,artillery-406 variant 006 (seed 528 sweep),destructive_interference,penetrated,,0.584917181825439,,penetrated
+packet,artillery,8,A,ART37N1,37mm HE (M1939 AA),pressure_equilibrium,penetrated,,0.3889548765956651,,penetrated
+packet,artillery,8,A,ART37V001,artillery-37 variant 001 (seed 528 sweep),pressure_equilibrium,penetrated,,0.41589651917984544,,penetrated
+packet,artillery,8,A,ART37V002,artillery-37 variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.3962506911669612,,penetrated
+packet,artillery,8,A,ART37V003,artillery-37 variant 003 (seed 528 sweep),pressure_equilibrium,penetrated,,0.35631670488084477,,penetrated
+packet,artillery,8,A,ART37V006,artillery-37 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.38564411416713196,,penetrated
+packet,artillery,8,A,ART57N1,57mm BR-271 AP (ZiS-2),pressure_equilibrium,penetrated,,0.5961559887640248,,penetrated
+packet,artillery,8,A,ART57N2,57mm HE-FRAG (S-60 AA),pressure_equilibrium,penetrated,,0.5092557968281775,,penetrated
+packet,artillery,8,A,ART57V001,artillery-57 variant 001 (seed 528 sweep),pressure_equilibrium,penetrated,,0.43520482520804343,,penetrated
+packet,artillery,8,A,ART57V002,artillery-57 variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5545011501307112,,penetrated
+packet,artillery,8,A,ART57V003,artillery-57 variant 003 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5464568285425272,,penetrated
+packet,artillery,8,A,ART57V004,artillery-57 variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.4490031789820859,,penetrated
+packet,artillery,8,A,ART57V005,artillery-57 variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.49327867550078297,,penetrated
+packet,artillery,8,A,ART57V006,artillery-57 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5569353035765642,,penetrated
+packet,artillery,8,A,ART75N2,75mm Pzgr. (KwK 40),pressure_equilibrium,penetrated,,0.5095609622796871,,penetrated
+packet,artillery,8,A,ART75V002,artillery-75 variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.38172353908155143,,penetrated
+packet,artillery,8,A,ART75V004,artillery-75 variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5005476865696691,,penetrated
+packet,artillery,8,A,ART75V006,artillery-75 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5493193162994997,,penetrated
+packet,artillery,8,A,ART76N1,76.2mm BR-350 AP (F-34),pressure_equilibrium,penetrated,,0.4310817777909221,,penetrated
+packet,artillery,8,A,ART76N2,76.2mm OF-350 HE (ZiS-3),pressure_equilibrium,penetrated,,0.43789349567991254,,penetrated
+packet,artillery,8,A,ART76V001,artillery-76 variant 001 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5450642187154735,,penetrated
+packet,artillery,8,A,ART76V002,artillery-76 variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.4830148137078712,,penetrated
+packet,artillery,8,A,ART76V003,artillery-76 variant 003 (seed 528 sweep),pressure_equilibrium,penetrated,,0.39515799289641707,,penetrated
+packet,artillery,8,A,ART76V004,artillery-76 variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5119047139488653,,penetrated
+packet,artillery,8,A,ART76V005,artillery-76 variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.40180007784304833,,penetrated
+packet,artillery,8,A,ART76V006,artillery-76 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5744427217458313,,penetrated
+packet,artillery,8,A,ART85N1,85mm BR-365 AP (D-44),pressure_equilibrium,penetrated,,0.5554730517943213,,penetrated
+packet,artillery,8,A,ART85N2,85mm O-365 HE,pressure_equilibrium,penetrated,,0.5650385950768332,,penetrated
+packet,artillery,8,A,ART85V001,artillery-85 variant 001 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6389045533557346,,penetrated
+packet,artillery,8,A,ART85V002,artillery-85 variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5350874894529462,,penetrated
+packet,artillery,8,A,ART85V003,artillery-85 variant 003 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6844640533985222,,penetrated
+packet,artillery,8,A,ART85V004,artillery-85 variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5719465349480816,,penetrated
+packet,artillery,8,A,ART85V005,artillery-85 variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5833983616889606,,penetrated
+packet,artillery,8,A,ART85V006,artillery-85 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6584895196964605,,penetrated
+packet,artillery,8,A,ART88N1,88mm Pzgr.39 (FlaK 36),pressure_equilibrium,penetrated,,0.5803864968967183,,penetrated
+packet,artillery,8,A,ART88N2,88mm Pzgr.39/43 (KwK 43),pressure_equilibrium,penetrated,,0.6717126391181288,,penetrated
+packet,artillery,8,A,ART88V001,artillery-88 variant 001 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5866500074987483,,penetrated
+packet,artillery,8,A,ART88V002,artillery-88 variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.589883665870737,,penetrated
+packet,artillery,8,A,ART88V003,artillery-88 variant 003 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5748191833674082,,penetrated
+packet,artillery,8,A,ART88V004,artillery-88 variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5956931426483391,,penetrated
+packet,artillery,8,A,ART88V005,artillery-88 variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6110361661086531,,penetrated
+packet,artillery,8,A,ART88V006,artillery-88 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.48275257454637505,,penetrated
+packet,artillery,8,A,ART100N1,100mm BR-412 AP (BS-3),pressure_equilibrium,penetrated,,0.6646569921712725,,penetrated
+packet,artillery,8,A,ART100N2,100mm OF-412 HE (KS-19),pressure_equilibrium,penetrated,,0.6628878667958212,,penetrated
+packet,artillery,8,A,ART100V001,artillery-100 variant 001 (seed 528 sweep),pressure_equilibrium,penetrated,,0.681125594021154,,penetrated
+packet,artillery,8,A,ART100V002,artillery-100 variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6894248918875605,,penetrated
+packet,artillery,8,A,ART100V003,artillery-100 variant 003 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6715554527551739,,penetrated
+packet,artillery,8,A,ART100V004,artillery-100 variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6584540183053815,,penetrated
+packet,artillery,8,A,ART100V005,artillery-100 variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6932508831256443,,penetrated
+packet,artillery,8,A,ART100V006,artillery-100 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6765928423454945,,penetrated
+packet,artillery,8,A,ART105N1,105mm M1 HE (M2A1 howitzer),pressure_equilibrium,penetrated,,0.33790844395948594,,penetrated
+packet,artillery,8,A,ART105V001,artillery-105 variant 001 (seed 528 sweep),pressure_equilibrium,penetrated,,0.39528501397917337,,penetrated
+packet,artillery,8,A,ART105V002,artillery-105 variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.3486515825091162,,penetrated
+packet,artillery,8,A,ART105V003,artillery-105 variant 003 (seed 528 sweep),pressure_equilibrium,penetrated,,0.36335728640462667,,penetrated
+packet,artillery,8,A,ART105V004,artillery-105 variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.4254450478744526,,penetrated
+packet,artillery,8,A,ART105V005,artillery-105 variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5736593094599336,,penetrated
+packet,artillery,8,A,ART105V006,artillery-105 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5219129063721879,,penetrated
+packet,artillery,8,A,ART122N1,122mm OF-471 HE (M-30),pressure_equilibrium,penetrated,,0.3741998187699138,,penetrated
+packet,artillery,8,A,ART122N2,122mm BR-471 AP (A-19),pressure_equilibrium,penetrated,,0.6154021562624133,,penetrated
+packet,artillery,8,A,ART122V001,artillery-122 variant 001 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5485265865572693,,penetrated
+packet,artillery,8,A,ART122V002,artillery-122 variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.4800548128270134,,penetrated
+packet,artillery,8,A,ART122V003,artillery-122 variant 003 (seed 528 sweep),pressure_equilibrium,penetrated,,0.4909286754609232,,penetrated
+packet,artillery,8,A,ART122V004,artillery-122 variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.39083833609229546,,penetrated
+packet,artillery,8,A,ART122V005,artillery-122 variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.4914359270622925,,penetrated
+packet,artillery,8,A,ART122V006,artillery-122 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.41291639225393384,,penetrated
+packet,artillery,8,A,ART130N1,130mm OF-482 HE (M-46),pressure_equilibrium,penetrated,,0.7265041777096195,,penetrated
+packet,artillery,8,A,ART130N2,130mm BR-482 AP (M-46),pressure_equilibrium,penetrated,,0.7265041777096195,,penetrated
+packet,artillery,8,A,ART130V001,artillery-130 variant 001 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7438029370340293,,penetrated
+packet,artillery,8,A,ART130V002,artillery-130 variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7262667932968975,,penetrated
+packet,artillery,8,A,ART130V003,artillery-130 variant 003 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7316535627866418,,penetrated
+packet,artillery,8,A,ART130V004,artillery-130 variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7276924811222932,,penetrated
+packet,artillery,8,A,ART130V005,artillery-130 variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7174222822835677,,penetrated
+packet,artillery,8,A,ART130V006,artillery-130 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7240108943610579,,penetrated
+packet,artillery,8,A,ART152N1,152mm OF-530 HE (ML-20),pressure_equilibrium,penetrated,,0.5610482476786173,,penetrated
+packet,artillery,8,A,ART152N2,152mm OF-540 HE (2A65),pressure_equilibrium,penetrated,,0.6684020055142107,,penetrated
+packet,artillery,8,A,ART152V001,artillery-152 variant 001 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5249019431167793,,penetrated
+packet,artillery,8,A,ART152V002,artillery-152 variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6126773283340204,,penetrated
+packet,artillery,8,A,ART152V003,artillery-152 variant 003 (seed 528 sweep),pressure_equilibrium,penetrated,,0.676451741484458,,penetrated
+packet,artillery,8,A,ART152V004,artillery-152 variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6190933367666018,,penetrated
+packet,artillery,8,A,ART152V005,artillery-152 variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6685530244881246,,penetrated
+packet,artillery,8,A,ART152V006,artillery-152 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6203078564524609,,penetrated
+packet,artillery,8,A,ART155N1,155mm M107 HE (M109),pressure_equilibrium,penetrated,,0.570358044710829,,penetrated
+packet,artillery,8,A,ART155N2,155mm M795 HE (M777),pressure_equilibrium,penetrated,,0.674576925997093,,penetrated
+packet,artillery,8,A,ART155V001,artillery-155 variant 001 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6186736309648682,,penetrated
+packet,artillery,8,A,ART155V002,artillery-155 variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.4907603310837509,,penetrated
+packet,artillery,8,A,ART155V003,artillery-155 variant 003 (seed 528 sweep),pressure_equilibrium,penetrated,,0.47279292228270287,,penetrated
+packet,artillery,8,A,ART155V004,artillery-155 variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5829571568952425,,penetrated
+packet,artillery,8,A,ART155V005,artillery-155 variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.48471969016350197,,penetrated
+packet,artillery,8,A,ART155V006,artillery-155 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6065923560293234,,penetrated
+packet,artillery,8,A,ART170N1,170mm Sprgr. (17cm K 18),pressure_equilibrium,penetrated,,0.7575842130679902,,penetrated
+packet,artillery,8,A,ART170N2,170mm Pzgr. (17cm K 18),pressure_equilibrium,penetrated,,0.7427766649069686,,penetrated
+packet,artillery,8,A,ART170V001,artillery-170 variant 001 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7419776304362157,,penetrated
+packet,artillery,8,A,ART170V002,artillery-170 variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7433752074337485,,penetrated
+packet,artillery,8,A,ART170V003,artillery-170 variant 003 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7333414610279739,,penetrated
+packet,artillery,8,A,ART170V004,artillery-170 variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7389145294537729,,penetrated
+packet,artillery,8,A,ART170V005,artillery-170 variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7526701481299841,,penetrated
+packet,artillery,8,A,ART170V006,artillery-170 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7428158962968227,,penetrated
+packet,artillery,8,A,ART180N1,180mm G-832 HE (S-23),pressure_equilibrium,penetrated,,0.7256033140386431,,penetrated
+packet,artillery,8,A,ART180N2,180mm HE (SM-55 naval),pressure_equilibrium,penetrated,,0.7631163167755929,,penetrated
+packet,artillery,8,A,ART180V001,artillery-180 variant 001 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7397764153946842,,penetrated
+packet,artillery,8,A,ART180V002,artillery-180 variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7401677749109032,,penetrated
+packet,artillery,8,A,ART180V003,artillery-180 variant 003 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7361822117356428,,penetrated
+packet,artillery,8,A,ART180V004,artillery-180 variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7543632943156503,,penetrated
+packet,artillery,8,A,ART180V005,artillery-180 variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7593144321431611,,penetrated
+packet,artillery,8,A,ART180V006,artillery-180 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7491598459028891,,penetrated
+packet,artillery,8,A,ART203N1,203mm F-625 HE (B-4),pressure_equilibrium,penetrated,,0.5856419809410874,,penetrated
+packet,artillery,8,A,ART203N2,203mm M106 HE (M110),pressure_equilibrium,penetrated,,0.6410854208334099,,penetrated
+packet,artillery,8,A,ART203V001,artillery-203 variant 001 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6214835463478232,,penetrated
+packet,artillery,8,A,ART203V002,artillery-203 variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6220971656889049,,penetrated
+packet,artillery,8,A,ART203V003,artillery-203 variant 003 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7525721091691663,,penetrated
+packet,artillery,8,A,ART203V004,artillery-203 variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6297358431940141,,penetrated
+packet,artillery,8,A,ART203V005,artillery-203 variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6896258867672729,,penetrated
+packet,artillery,8,A,ART203V006,artillery-203 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7568575481887748,,penetrated
+packet,artillery,8,A,ART210N1,210mm Sprgr. (21cm Mrs 18),pressure_equilibrium,penetrated,,0.5626351360423935,,penetrated
+packet,artillery,8,A,ART210N2,210mm HE (21cm K 38),pressure_equilibrium,penetrated,,0.7755967668191642,,penetrated
+packet,artillery,8,A,ART210V001,artillery-210 variant 001 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7904115243242458,,penetrated
+packet,artillery,8,A,ART210V002,artillery-210 variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7340946208405161,,penetrated
+packet,artillery,8,A,ART210V003,artillery-210 variant 003 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6246055096690114,,penetrated
+packet,artillery,8,A,ART210V004,artillery-210 variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7784291727086577,,penetrated
+packet,artillery,8,A,ART210V005,artillery-210 variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7233095260983448,,penetrated
+packet,artillery,8,A,ART210V006,artillery-210 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6574157418098322,,penetrated
+packet,artillery,8,A,ART240N1,240mm HE (M1918 howitzer),pressure_equilibrium,penetrated,,0.539474644294313,,penetrated
+packet,artillery,8,A,ART240N2,240mm AP (24cm SK L/40),pressure_equilibrium,penetrated,,0.6459461870469678,,penetrated
+packet,artillery,8,A,ART240V001,artillery-240 variant 001 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5873900129567419,,penetrated
+packet,artillery,8,A,ART240V002,artillery-240 variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6510114263084108,,penetrated
+packet,artillery,8,A,ART240V003,artillery-240 variant 003 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5792359179450514,,penetrated
+packet,artillery,8,A,ART240V004,artillery-240 variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5594337880374406,,penetrated
+packet,artillery,8,A,ART240V005,artillery-240 variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5782561036072484,,penetrated
+packet,artillery,8,A,ART240V006,artillery-240 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6100101438076669,,penetrated
+packet,artillery,8,A,ART280N1,280mm M67 (M65 Atomic Cannon),pressure_equilibrium,penetrated,,0.7587072730369747,,penetrated
+packet,artillery,8,A,ART280N2,280mm AP (28cm SK L/50),pressure_equilibrium,penetrated,,0.8219377814291415,,penetrated
+packet,artillery,8,A,ART280V001,artillery-280 variant 001 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8039340577327005,,penetrated
+packet,artillery,8,A,ART280V002,artillery-280 variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7466537047533071,,penetrated
+packet,artillery,8,A,ART280V003,artillery-280 variant 003 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7943716192975697,,penetrated
+packet,artillery,8,A,ART280V004,artillery-280 variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7626626644694378,,penetrated
+packet,artillery,8,A,ART280V005,artillery-280 variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8179959176395961,,penetrated
+packet,artillery,8,A,ART280V006,artillery-280 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7869420349508797,,penetrated
+packet,artillery,8,A,ART305N1,305mm AP (12in/45 naval),pressure_equilibrium,penetrated,,0.7896779511109214,,penetrated
+packet,artillery,8,A,ART305N2,305mm HE (Br-18 howitzer),pressure_equilibrium,penetrated,,0.6094493794378467,,penetrated
+packet,artillery,8,A,ART305V001,artillery-305 variant 001 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6359302853361041,,penetrated
+packet,artillery,8,A,ART305V002,artillery-305 variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7554932330052204,,penetrated
+packet,artillery,8,A,ART305V003,artillery-305 variant 003 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8402244879878259,,penetrated
+packet,artillery,8,A,ART305V004,artillery-305 variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7921860357077419,,penetrated
+packet,artillery,8,A,ART305V005,artillery-305 variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6627503515773838,,penetrated
+packet,artillery,8,A,ART305V006,artillery-305 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7471801231663967,,penetrated
+packet,artillery,8,A,ART356N1,356mm AP (14in/45 naval),pressure_equilibrium,penetrated,,0.8291287674573818,,penetrated
+packet,artillery,8,A,ART356N2,356mm AP (14in/50 naval),pressure_equilibrium,penetrated,,0.8490069307642132,,penetrated
+packet,artillery,8,A,ART356V001,artillery-356 variant 001 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8176559053228155,,penetrated
+packet,artillery,8,A,ART356V002,artillery-356 variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8083300842028422,,penetrated
+packet,artillery,8,A,ART356V003,artillery-356 variant 003 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8094183503383763,,penetrated
+packet,artillery,8,A,ART356V004,artillery-356 variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.842179468231142,,penetrated
+packet,artillery,8,A,ART356V005,artillery-356 variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8263929253874174,,penetrated
+packet,artillery,8,A,ART356V006,artillery-356 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8208277040664822,,penetrated
+packet,artillery,8,A,ART380N1,380mm Psgr. (38cm SK C/34),pressure_equilibrium,penetrated,,0.8521422033747481,,penetrated
+packet,artillery,8,A,ART380N2,380mm HE (15in/42 naval),pressure_equilibrium,penetrated,,0.8415408138048847,,penetrated
+packet,artillery,8,A,ART380V001,artillery-380 variant 001 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8621887804490871,,penetrated
+packet,artillery,8,A,ART380V002,artillery-380 variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.859099858120896,,penetrated
+packet,artillery,8,A,ART380V003,artillery-380 variant 003 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8595806570476524,,penetrated
+packet,artillery,8,A,ART380V004,artillery-380 variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8167167998297128,,penetrated
+packet,artillery,8,A,ART380V005,artillery-380 variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8555119752040137,,penetrated
+packet,artillery,8,A,ART380V006,artillery-380 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8490800833102745,,penetrated
+packet,artillery,8,A,ART406N1,406mm Mk 8 AP (16in/50),pressure_equilibrium,penetrated,,0.8699846230932086,,penetrated
+packet,artillery,8,A,ART406N2,406mm Mk 13 HC (16in/50),pressure_equilibrium,penetrated,,0.8447803574976815,,penetrated
+packet,artillery,8,A,ART406V001,artillery-406 variant 001 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8649167145052301,,penetrated
+packet,artillery,8,A,ART406V002,artillery-406 variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8485652337497817,,penetrated
+packet,artillery,8,A,ART406V003,artillery-406 variant 003 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8658503972469375,,penetrated
+packet,artillery,8,A,ART406V004,artillery-406 variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8539857326289413,,penetrated
+packet,artillery,8,A,ART406V005,artillery-406 variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8677220835183747,,penetrated
+packet,artillery,8,A,ART406V006,artillery-406 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8292804105066186,,penetrated
+packet,artillery,8,A,ART460N1,460mm Type 91 AP (18.1in),pressure_equilibrium,penetrated,,0.8667149383055925,,penetrated
+packet,artillery,8,A,ART460N2,460mm Type 0 HE (18.1in),pressure_equilibrium,penetrated,,0.8656411870214284,,penetrated
+packet,artillery,8,A,ART460V001,artillery-460 variant 001 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8606304988060586,,penetrated
+packet,artillery,8,A,ART460V002,artillery-460 variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8437411524032491,,penetrated
+packet,artillery,8,A,ART460V003,artillery-460 variant 003 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8443907721508319,,penetrated
+packet,artillery,8,A,ART460V004,artillery-460 variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8518936340148352,,penetrated
+packet,artillery,8,A,ART460V005,artillery-460 variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8552917495918608,,penetrated
+packet,artillery,8,A,ART460V006,artillery-460 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8654327952405532,,penetrated
+packet,artillery,8,A,ART600N2,"600mm l.Gr. (Karl-Gerät, siege mortar)",pressure_equilibrium,penetrated,,0.3686876856948478,,penetrated
+packet,artillery,8,A,ART600V001,artillery-600 variant 001 (seed 528 sweep),pressure_equilibrium,penetrated,,0.37107247223150086,,penetrated
+packet,artillery,8,A,ART600V004,artillery-600 variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.3785528032062873,,penetrated
+packet,artillery,8,A,ART600V005,artillery-600 variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.3426566703945301,,penetrated
+packet,artillery,8,A,ART600V006,artillery-600 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.4133445007703666,,penetrated
+packet,artillery,8,A,ART800N1,800mm AP (Schwerer Gustav),pressure_equilibrium,penetrated,,0.8992985757303826,coherence,penetrated
+packet,artillery,8,A,ART800N2,800mm HE (Schwerer Gustav),pressure_equilibrium,penetrated,,0.8861682367619703,,penetrated
+packet,artillery,8,A,ART800V001,artillery-800 variant 001 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8552905265841441,,penetrated
+packet,artillery,8,A,ART800V002,artillery-800 variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.9046847598168692,coherence,penetrated
+packet,artillery,8,A,ART800V003,artillery-800 variant 003 (seed 528 sweep),pressure_equilibrium,penetrated,,0.9047545431257852,coherence,penetrated
+packet,artillery,8,A,ART800V004,artillery-800 variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8704717497622669,,penetrated
+packet,artillery,8,A,ART800V005,artillery-800 variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8808129026805211,,penetrated
+packet,artillery,8,A,ART800V006,artillery-800 variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8978132645497754,coherence,penetrated
+packet,artillery,8,A,ART37V006,artillery-37 variant 006 (seed 528 sweep),wave_field_nodes,penetrated,,0.6291379432131825,,penetrated
+packet,artillery,8,A,ART57V005,artillery-57 variant 005 (seed 528 sweep),wave_field_nodes,penetrated,,0.6845715464675629,,penetrated
+packet,artillery,8,A,ART75V001,artillery-75 variant 001 (seed 528 sweep),wave_field_nodes,penetrated,,0.6727947214124675,,penetrated
+packet,artillery,8,A,ART75V005,artillery-75 variant 005 (seed 528 sweep),wave_field_nodes,penetrated,,0.6727084782023358,,penetrated
+packet,artillery,8,A,ART76V001,artillery-76 variant 001 (seed 528 sweep),wave_field_nodes,penetrated,,0.6878164743831309,,penetrated
+packet,artillery,8,A,ART76V005,artillery-76 variant 005 (seed 528 sweep),wave_field_nodes,penetrated,,0.7011636011051084,,penetrated
+packet,artillery,8,A,ART76V006,artillery-76 variant 006 (seed 528 sweep),wave_field_nodes,penetrated,,0.6706315241162554,,penetrated
+packet,artillery,8,A,ART85V002,artillery-85 variant 002 (seed 528 sweep),wave_field_nodes,penetrated,,0.6993798172957408,,penetrated
+packet,artillery,8,A,ART85V003,artillery-85 variant 003 (seed 528 sweep),wave_field_nodes,penetrated,,0.6954647775764908,,penetrated
+packet,artillery,8,A,ART85V004,artillery-85 variant 004 (seed 528 sweep),wave_field_nodes,penetrated,,0.7084616615713352,,penetrated
+packet,artillery,8,A,ART88V001,artillery-88 variant 001 (seed 528 sweep),wave_field_nodes,penetrated,,0.601131731491695,,penetrated
+packet,artillery,8,A,ART88V005,artillery-88 variant 005 (seed 528 sweep),wave_field_nodes,penetrated,,0.6309575113157813,,penetrated
+packet,artillery,8,A,ART88V006,artillery-88 variant 006 (seed 528 sweep),wave_field_nodes,penetrated,,0.6539091408362582,,penetrated
+packet,artillery,8,A,ART100V001,artillery-100 variant 001 (seed 528 sweep),wave_field_nodes,penetrated,,0.6721649075746149,,penetrated
+packet,artillery,8,A,ART105V001,artillery-105 variant 001 (seed 528 sweep),wave_field_nodes,penetrated,,0.7163228982721499,,penetrated
+packet,artillery,8,A,ART105V002,artillery-105 variant 002 (seed 528 sweep),wave_field_nodes,penetrated,,0.7203719086474698,,penetrated
+packet,artillery,8,A,ART122V006,artillery-122 variant 006 (seed 528 sweep),wave_field_nodes,penetrated,,0.598513522004012,,penetrated
+packet,artillery,8,A,ART130V001,artillery-130 variant 001 (seed 528 sweep),wave_field_nodes,penetrated,,0.6714530731186849,,penetrated
+packet,artillery,8,A,ART130V006,artillery-130 variant 006 (seed 528 sweep),wave_field_nodes,penetrated,,0.5935825247590772,,penetrated
+packet,artillery,8,A,ART152V003,artillery-152 variant 003 (seed 528 sweep),wave_field_nodes,penetrated,,0.637836981388554,,penetrated
+packet,artillery,8,A,ART170V001,artillery-170 variant 001 (seed 528 sweep),wave_field_nodes,penetrated,,0.6083367102878244,,penetrated
+packet,artillery,8,A,ART170V004,artillery-170 variant 004 (seed 528 sweep),wave_field_nodes,penetrated,,0.7034651681707027,,penetrated
+packet,artillery,8,A,ART170V005,artillery-170 variant 005 (seed 528 sweep),wave_field_nodes,penetrated,,0.6699123924367028,,penetrated
+packet,artillery,8,A,ART170V006,artillery-170 variant 006 (seed 528 sweep),wave_field_nodes,penetrated,,0.6656458311623041,,penetrated
+packet,artillery,8,A,ART180V003,artillery-180 variant 003 (seed 528 sweep),wave_field_nodes,penetrated,,0.6655800395237872,,penetrated
+packet,artillery,8,A,ART203V002,artillery-203 variant 002 (seed 528 sweep),wave_field_nodes,penetrated,,0.6066637341102579,,penetrated
+packet,artillery,8,A,ART203V004,artillery-203 variant 004 (seed 528 sweep),wave_field_nodes,penetrated,,0.6427096839765529,,penetrated
+packet,artillery,8,A,ART203V005,artillery-203 variant 005 (seed 528 sweep),wave_field_nodes,penetrated,,0.5701111534805429,,penetrated
+packet,artillery,8,A,ART203V006,artillery-203 variant 006 (seed 528 sweep),wave_field_nodes,penetrated,,0.5886022453315838,,penetrated
+packet,artillery,8,A,ART210V003,artillery-210 variant 003 (seed 528 sweep),wave_field_nodes,penetrated,,0.6286468539197455,,penetrated
+packet,artillery,8,A,ART240V003,artillery-240 variant 003 (seed 528 sweep),wave_field_nodes,penetrated,,0.5903267646591961,,penetrated
+packet,artillery,8,A,ART240V004,artillery-240 variant 004 (seed 528 sweep),wave_field_nodes,penetrated,,0.7105701856139495,,penetrated
+packet,artillery,8,A,ART280V006,artillery-280 variant 006 (seed 528 sweep),wave_field_nodes,penetrated,,0.5839521127365709,,penetrated
+packet,artillery,8,A,ART305V004,artillery-305 variant 004 (seed 528 sweep),wave_field_nodes,penetrated,,0.7141091816168379,,penetrated
+packet,artillery,8,A,ART356V003,artillery-356 variant 003 (seed 528 sweep),wave_field_nodes,penetrated,,0.6963186884715874,,penetrated
+packet,artillery,8,A,ART356V004,artillery-356 variant 004 (seed 528 sweep),wave_field_nodes,penetrated,,0.6558103400074953,,penetrated
+packet,artillery,8,A,ART380V002,artillery-380 variant 002 (seed 528 sweep),wave_field_nodes,penetrated,,0.563916316775479,,penetrated
+packet,artillery,8,A,ART380V006,artillery-380 variant 006 (seed 528 sweep),wave_field_nodes,penetrated,,0.5920902011787578,,penetrated
+packet,artillery,8,A,ART406V003,artillery-406 variant 003 (seed 528 sweep),wave_field_nodes,penetrated,,0.6112449832062926,,penetrated
+packet,artillery,8,A,ART406V004,artillery-406 variant 004 (seed 528 sweep),wave_field_nodes,penetrated,,0.7191020801455514,,penetrated
+packet,artillery,8,A,ART406V006,artillery-406 variant 006 (seed 528 sweep),wave_field_nodes,penetrated,,0.6957818135203706,,penetrated
+packet,artillery,8,A,ART460V003,artillery-460 variant 003 (seed 528 sweep),wave_field_nodes,penetrated,,0.573793161951598,,penetrated
+packet,artillery,8,A,ART460V004,artillery-460 variant 004 (seed 528 sweep),wave_field_nodes,penetrated,,0.5924904708413395,,penetrated
+packet,artillery,8,A,ART460V005,artillery-460 variant 005 (seed 528 sweep),wave_field_nodes,penetrated,,0.5649202405347183,,penetrated
+packet,artillery,8,A,ART600V001,artillery-600 variant 001 (seed 528 sweep),wave_field_nodes,penetrated,,0.6915096695526071,,penetrated
+packet,artillery,8,A,ART600V003,artillery-600 variant 003 (seed 528 sweep),wave_field_nodes,penetrated,,0.6982397129616784,,penetrated
+packet,artillery,8,A,ART800V002,artillery-800 variant 002 (seed 528 sweep),wave_field_nodes,penetrated,,0.7079841192595748,,penetrated
+packet,mortars,8,A,MORV011,mortars variant 011 (seed 528 sweep),destructive_interference,penetrated,,0.6143791445639812,,penetrated
+packet,mortars,8,A,MORV006,mortars variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.3571950732776708,,penetrated
+packet,mortars,8,A,MORV009,mortars variant 009 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7667800250376908,,penetrated
+packet,mortars,8,A,MORV016,mortars variant 016 (seed 528 sweep),pressure_equilibrium,penetrated,,0.4037096069083315,,penetrated
+packet,mortars,8,A,MORV019,mortars variant 019 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6831376955856094,,penetrated
+packet,mortars,8,A,MORV023,mortars variant 023 (seed 528 sweep),pressure_equilibrium,penetrated,,0.39324429294151814,,penetrated
+packet,mortars,8,A,MORV024,mortars variant 024 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5455322725376492,,penetrated
+packet,mortars,8,A,MORV026,mortars variant 026 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6418388584890475,,penetrated
+packet,mortars,8,A,MORV031,mortars variant 031 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8555306545532188,,penetrated
+packet,mortars,8,A,MORV006,mortars variant 006 (seed 528 sweep),wave_field_nodes,penetrated,,0.6824142237064059,,penetrated
+packet,mortars,8,A,MORV007,mortars variant 007 (seed 528 sweep),wave_field_nodes,penetrated,,0.7115097847841557,,penetrated
+packet,mortars,8,A,MORV012,mortars variant 012 (seed 528 sweep),wave_field_nodes,penetrated,,0.712579671724076,,penetrated
+packet,mortars,8,A,MORV019,mortars variant 019 (seed 528 sweep),wave_field_nodes,penetrated,,0.6805413309014562,,penetrated
+packet,mortars,8,A,MORV024,mortars variant 024 (seed 528 sweep),wave_field_nodes,penetrated,,0.6332946521786315,,penetrated
+packet,mortars,8,A,MORV032,mortars variant 032 (seed 528 sweep),wave_field_nodes,penetrated,,0.7345456603402445,,penetrated
+packet,rockets_missiles,8,A,RKTV007,rockets_missiles variant 007 (seed 528 sweep),destructive_interference,penetrated,,0.6121016118736575,,penetrated
+packet,rockets_missiles,8,A,RKTV008,rockets_missiles variant 008 (seed 528 sweep),destructive_interference,penetrated,,0.621526677184671,,penetrated
+packet,rockets_missiles,8,A,RKTV012,rockets_missiles variant 012 (seed 528 sweep),destructive_interference,penetrated,,0.6111250604158674,,penetrated
+packet,rockets_missiles,8,A,RKTV027,rockets_missiles variant 027 (seed 528 sweep),destructive_interference,penetrated,,0.5997114197074974,,penetrated
+packet,rockets_missiles,8,A,RKTV031,rockets_missiles variant 031 (seed 528 sweep),destructive_interference,penetrated,,0.6152543268159815,,penetrated
+packet,rockets_missiles,8,A,RKTN02,FIM-92 Stinger (flight body),pressure_equilibrium,penetrated,,0.6452571412199294,,penetrated
+packet,rockets_missiles,8,A,RKTN03,9K38 Igla (flight body),pressure_equilibrium,penetrated,,0.581849658850089,,penetrated
+packet,rockets_missiles,8,A,RKTN07,9M22 Grad rocket (flight body),pressure_equilibrium,penetrated,,0.7681875804744386,,penetrated
+packet,rockets_missiles,8,A,RKTN08,M31 GMLRS rocket (flight body),pressure_equilibrium,penetrated,,0.8669638882449002,,penetrated
+packet,rockets_missiles,8,A,RKTV004,rockets_missiles variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.4325018361455747,,penetrated
+packet,rockets_missiles,8,A,RKTV005,rockets_missiles variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.46420796026035893,,penetrated
+packet,rockets_missiles,8,A,RKTV006,rockets_missiles variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.43187086211226644,,penetrated
+packet,rockets_missiles,8,A,RKTV008,rockets_missiles variant 008 (seed 528 sweep),pressure_equilibrium,penetrated,,0.9799823293029079,coherence,penetrated
+packet,rockets_missiles,8,A,RKTV010,rockets_missiles variant 010 (seed 528 sweep),pressure_equilibrium,penetrated,,0.9454088767454312,coherence,penetrated
+packet,rockets_missiles,8,A,RKTV011,rockets_missiles variant 011 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8436536117548319,,penetrated
+packet,rockets_missiles,8,A,RKTV012,rockets_missiles variant 012 (seed 528 sweep),pressure_equilibrium,penetrated,,0.8995737459726126,coherence,penetrated
+packet,rockets_missiles,8,A,RKTV014,rockets_missiles variant 014 (seed 528 sweep),pressure_equilibrium,penetrated,,0.4726133371888532,,penetrated
+packet,rockets_missiles,8,A,RKTV015,rockets_missiles variant 015 (seed 528 sweep),pressure_equilibrium,penetrated,,0.42071022324042145,,penetrated
+packet,rockets_missiles,8,A,RKTV016,rockets_missiles variant 016 (seed 528 sweep),pressure_equilibrium,penetrated,,0.3444112330131583,,penetrated
+packet,rockets_missiles,8,A,RKTV020,rockets_missiles variant 020 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7771310145400252,,penetrated
+packet,rockets_missiles,8,A,RKTV021,rockets_missiles variant 021 (seed 528 sweep),pressure_equilibrium,penetrated,,0.49351120864851344,,penetrated
+packet,rockets_missiles,8,A,RKTV022,rockets_missiles variant 022 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6853870468873975,,penetrated
+packet,rockets_missiles,8,A,RKTV024,rockets_missiles variant 024 (seed 528 sweep),pressure_equilibrium,penetrated,,0.38949530512741415,,penetrated
+packet,rockets_missiles,8,A,RKTV026,rockets_missiles variant 026 (seed 528 sweep),pressure_equilibrium,penetrated,,0.33859492322392504,,penetrated
+packet,rockets_missiles,8,A,RKTV029,rockets_missiles variant 029 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6669746954433428,,penetrated
+packet,rockets_missiles,8,A,RKTV031,rockets_missiles variant 031 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6944232997214534,,penetrated
+packet,rockets_missiles,8,A,RKTV032,rockets_missiles variant 032 (seed 528 sweep),pressure_equilibrium,penetrated,,0.33383123554739164,,penetrated
+packet,rockets_missiles,8,A,RKTV002,rockets_missiles variant 002 (seed 528 sweep),wave_field_nodes,penetrated,,0.7016234790815139,,penetrated
+packet,rockets_missiles,8,A,RKTV010,rockets_missiles variant 010 (seed 528 sweep),wave_field_nodes,penetrated,,0.5712135468324241,,penetrated
+packet,rockets_missiles,8,A,RKTV016,rockets_missiles variant 016 (seed 528 sweep),wave_field_nodes,penetrated,,0.6774196805554966,,penetrated
+packet,rockets_missiles,8,A,RKTV018,rockets_missiles variant 018 (seed 528 sweep),wave_field_nodes,penetrated,,0.6165123514508452,,penetrated
+packet,rockets_missiles,8,A,RKTV020,rockets_missiles variant 020 (seed 528 sweep),wave_field_nodes,penetrated,,0.7098866500825499,,penetrated
+packet,rockets_missiles,8,A,RKTV026,rockets_missiles variant 026 (seed 528 sweep),wave_field_nodes,penetrated,,0.6109493755165215,,penetrated
+packet,rockets_missiles,8,A,RKTV029,rockets_missiles variant 029 (seed 528 sweep),wave_field_nodes,penetrated,,0.6964314376798462,,penetrated
+packet,rockets_missiles,8,A,RKTV030,rockets_missiles variant 030 (seed 528 sweep),wave_field_nodes,penetrated,,0.6008369226456037,,penetrated
+packet,rockets_missiles,8,A,RKTV031,rockets_missiles variant 031 (seed 528 sweep),wave_field_nodes,penetrated,,0.602587162969314,,penetrated
+packet,autocannon,8,A,AUTN03,23x115 (NR-23),destructive_interference,penetrated,,0.6116198516314078,,penetrated
+packet,autocannon,8,A,AUTN04,25x137 M792 HEI-T,destructive_interference,penetrated,,0.6073367504223508,,penetrated
+packet,autocannon,8,A,AUTV003,autocannon variant 003 (seed 528 sweep),destructive_interference,penetrated,,0.589577707556366,,penetrated
+packet,autocannon,8,A,AUTV008,autocannon variant 008 (seed 528 sweep),destructive_interference,penetrated,,0.6193219436952395,,penetrated
+packet,autocannon,8,A,AUTV009,autocannon variant 009 (seed 528 sweep),destructive_interference,penetrated,,0.6515715160847212,,penetrated
+packet,autocannon,8,A,AUTV010,autocannon variant 010 (seed 528 sweep),destructive_interference,penetrated,,0.5858664838106427,,penetrated
+packet,autocannon,8,A,AUTV015,autocannon variant 015 (seed 528 sweep),destructive_interference,penetrated,,0.5998330707627325,,penetrated
+packet,autocannon,8,A,AUTV024,autocannon variant 024 (seed 528 sweep),destructive_interference,penetrated,,0.7373473997796978,,penetrated
+packet,autocannon,8,A,AUTV028,autocannon variant 028 (seed 528 sweep),destructive_interference,penetrated,,0.6279830072376354,,penetrated
+packet,autocannon,8,A,AUTV029,autocannon variant 029 (seed 528 sweep),destructive_interference,penetrated,,0.6143370376912283,,penetrated
+packet,autocannon,8,A,AUTV031,autocannon variant 031 (seed 528 sweep),destructive_interference,penetrated,,0.6385344483831076,,penetrated
+packet,autocannon,8,A,AUTV032,autocannon variant 032 (seed 528 sweep),destructive_interference,penetrated,,0.619318638639032,,penetrated
+packet,autocannon,8,A,AUTN02,20x139 (HS.820),pressure_equilibrium,penetrated,,0.3580638780616074,,penetrated
+packet,autocannon,8,A,AUTN04,25x137 M792 HEI-T,pressure_equilibrium,penetrated,,0.35485780587909965,,penetrated
+packet,autocannon,8,A,AUTN05,30x173 PGU-14 (GAU-8),pressure_equilibrium,penetrated,,0.4084143770697735,,penetrated
+packet,autocannon,8,A,AUTN06,30x165 (AO-18),pressure_equilibrium,penetrated,,0.3802307707607776,,penetrated
+packet,autocannon,8,A,AUTN07,35x228 Oerlikon HEI,pressure_equilibrium,penetrated,,0.4935720967296798,,penetrated
+packet,autocannon,8,A,AUTN08,40x364R Bofors L/70 HE,pressure_equilibrium,penetrated,,0.4883374467997341,,penetrated
+packet,autocannon,8,A,AUTV002,autocannon variant 002 (seed 528 sweep),pressure_equilibrium,penetrated,,0.43007694464541163,,penetrated
+packet,autocannon,8,A,AUTV004,autocannon variant 004 (seed 528 sweep),pressure_equilibrium,penetrated,,0.526088294722692,,penetrated
+packet,autocannon,8,A,AUTV005,autocannon variant 005 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6536609842305301,,penetrated
+packet,autocannon,8,A,AUTV006,autocannon variant 006 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7642432155030731,,penetrated
+packet,autocannon,8,A,AUTV007,autocannon variant 007 (seed 528 sweep),pressure_equilibrium,penetrated,,0.46388912212058564,,penetrated
+packet,autocannon,8,A,AUTV009,autocannon variant 009 (seed 528 sweep),pressure_equilibrium,penetrated,,0.7431224424673036,,penetrated
+packet,autocannon,8,A,AUTV010,autocannon variant 010 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6570357433279266,,penetrated
+packet,autocannon,8,A,AUTV011,autocannon variant 011 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5442831808411824,,penetrated
+packet,autocannon,8,A,AUTV015,autocannon variant 015 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6189172747428436,,penetrated
+packet,autocannon,8,A,AUTV016,autocannon variant 016 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5170281302474287,,penetrated
+packet,autocannon,8,A,AUTV017,autocannon variant 017 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5203238837907129,,penetrated
+packet,autocannon,8,A,AUTV019,autocannon variant 019 (seed 528 sweep),pressure_equilibrium,penetrated,,0.43935973329056244,,penetrated
+packet,autocannon,8,A,AUTV020,autocannon variant 020 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5487177244560874,,penetrated
+packet,autocannon,8,A,AUTV023,autocannon variant 023 (seed 528 sweep),pressure_equilibrium,penetrated,,0.47037195522359676,,penetrated
+packet,autocannon,8,A,AUTV024,autocannon variant 024 (seed 528 sweep),pressure_equilibrium,penetrated,,0.4347592495471809,,penetrated
+packet,autocannon,8,A,AUTV026,autocannon variant 026 (seed 528 sweep),pressure_equilibrium,penetrated,,0.6066362421509441,,penetrated
+packet,autocannon,8,A,AUTV028,autocannon variant 028 (seed 528 sweep),pressure_equilibrium,penetrated,,0.5756050038303412,,penetrated
+packet,autocannon,8,A,AUTV029,autocannon variant 029 (seed 528 sweep),pressure_equilibrium,penetrated,,0.39953795092504324,,penetrated
+packet,autocannon,8,A,AUTV031,autocannon variant 031 (seed 528 sweep),pressure_equilibrium,penetrated,,0.4099236296176133,,penetrated
+packet,autocannon,8,A,AUTV032,autocannon variant 032 (seed 528 sweep),pressure_equilibrium,penetrated,,0.642970224715091,,penetrated
+packet,autocannon,8,A,AUTV006,autocannon variant 006 (seed 528 sweep),wave_field_nodes,penetrated,,0.6125435774338336,,penetrated
+packet,autocannon,8,A,AUTV008,autocannon variant 008 (seed 528 sweep),wave_field_nodes,penetrated,,0.5793379288625207,,penetrated
+packet,autocannon,8,A,AUTV011,autocannon variant 011 (seed 528 sweep),wave_field_nodes,penetrated,,0.6826537572809113,,penetrated
+packet,autocannon,8,A,AUTV014,autocannon variant 014 (seed 528 sweep),wave_field_nodes,penetrated,,0.7055335400532606,,penetrated
+packet,autocannon,8,A,AUTV017,autocannon variant 017 (seed 528 sweep),wave_field_nodes,penetrated,,0.6505450908800958,,penetrated
+packet,autocannon,8,A,AUTV023,autocannon variant 023 (seed 528 sweep),wave_field_nodes,penetrated,,0.6038244841664171,,penetrated
+packet,autocannon,8,A,AUTV028,autocannon variant 028 (seed 528 sweep),wave_field_nodes,penetrated,,0.62857738523031,,penetrated
+packet,autocannon,8,A,AUTV031,autocannon variant 031 (seed 528 sweep),wave_field_nodes,penetrated,,0.7239446104801301,,penetrated
+energy,fission,4.0,C-initial,FISV006,fission variant 006 (seed 528 sweep),,penetrated,,0.9949702953035703,,penetrated
+energy,fission,4.0,C,FISV009,fission variant 009 (seed 528 sweep),,stopped,HELD AS BUILT,1.000664389079512,,retained>1
+energy,fission,4.0,C-initial,FISV019,fission variant 019 (seed 528 sweep),,penetrated,,0.9854112653111713,,penetrated
+energy,fission,4.0,C-initial,FISV027,fission variant 027 (seed 528 sweep),,penetrated,,0.9855882563166117,,penetrated
+energy,fission,4.0,C-initial,FISV034,fission variant 034 (seed 528 sweep),,penetrated,,0.9935081350254097,,penetrated
+energy,bomb_one_case,4.0,C-initial,BMBN02,"100 kt two-stage weapon, whole",,penetrated,,1.0000176118845547,,penetrated
+energy,bomb_one_case,4.0,A,BMBN03,"300 kt two-stage weapon, whole",,stopped,,1.0028410399745569,,retained>1
+energy,bomb_one_case,4.0,C-initial,BMBN03,"300 kt two-stage weapon, whole",,penetrated,,1.0,,penetrated
+energy,bomb_one_case,4.0,A,BMBN04,"500 kt two-stage weapon, whole",,stopped,,1.0073848116248092,,retained>1
+energy,bomb_one_case,4.0,B,BMBN04,"500 kt two-stage weapon, whole",,stopped,,1.000008958323564,,retained>1
+energy,bomb_one_case,4.0,C-initial,BMBN04,"500 kt two-stage weapon, whole",,penetrated,,1.0,,penetrated
+energy,bomb_one_case,4.0,A,BMBN05,"1 Mt two-stage weapon, whole",,stopped,,1.0000778129181773,,retained>1
+energy,bomb_one_case,4.0,B,BMBN05,"1 Mt two-stage weapon, whole",,stopped,,1.0043659533037093,,retained>1
+energy,bomb_one_case,4.0,C-initial,BMBN05,"1 Mt two-stage weapon, whole",,penetrated,,1.0,,penetrated
+energy,bomb_one_case,4.0,C-initial,BMBN06,"10 Mt two-stage weapon, whole",,penetrated,,1.0,,penetrated
+energy,bomb_one_case,4.0,A,BMBV001,bomb-as-one-case variant 001 (seed 528 sweep),,stopped,,1.0001197664009926,,retained>1
+energy,bomb_one_case,4.0,B,BMBV001,bomb-as-one-case variant 001 (seed 528 sweep),,stopped,,1.0028310591385703,,retained>1
+energy,bomb_one_case,4.0,C-initial,BMBV001,bomb-as-one-case variant 001 (seed 528 sweep),,penetrated,,1.0,,penetrated
+energy,bomb_one_case,4.0,C-initial,BMBV002,bomb-as-one-case variant 002 (seed 528 sweep),,penetrated,,0.9999880539277974,,penetrated
+energy,bomb_one_case,4.0,C-initial,BMBV003,bomb-as-one-case variant 003 (seed 528 sweep),,penetrated,,1.0,,penetrated
+energy,bomb_one_case,4.0,C-initial,BMBV004,bomb-as-one-case variant 004 (seed 528 sweep),,penetrated,,0.9999989650711959,,penetrated
+energy,bomb_one_case,4.0,C-initial,BMBV005,bomb-as-one-case variant 005 (seed 528 sweep),,penetrated,,1.0001323041296042,,penetrated
+energy,bomb_one_case,4.0,C-initial,BMBV006,bomb-as-one-case variant 006 (seed 528 sweep),,penetrated,,0.9893551049707813,,penetrated
+energy,bomb_one_case,4.0,A,BMBV007,bomb-as-one-case variant 007 (seed 528 sweep),,stopped,,1.0048646292516303,,retained>1
+energy,bomb_one_case,4.0,B,BMBV007,bomb-as-one-case variant 007 (seed 528 sweep),,stopped,,1.0079178996259297,,retained>1
+energy,bomb_one_case,4.0,C-initial,BMBV007,bomb-as-one-case variant 007 (seed 528 sweep),,penetrated,,1.0,,penetrated
+energy,bomb_one_case,4.0,C-initial,BMBV008,bomb-as-one-case variant 008 (seed 528 sweep),,penetrated,,0.999742320994932,,penetrated
+energy,bomb_one_case,4.0,A,BMBV009,bomb-as-one-case variant 009 (seed 528 sweep),,stopped,,1.008833079724432,,retained>1
+energy,bomb_one_case,4.0,C-initial,BMBV009,bomb-as-one-case variant 009 (seed 528 sweep),,penetrated,,1.0,,penetrated
+energy,bomb_one_case,4.0,C-initial,BMBV010,bomb-as-one-case variant 010 (seed 528 sweep),,penetrated,,1.0001562659573302,,penetrated
+energy,bomb_one_case,4.0,C-initial,BMBV011,bomb-as-one-case variant 011 (seed 528 sweep),,penetrated,,1.0,,penetrated
+energy,bomb_one_case,4.0,A,BMBV012,bomb-as-one-case variant 012 (seed 528 sweep),,stopped,,1.002243690734188,,retained>1
+energy,bomb_one_case,4.0,B,BMBV012,bomb-as-one-case variant 012 (seed 528 sweep),,stopped,,1.0058446299555917,,retained>1
+energy,bomb_one_case,4.0,C-initial,BMBV012,bomb-as-one-case variant 012 (seed 528 sweep),,penetrated,,1.0,,penetrated
+energy,bomb_one_case,4.0,A,BMBV013,bomb-as-one-case variant 013 (seed 528 sweep),,stopped,,1.0069525310556109,,retained>1
+energy,bomb_one_case,4.0,B,BMBV013,bomb-as-one-case variant 013 (seed 528 sweep),,stopped,,1.0089536285260978,,retained>1
+energy,bomb_one_case,4.0,C-initial,BMBV013,bomb-as-one-case variant 013 (seed 528 sweep),,penetrated,,1.0,,penetrated
+energy,bomb_one_case,4.0,A,BMBV014,bomb-as-one-case variant 014 (seed 528 sweep),,stopped,,1.0024680722403623,,retained>1
+energy,bomb_one_case,4.0,B,BMBV014,bomb-as-one-case variant 014 (seed 528 sweep),,stopped,,1.0063057972121314,,retained>1
+energy,bomb_one_case,4.0,C-initial,BMBV014,bomb-as-one-case variant 014 (seed 528 sweep),,penetrated,,1.0,,penetrated
+energy,bomb_one_case,4.0,C-initial,BMBV015,bomb-as-one-case variant 015 (seed 528 sweep),,penetrated,,0.9886199205726126,,penetrated
+energy,bomb_one_case,4.0,C-initial,BMBV016,bomb-as-one-case variant 016 (seed 528 sweep),,penetrated,,1.000026442635457,,penetrated
+energy,bomb_one_case,4.0,A,BMBV017,bomb-as-one-case variant 017 (seed 528 sweep),,stopped,,1.0000003331213883,,retained>1
+energy,bomb_one_case,4.0,B,BMBV017,bomb-as-one-case variant 017 (seed 528 sweep),,stopped,,1.0036084224171866,,retained>1
+energy,bomb_one_case,4.0,C-initial,BMBV017,bomb-as-one-case variant 017 (seed 528 sweep),,penetrated,,1.0,,penetrated
+energy,bomb_one_case,4.0,C-initial,BMBV018,bomb-as-one-case variant 018 (seed 528 sweep),,penetrated,,0.9990131591542096,,penetrated
+energy,bomb_one_case,4.0,C-initial,BMBV019,bomb-as-one-case variant 019 (seed 528 sweep),,penetrated,,1.0,,penetrated
+energy,bomb_one_case,4.0,C-initial,BMBV020,bomb-as-one-case variant 020 (seed 528 sweep),,penetrated,,1.0001481917549755,,penetrated
+energy,bomb_one_case,4.0,C-initial,BMBV021,bomb-as-one-case variant 021 (seed 528 sweep),,penetrated,,1.0001540413108685,,penetrated
+energy,bomb_one_case,4.0,C-initial,BMBV022,bomb-as-one-case variant 022 (seed 528 sweep),,penetrated,,1.0,,penetrated
+energy,bomb_one_case,4.0,A,BMBV023,bomb-as-one-case variant 023 (seed 528 sweep),,stopped,,1.0073372600453068,,retained>1
+energy,bomb_one_case,4.0,C-initial,BMBV023,bomb-as-one-case variant 023 (seed 528 sweep),,penetrated,,1.0,,penetrated
+energy,bomb_one_case,4.0,A,BMBV024,bomb-as-one-case variant 024 (seed 528 sweep),,stopped,,1.000425533137123,,retained>1
+energy,bomb_one_case,4.0,B,BMBV024,bomb-as-one-case variant 024 (seed 528 sweep),,stopped,,1.0070440541305026,,retained>1
+energy,bomb_one_case,4.0,C-initial,BMBV024,bomb-as-one-case variant 024 (seed 528 sweep),,penetrated,,1.0,,penetrated
+energy,bomb_one_case,4.0,C-initial,BMBV025,bomb-as-one-case variant 025 (seed 528 sweep),,penetrated,,1.000072463608795,,penetrated
+energy,bomb_one_case,4.0,A,BMBV026,bomb-as-one-case variant 026 (seed 528 sweep),,stopped,,1.0082255613906648,,retained>1
+energy,bomb_one_case,4.0,C-initial,BMBV026,bomb-as-one-case variant 026 (seed 528 sweep),,penetrated,,1.0,,penetrated
+energy,bomb_one_case,4.0,C-initial,BMBV027,bomb-as-one-case variant 027 (seed 528 sweep),,penetrated,,1.000013297800637,,penetrated
+energy,bomb_one_case,4.0,C-initial,BMBV028,bomb-as-one-case variant 028 (seed 528 sweep),,penetrated,,0.9946544156096281,,penetrated
+energy,bomb_one_case,4.0,C-initial,BMBV029,bomb-as-one-case variant 029 (seed 528 sweep),,penetrated,,1.000006223911933,,penetrated
+energy,bomb_one_case,4.0,A,BMBV030,bomb-as-one-case variant 030 (seed 528 sweep),,stopped,,1.0012714213249934,,retained>1
+energy,bomb_one_case,4.0,B,BMBV030,bomb-as-one-case variant 030 (seed 528 sweep),,stopped,,1.0046760095590055,,retained>1
+energy,bomb_one_case,4.0,C-initial,BMBV030,bomb-as-one-case variant 030 (seed 528 sweep),,penetrated,,1.0,,penetrated
+energy,bomb_one_case,4.0,C-initial,BMBV031,bomb-as-one-case variant 031 (seed 528 sweep),,penetrated,,1.00000954858018,,penetrated
+energy,bomb_one_case,4.0,A,BMBV032,bomb-as-one-case variant 032 (seed 528 sweep),,stopped,,1.0083126455086167,,retained>1
+energy,bomb_one_case,4.0,C-initial,BMBV032,bomb-as-one-case variant 032 (seed 528 sweep),,penetrated,,1.0,,penetrated
+energy,bomb_one_case,4.0,C-initial,BMBV033,bomb-as-one-case variant 033 (seed 528 sweep),,penetrated,,0.9999907974107577,,penetrated
+energy,bomb_one_case,4.0,C-initial,BMBV034,bomb-as-one-case variant 034 (seed 528 sweep),,penetrated,,1.0,,penetrated
+energy,bomb_one_case,8.0,C,BMBN02,"100 kt two-stage weapon, whole",,stopped,HELD AS BUILT,1.0025775878858527,,retained>1
+energy,bomb_one_case,8.0,A,BMBN04,"500 kt two-stage weapon, whole",,stopped,,1.0079478735022243,,retained>1
+energy,bomb_one_case,8.0,A,BMBN05,"1 Mt two-stage weapon, whole",,stopped,,1.002685679355021,,retained>1
+energy,bomb_one_case,8.0,B,BMBN06,"10 Mt two-stage weapon, whole",,stopped,,1.0008311086146604,,retained>1
+energy,bomb_one_case,8.0,A,BMBV001,bomb-as-one-case variant 001 (seed 528 sweep),,stopped,,1.000536055048643,,retained>1
+energy,bomb_one_case,8.0,B,BMBV001,bomb-as-one-case variant 001 (seed 528 sweep),,stopped,,1.0060503161750898,,retained>1
+energy,bomb_one_case,8.0,C,BMBV002,bomb-as-one-case variant 002 (seed 528 sweep),,stopped,HELD AS BUILT,1.0026387287263399,,retained>1
+energy,bomb_one_case,8.0,C,BMBV004,bomb-as-one-case variant 004 (seed 528 sweep),,stopped,HELD AS BUILT,1.0026679791572481,,retained>1
+energy,bomb_one_case,8.0,C,BMBV005,bomb-as-one-case variant 005 (seed 528 sweep),,degraded,HELD AS BUILT,1.0025951054394537,,retained>1
+energy,bomb_one_case,8.0,A,BMBV007,bomb-as-one-case variant 007 (seed 528 sweep),,stopped,,1.0059349600508103,,retained>1
+energy,bomb_one_case,8.0,C,BMBV010,bomb-as-one-case variant 010 (seed 528 sweep),,degraded,HELD AS BUILT,1.0025468520821788,,retained>1
+energy,bomb_one_case,8.0,A,BMBV012,bomb-as-one-case variant 012 (seed 528 sweep),,stopped,,1.0046225097688246,,retained>1
+energy,bomb_one_case,8.0,A,BMBV013,bomb-as-one-case variant 013 (seed 528 sweep),,stopped,,1.0081266557694841,,retained>1
+energy,bomb_one_case,8.0,A,BMBV014,bomb-as-one-case variant 014 (seed 528 sweep),,stopped,,1.0056819378076027,,retained>1
+energy,bomb_one_case,8.0,A,BMBV017,bomb-as-one-case variant 017 (seed 528 sweep),,stopped,,1.0025287963012361,,retained>1
+energy,bomb_one_case,8.0,B,BMBV017,bomb-as-one-case variant 017 (seed 528 sweep),,stopped,,1.0083006591654018,,retained>1
+energy,bomb_one_case,8.0,C,BMBV019,bomb-as-one-case variant 019 (seed 528 sweep),,degraded,HELD AS BUILT,1.00130148799107,,retained>1
+energy,bomb_one_case,8.0,A,BMBV024,bomb-as-one-case variant 024 (seed 528 sweep),,stopped,,1.005957970973455,,retained>1
+energy,bomb_one_case,8.0,C,BMBV025,bomb-as-one-case variant 025 (seed 528 sweep),,degraded,HELD AS BUILT,1.0022074350882888,,retained>1
+energy,bomb_one_case,8.0,A,BMBV026,bomb-as-one-case variant 026 (seed 528 sweep),,stopped,,1.0086381936943123,,retained>1
+energy,bomb_one_case,8.0,C,BMBV027,bomb-as-one-case variant 027 (seed 528 sweep),,stopped,HELD AS BUILT,1.0027752569257116,,retained>1
+energy,bomb_one_case,8.0,C,BMBV029,bomb-as-one-case variant 029 (seed 528 sweep),,stopped,HELD AS BUILT,1.0025629979179853,,retained>1
+energy,bomb_one_case,8.0,A,BMBV030,bomb-as-one-case variant 030 (seed 528 sweep),,stopped,,1.0037741047133317,,retained>1
+energy,bomb_one_case,8.0,B,BMBV030,bomb-as-one-case variant 030 (seed 528 sweep),,stopped,,1.0060887360192805,,retained>1
+energy,bomb_one_case,8.0,C,BMBV031,bomb-as-one-case variant 031 (seed 528 sweep),,stopped,HELD AS BUILT,1.0027767771435994,,retained>1
+energy,bomb_one_case,8.0,C,BMBV034,bomb-as-one-case variant 034 (seed 528 sweep),,stopped,HELD AS BUILT,1.0008714582723273,,retained>1

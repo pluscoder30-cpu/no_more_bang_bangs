@@ -1,0 +1,8 @@
+{
+  "coherence": 0,
+  "stored_energy": 0,
+  "burn_output": 0,
+  "min_coherence": 0.0557280900008412,
+  "elapsed_s": 8.700427293777466,
+  "note": "zero audit covers only the fresh baseline runs in this script; the catalogue re-grade reads the combination test's registers, whose own audit stands in its report (0 zeros)."
+}

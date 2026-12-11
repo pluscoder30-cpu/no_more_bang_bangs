@@ -1,0 +1,1609 @@
+{
+  "gate": 0.5618,
+  "drive": 8.0,
+  "preflight": {
+    "pass": true,
+    "B": {
+      "stopped": 40,
+      "degraded": 0,
+      "penetrated": 0,
+      "mean_retained_threat": 0.09540869447803499
+    },
+    "C": {
+      "stopped": 40,
+      "degraded": 0,
+      "penetrated": 0,
+      "mean_retained_threat": 0.4933466701133112
+    },
+    "runs": 80,
+    "C_states": {
+      "held_as_built": 40,
+      "inherent": 0,
+      "open_defect": 0,
+      "correction_trials": 0
+    },
+    "reference": {
+      "B": {
+        "stopped": 40,
+        "degraded": 0,
+        "penetrated": 0,
+        "mean_retained_threat": 0.09540869447803499,
+        "worst_retained": 0.21102133061438405
+      },
+      "C": {
+        "stopped": 40,
+        "degraded": 0,
+        "penetrated": 0,
+        "mean_retained_threat": 0.4933466701133112,
+        "worst_retained": 0.5568929363567268
+      },
+      "C_states": {
+        "held_as_built": 40,
+        "inherent": 0,
+        "open_defect": 0,
+        "correction_trials": 0
+      }
+    }
+  },
+  "classes": {
+    "plasma": {
+      "singles": 81,
+      "blocks": {
+        "incidence": {
+          "B": {
+            "n": 16,
+            "stopped": 16,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.0973281502626395,
+            "retained_var": 0.0017097085543927577,
+            "retained_std": 0.04134862215833507,
+            "retained_min": 0.021899475244162504,
+            "retained_max": 0.15701548712779886
+          },
+          "C": {
+            "n": 16,
+            "stopped": 16,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.49675416307795983,
+            "retained_var": 0.0010157139541837738,
+            "retained_std": 0.03187026755745508,
+            "retained_min": 0.419372120954558,
+            "retained_max": 0.5312018227229414
+          },
+          "C_initial": {
+            "n": 16,
+            "stopped": 16,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.49675416307795983,
+            "retained_var": 0.0010157139541837738,
+            "retained_std": 0.03187026755745508,
+            "retained_min": 0.419372120954558,
+            "retained_max": 0.5312018227229414
+          }
+        },
+        "motion": {
+          "B": {
+            "n": 32,
+            "stopped": 32,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.09724703111697097,
+            "retained_var": 0.002531553244205888,
+            "retained_std": 0.05031454306863859,
+            "retained_min": 0.007738062967344009,
+            "retained_max": 0.21102133061438405
+          },
+          "C": {
+            "n": 32,
+            "stopped": 32,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.4926012482438704,
+            "retained_var": 0.003623724131985065,
+            "retained_std": 0.060197376454336156,
+            "retained_min": 0.26994848941827726,
+            "retained_max": 0.5568929363567268
+          },
+          "C_initial": {
+            "n": 32,
+            "stopped": 32,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.4926012482438704,
+            "retained_var": 0.003623724131985065,
+            "retained_std": 0.060197376454336156,
+            "retained_min": 0.26994848941827726,
+            "retained_max": 0.5568929363567268
+          }
+        },
+        "path": {
+          "B": {
+            "n": 24,
+            "stopped": 24,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.10467383871240037,
+            "retained_var": 0.0021770327712291302,
+            "retained_std": 0.04665868377086017,
+            "retained_min": 0.021701479115437464,
+            "retained_max": 0.17998122484561663
+          },
+          "C": {
+            "n": 24,
+            "stopped": 24,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.5104836126970317,
+            "retained_var": 0.0012767248342529947,
+            "retained_std": 0.035731286490315387,
+            "retained_min": 0.4273576963606094,
+            "retained_max": 0.5650423938593562
+          },
+          "C_initial": {
+            "n": 24,
+            "stopped": 24,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.5104836126970317,
+            "retained_var": 0.0012767248342529947,
+            "retained_std": 0.035731286490315387,
+            "retained_min": 0.4273576963606094,
+            "retained_max": 0.5650423938593562
+          }
+        },
+        "point": {
+          "B": {
+            "n": 8,
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.08805534792229103,
+            "retained_var": 0.0010463955302097462,
+            "retained_std": 0.0323480375016746,
+            "retained_min": 0.021853635316391323,
+            "retained_max": 0.12299798824160477
+          },
+          "C": {
+            "n": 8,
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.49632835759107385,
+            "retained_var": 0.0016972853921209357,
+            "retained_std": 0.041198123648061157,
+            "retained_min": 0.39423633697552146,
+            "retained_max": 0.5307480148000957
+          },
+          "C_initial": {
+            "n": 8,
+            "stopped": 8,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.49632835759107385,
+            "retained_var": 0.0016972853921209357,
+            "retained_std": 0.041198123648061157,
+            "retained_min": 0.39423633697552146,
+            "retained_max": 0.5307480148000957
+          }
+        },
+        "train": {
+          "B": {
+            "n": 1,
+            "stopped": 1,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.05506960084670886,
+            "retained_var": 0.0,
+            "retained_std": 0.0,
+            "retained_min": 0.05506960084670886,
+            "retained_max": 0.05506960084670886
+          },
+          "C": {
+            "n": 1,
+            "stopped": 1,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.4707811814727852,
+            "retained_var": 0.0,
+            "retained_std": 0.0,
+            "retained_min": 0.4707811814727852,
+            "retained_max": 0.4707811814727852
+          },
+          "C_initial": {
+            "n": 1,
+            "stopped": 1,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.4707811814727852,
+            "retained_var": 0.0,
+            "retained_std": 0.0,
+            "retained_min": 0.4707811814727852,
+            "retained_max": 0.4707811814727852
+          }
+        }
+      },
+      "overall": {
+        "B": {
+          "n": 81,
+          "stopped": 81,
+          "degraded": 0,
+          "penetrated": 0,
+          "retained_mean": 0.09803506065762901,
+          "retained_var": 0.0021322642930275528,
+          "retained_std": 0.046176447384219076,
+          "retained_min": 0.007738062967344009,
+          "retained_max": 0.21102133061438405
+        },
+        "C": {
+          "n": 81,
+          "stopped": 81,
+          "degraded": 0,
+          "penetrated": 0,
+          "retained_mean": 0.4988187814812512,
+          "retained_var": 0.0022448998476574744,
+          "retained_std": 0.047380374076799715,
+          "retained_min": 0.26994848941827726,
+          "retained_max": 0.5650423938593562
+        },
+        "C_initial": {
+          "n": 81,
+          "stopped": 81,
+          "degraded": 0,
+          "penetrated": 0,
+          "retained_mean": 0.4988187814812512,
+          "retained_var": 0.0022448998476574744,
+          "retained_std": 0.047380374076799715,
+          "retained_min": 0.26994848941827726,
+          "retained_max": 0.5650423938593562
+        }
+      },
+      "C_states_singles_and_packets": {
+        "held_as_built": 87,
+        "inherent": 0,
+        "open_defect": 0,
+        "correction_trials": 0
+      },
+      "trains": [
+        {
+          "train_id": "PLSN01-BURST6",
+          "weapon_class": "plasma",
+          "kind": "burst x6",
+          "anchor_id": "PLSN01",
+          "config": "B",
+          "packets": 6,
+          "pkt_stopped": 6,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.021853635316391323,
+          "worst_packet_retained": 0.021853635316391323,
+          "pkt_held": "",
+          "pkt_inherent": "",
+          "pkt_open": "",
+          "correction_trials": ""
+        },
+        {
+          "train_id": "PLSN01-BURST6",
+          "weapon_class": "plasma",
+          "kind": "burst x6",
+          "anchor_id": "PLSN01",
+          "config": "C",
+          "packets": 6,
+          "pkt_stopped": 6,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.39423633697552146,
+          "worst_packet_retained": 0.39423633697552146,
+          "pkt_held": 6,
+          "pkt_inherent": 0,
+          "pkt_open": 0,
+          "correction_trials": 0
+        }
+      ]
+    },
+    "laser": {
+      "singles": 96,
+      "blocks": {
+        "dwell": {
+          "B": {
+            "n": 16,
+            "stopped": 16,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.0055283677188647,
+            "retained_var": 1.350885326052703e-05,
+            "retained_std": 0.0036754391928757344,
+            "retained_min": 0.003131878317008235,
+            "retained_max": 0.01624501491652671
+          },
+          "C": {
+            "n": 16,
+            "stopped": 16,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.11317581256508387,
+            "retained_var": 0.008202848645196523,
+            "retained_std": 0.0905695790273783,
+            "retained_min": 0.012296863848308906,
+            "retained_max": 0.2626142025867088
+          },
+          "C_initial": {
+            "n": 16,
+            "stopped": 16,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.11317581256508387,
+            "retained_var": 0.008202848645196523,
+            "retained_std": 0.0905695790273783,
+            "retained_min": 0.012296863848308906,
+            "retained_max": 0.2626142025867088
+          }
+        },
+        "incidence": {
+          "B": {
+            "n": 16,
+            "stopped": 16,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.009300550083823007,
+            "retained_var": 5.106012880208696e-05,
+            "retained_std": 0.0071456370466241115,
+            "retained_min": 0.003132624739101163,
+            "retained_max": 0.023260779919804984
+          },
+          "C": {
+            "n": 16,
+            "stopped": 11,
+            "degraded": 5,
+            "penetrated": 0,
+            "retained_mean": 0.1743207877533393,
+            "retained_var": 0.009454443496442054,
+            "retained_std": 0.09723396266964571,
+            "retained_min": 0.020099827731090494,
+            "retained_max": 0.3000494970031514
+          },
+          "C_initial": {
+            "n": 16,
+            "stopped": 11,
+            "degraded": 5,
+            "penetrated": 0,
+            "retained_mean": 0.1743207877533393,
+            "retained_var": 0.009454443496442054,
+            "retained_std": 0.09723396266964571,
+            "retained_min": 0.020099827731090494,
+            "retained_max": 0.3000494970031514
+          }
+        },
+        "path": {
+          "B": {
+            "n": 40,
+            "stopped": 40,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.007160603271029652,
+            "retained_var": 3.840536626692436e-05,
+            "retained_std": 0.006197206327606364,
+            "retained_min": 0.003112821040922859,
+            "retained_max": 0.023257462986080557
+          },
+          "C": {
+            "n": 40,
+            "stopped": 34,
+            "degraded": 6,
+            "penetrated": 0,
+            "retained_mean": 0.1315840315220253,
+            "retained_var": 0.010678370776317525,
+            "retained_std": 0.10333620264126955,
+            "retained_min": 0.010617683599196974,
+            "retained_max": 0.31363295426584104
+          },
+          "C_initial": {
+            "n": 40,
+            "stopped": 34,
+            "degraded": 6,
+            "penetrated": 0,
+            "retained_mean": 0.1315840315220253,
+            "retained_var": 0.010678370776317525,
+            "retained_std": 0.10333620264126955,
+            "retained_min": 0.010617683599196974,
+            "retained_max": 0.31363295426584104
+          }
+        },
+        "point": {
+          "B": {
+            "n": 24,
+            "stopped": 24,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.00843275614059562,
+            "retained_var": 5.506722787189629e-05,
+            "retained_std": 0.0074207296050925005,
+            "retained_min": 0.0031301257862132704,
+            "retained_max": 0.026705737121329516
+          },
+          "C": {
+            "n": 24,
+            "stopped": 20,
+            "degraded": 4,
+            "penetrated": 0,
+            "retained_mean": 0.13754162268022582,
+            "retained_var": 0.012420853903210224,
+            "retained_std": 0.11144888471048162,
+            "retained_min": 0.010781883894551054,
+            "retained_max": 0.31240717492547965
+          },
+          "C_initial": {
+            "n": 24,
+            "stopped": 20,
+            "degraded": 4,
+            "penetrated": 0,
+            "retained_mean": 0.13754162268022582,
+            "retained_var": 0.012420853903210224,
+            "retained_std": 0.11144888471048162,
+            "retained_min": 0.010781883894551054,
+            "retained_max": 0.31240717492547965
+          }
+        }
+      },
+      "overall": {
+        "B": {
+          "n": 96,
+          "stopped": 96,
+          "degraded": 0,
+          "penetrated": 0,
+          "retained_mean": 0.007563260031859211,
+          "retained_var": 4.198026156336196e-05,
+          "retained_std": 0.006479217665996564,
+          "retained_min": 0.003112821040922859,
+          "retained_max": 0.026705737121329516
+        },
+        "C": {
+          "n": 96,
+          "stopped": 81,
+          "degraded": 15,
+          "penetrated": 0,
+          "retained_mean": 0.13712818552397085,
+          "retained_var": 0.010836434378769641,
+          "retained_std": 0.10409819584781305,
+          "retained_min": 0.010617683599196974,
+          "retained_max": 0.31363295426584104
+        },
+        "C_initial": {
+          "n": 96,
+          "stopped": 81,
+          "degraded": 15,
+          "penetrated": 0,
+          "retained_mean": 0.13712818552397085,
+          "retained_var": 0.010836434378769641,
+          "retained_std": 0.10409819584781305,
+          "retained_min": 0.010617683599196974,
+          "retained_max": 0.31363295426584104
+        }
+      },
+      "C_states_singles_and_packets": {
+        "held_as_built": 162,
+        "inherent": 0,
+        "open_defect": 0,
+        "correction_trials": 0
+      },
+      "trains": [
+        {
+          "train_id": "LASN01-ACC6",
+          "weapon_class": "laser",
+          "kind": "accumulation /6",
+          "anchor_id": "LASN01",
+          "config": "B",
+          "packets": 6,
+          "pkt_stopped": 6,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.0032245292877696717,
+          "worst_packet_retained": 0.0032245292877696712,
+          "pkt_held": "",
+          "pkt_inherent": "",
+          "pkt_open": "",
+          "correction_trials": ""
+        },
+        {
+          "train_id": "LASN01-ACC6",
+          "weapon_class": "laser",
+          "kind": "accumulation /6",
+          "anchor_id": "LASN01",
+          "config": "C",
+          "packets": 6,
+          "pkt_stopped": 6,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.013605529124334173,
+          "worst_packet_retained": 0.013605529124334173,
+          "pkt_held": 6,
+          "pkt_inherent": 0,
+          "pkt_open": 0,
+          "correction_trials": 0
+        },
+        {
+          "train_id": "LASN01-ACC24",
+          "weapon_class": "laser",
+          "kind": "accumulation /24",
+          "anchor_id": "LASN01",
+          "config": "B",
+          "packets": 24,
+          "pkt_stopped": 24,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.003365173813367882,
+          "worst_packet_retained": 0.003365173813367882,
+          "pkt_held": "",
+          "pkt_inherent": "",
+          "pkt_open": "",
+          "correction_trials": ""
+        },
+        {
+          "train_id": "LASN01-ACC24",
+          "weapon_class": "laser",
+          "kind": "accumulation /24",
+          "anchor_id": "LASN01",
+          "config": "C",
+          "packets": 24,
+          "pkt_stopped": 24,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.010960404389240086,
+          "worst_packet_retained": 0.010960404389240088,
+          "pkt_held": 24,
+          "pkt_inherent": 0,
+          "pkt_open": 0,
+          "correction_trials": 0
+        },
+        {
+          "train_id": "LASN03-ACC6",
+          "weapon_class": "laser",
+          "kind": "accumulation /6",
+          "anchor_id": "LASN03",
+          "config": "B",
+          "packets": 6,
+          "pkt_stopped": 6,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.0031347434055606703,
+          "worst_packet_retained": 0.0031347434055606703,
+          "pkt_held": "",
+          "pkt_inherent": "",
+          "pkt_open": "",
+          "correction_trials": ""
+        },
+        {
+          "train_id": "LASN03-ACC6",
+          "weapon_class": "laser",
+          "kind": "accumulation /6",
+          "anchor_id": "LASN03",
+          "config": "C",
+          "packets": 6,
+          "pkt_stopped": 6,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.029652484509897114,
+          "worst_packet_retained": 0.029652484509897117,
+          "pkt_held": 6,
+          "pkt_inherent": 0,
+          "pkt_open": 0,
+          "correction_trials": 0
+        },
+        {
+          "train_id": "LASN03-ACC24",
+          "weapon_class": "laser",
+          "kind": "accumulation /24",
+          "anchor_id": "LASN03",
+          "config": "B",
+          "packets": 24,
+          "pkt_stopped": 24,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.00324687556726202,
+          "worst_packet_retained": 0.00324687556726202,
+          "pkt_held": "",
+          "pkt_inherent": "",
+          "pkt_open": "",
+          "correction_trials": ""
+        },
+        {
+          "train_id": "LASN03-ACC24",
+          "weapon_class": "laser",
+          "kind": "accumulation /24",
+          "anchor_id": "LASN03",
+          "config": "C",
+          "packets": 24,
+          "pkt_stopped": 24,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.013033222439594783,
+          "worst_packet_retained": 0.013033222439594785,
+          "pkt_held": 24,
+          "pkt_inherent": 0,
+          "pkt_open": 0,
+          "correction_trials": 0
+        },
+        {
+          "train_id": "LASN02-JIT6",
+          "weapon_class": "laser",
+          "kind": "jitter (sigma 10 deg)",
+          "anchor_id": "LASN02",
+          "config": "B",
+          "packets": 6,
+          "pkt_stopped": 6,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.0031596733147904866,
+          "worst_packet_retained": 0.0031614067122598018,
+          "pkt_held": "",
+          "pkt_inherent": "",
+          "pkt_open": "",
+          "correction_trials": ""
+        },
+        {
+          "train_id": "LASN02-JIT6",
+          "weapon_class": "laser",
+          "kind": "jitter (sigma 10 deg)",
+          "anchor_id": "LASN02",
+          "config": "C",
+          "packets": 6,
+          "pkt_stopped": 6,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.015792092008387215,
+          "worst_packet_retained": 0.015806519212013103,
+          "pkt_held": 6,
+          "pkt_inherent": 0,
+          "pkt_open": 0,
+          "correction_trials": 0
+        }
+      ]
+    },
+    "hpm": {
+      "singles": 96,
+      "blocks": {
+        "dwell": {
+          "B": {
+            "n": 16,
+            "stopped": 16,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.003435795903851787,
+            "retained_var": 5.2831237946056244e-12,
+            "retained_std": 2.298504686661662e-06,
+            "retained_min": 0.003433049739496589,
+            "retained_max": 0.003438422360001943
+          },
+          "C": {
+            "n": 16,
+            "stopped": 16,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.010053464889009326,
+            "retained_var": 3.896863006158921e-12,
+            "retained_std": 1.974047366746533e-06,
+            "retained_min": 0.010049377790781008,
+            "retained_max": 0.010054883693101747
+          },
+          "C_initial": {
+            "n": 16,
+            "stopped": 16,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.010053464889009326,
+            "retained_var": 3.896863006158921e-12,
+            "retained_std": 1.974047366746533e-06,
+            "retained_min": 0.010049377790781008,
+            "retained_max": 0.010054883693101747
+          }
+        },
+        "incidence": {
+          "B": {
+            "n": 16,
+            "stopped": 16,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.003434163832205773,
+            "retained_var": 1.9326570374498794e-11,
+            "retained_std": 4.396199537611867e-06,
+            "retained_min": 0.0034234679974767456,
+            "retained_max": 0.003437652032370451
+          },
+          "C": {
+            "n": 16,
+            "stopped": 16,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.010047872618411816,
+            "retained_var": 8.028588266631118e-11,
+            "retained_std": 8.960238984888247e-06,
+            "retained_min": 0.010031285641893132,
+            "retained_max": 0.010055914576888916
+          },
+          "C_initial": {
+            "n": 16,
+            "stopped": 16,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.010047872618411816,
+            "retained_var": 8.028588266631118e-11,
+            "retained_std": 8.960238984888247e-06,
+            "retained_min": 0.010031285641893132,
+            "retained_max": 0.010055914576888916
+          }
+        },
+        "path": {
+          "B": {
+            "n": 40,
+            "stopped": 40,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.0034355631020819557,
+            "retained_var": 6.974393390872746e-12,
+            "retained_std": 2.640907683140921e-06,
+            "retained_min": 0.0034313892863485195,
+            "retained_max": 0.0034421534815946703
+          },
+          "C": {
+            "n": 40,
+            "stopped": 40,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.010052294678297685,
+            "retained_var": 1.460100059491787e-11,
+            "retained_std": 3.821125566494494e-06,
+            "retained_min": 0.010044995335381689,
+            "retained_max": 0.010059650873441744
+          },
+          "C_initial": {
+            "n": 40,
+            "stopped": 40,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.010052294678297685,
+            "retained_var": 1.460100059491787e-11,
+            "retained_std": 3.821125566494494e-06,
+            "retained_min": 0.010044995335381689,
+            "retained_max": 0.010059650873441744
+          }
+        },
+        "point": {
+          "B": {
+            "n": 24,
+            "stopped": 24,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.003435632032496031,
+            "retained_var": 4.8346053516294015e-12,
+            "retained_std": 2.1987736017219692e-06,
+            "retained_min": 0.003432959781471218,
+            "retained_max": 0.003438422336039328
+          },
+          "C": {
+            "n": 24,
+            "stopped": 24,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.010054523320366262,
+            "retained_var": 1.2727392439182938e-11,
+            "retained_std": 3.5675471180046017e-06,
+            "retained_min": 0.010049327104938346,
+            "retained_max": 0.010068127221379059
+          },
+          "C_initial": {
+            "n": 24,
+            "stopped": 24,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.010054523320366262,
+            "retained_var": 1.2727392439182938e-11,
+            "retained_std": 3.5675471180046017e-06,
+            "retained_min": 0.010049327104938346,
+            "retained_max": 0.010068127221379059
+          }
+        }
+      },
+      "overall": {
+        "B": {
+          "n": 96,
+          "stopped": 96,
+          "degraded": 0,
+          "penetrated": 0,
+          "retained_mean": 0.0034353859233344163,
+          "retained_var": 8.521418629276237e-12,
+          "retained_std": 2.9191469009414784e-06,
+          "retained_min": 0.0034234679974767456,
+          "retained_max": 0.0034421534815946703
+        },
+        "C": {
+          "n": 96,
+          "stopped": 96,
+          "degraded": 0,
+          "penetrated": 0,
+          "retained_mean": 0.010052309863952457,
+          "retained_var": 2.8024871190412804e-11,
+          "retained_std": 5.293852207080662e-06,
+          "retained_min": 0.010031285641893132,
+          "retained_max": 0.010068127221379059
+        },
+        "C_initial": {
+          "n": 96,
+          "stopped": 96,
+          "degraded": 0,
+          "penetrated": 0,
+          "retained_mean": 0.010052309863952457,
+          "retained_var": 2.8024871190412804e-11,
+          "retained_std": 5.293852207080662e-06,
+          "retained_min": 0.010031285641893132,
+          "retained_max": 0.010068127221379059
+        }
+      },
+      "C_states_singles_and_packets": {
+        "held_as_built": 162,
+        "inherent": 0,
+        "open_defect": 0,
+        "correction_trials": 0
+      },
+      "trains": [
+        {
+          "train_id": "HPMN01-ACC6",
+          "weapon_class": "hpm",
+          "kind": "accumulation /6",
+          "anchor_id": "HPMN01",
+          "config": "B",
+          "packets": 6,
+          "pkt_stopped": 6,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.003438422362664524,
+          "worst_packet_retained": 0.003438422362664524,
+          "pkt_held": "",
+          "pkt_inherent": "",
+          "pkt_open": "",
+          "correction_trials": ""
+        },
+        {
+          "train_id": "HPMN01-ACC6",
+          "weapon_class": "hpm",
+          "kind": "accumulation /6",
+          "anchor_id": "HPMN01",
+          "config": "C",
+          "packets": 6,
+          "pkt_stopped": 6,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.010054650114450182,
+          "worst_packet_retained": 0.01005465011445018,
+          "pkt_held": 6,
+          "pkt_inherent": 0,
+          "pkt_open": 0,
+          "correction_trials": 0
+        },
+        {
+          "train_id": "HPMN01-ACC24",
+          "weapon_class": "hpm",
+          "kind": "accumulation /24",
+          "anchor_id": "HPMN01",
+          "config": "B",
+          "packets": 24,
+          "pkt_stopped": 24,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.0034384223666583265,
+          "worst_packet_retained": 0.0034384223666583265,
+          "pkt_held": "",
+          "pkt_inherent": "",
+          "pkt_open": "",
+          "correction_trials": ""
+        },
+        {
+          "train_id": "HPMN01-ACC24",
+          "weapon_class": "hpm",
+          "kind": "accumulation /24",
+          "anchor_id": "HPMN01",
+          "config": "C",
+          "packets": 24,
+          "pkt_stopped": 24,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.010054650068699777,
+          "worst_packet_retained": 0.010054650068699777,
+          "pkt_held": 24,
+          "pkt_inherent": 0,
+          "pkt_open": 0,
+          "correction_trials": 0
+        },
+        {
+          "train_id": "HPMN03-ACC6",
+          "weapon_class": "hpm",
+          "kind": "accumulation /6",
+          "anchor_id": "HPMN03",
+          "config": "B",
+          "packets": 6,
+          "pkt_stopped": 6,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.0034330605144660647,
+          "worst_packet_retained": 0.0034330605144660643,
+          "pkt_held": "",
+          "pkt_inherent": "",
+          "pkt_open": "",
+          "correction_trials": ""
+        },
+        {
+          "train_id": "HPMN03-ACC6",
+          "weapon_class": "hpm",
+          "kind": "accumulation /6",
+          "anchor_id": "HPMN03",
+          "config": "C",
+          "packets": 6,
+          "pkt_stopped": 6,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.010054760509960918,
+          "worst_packet_retained": 0.010054760509960918,
+          "pkt_held": 6,
+          "pkt_inherent": 0,
+          "pkt_open": 0,
+          "correction_trials": 0
+        },
+        {
+          "train_id": "HPMN03-ACC24",
+          "weapon_class": "hpm",
+          "kind": "accumulation /24",
+          "anchor_id": "HPMN03",
+          "config": "B",
+          "packets": 24,
+          "pkt_stopped": 24,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.0034330645551788595,
+          "worst_packet_retained": 0.00343306455517886,
+          "pkt_held": "",
+          "pkt_inherent": "",
+          "pkt_open": "",
+          "correction_trials": ""
+        },
+        {
+          "train_id": "HPMN03-ACC24",
+          "weapon_class": "hpm",
+          "kind": "accumulation /24",
+          "anchor_id": "HPMN03",
+          "config": "C",
+          "packets": 24,
+          "pkt_stopped": 24,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.010054714319309547,
+          "worst_packet_retained": 0.010054714319309547,
+          "pkt_held": 24,
+          "pkt_inherent": 0,
+          "pkt_open": 0,
+          "correction_trials": 0
+        },
+        {
+          "train_id": "HPMN02-JIT6",
+          "weapon_class": "hpm",
+          "kind": "jitter (sigma 15 deg)",
+          "anchor_id": "HPMN02",
+          "config": "B",
+          "packets": 6,
+          "pkt_stopped": 6,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.0034366263983186193,
+          "worst_packet_retained": 0.003436846538664231,
+          "pkt_held": "",
+          "pkt_inherent": "",
+          "pkt_open": "",
+          "correction_trials": ""
+        },
+        {
+          "train_id": "HPMN02-JIT6",
+          "weapon_class": "hpm",
+          "kind": "jitter (sigma 15 deg)",
+          "anchor_id": "HPMN02",
+          "config": "C",
+          "packets": 6,
+          "pkt_stopped": 6,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.01005361428879476,
+          "worst_packet_retained": 0.010053887117843092,
+          "pkt_held": 6,
+          "pkt_inherent": 0,
+          "pkt_open": 0,
+          "correction_trials": 0
+        }
+      ]
+    },
+    "particle_beam": {
+      "singles": 96,
+      "blocks": {
+        "dwell": {
+          "B": {
+            "n": 16,
+            "stopped": 16,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.04288145993265751,
+            "retained_var": 0.00022681230958578966,
+            "retained_std": 0.015060289160098808,
+            "retained_min": 0.034972449567858443,
+            "retained_max": 0.08923348324024985
+          },
+          "C": {
+            "n": 16,
+            "stopped": 2,
+            "degraded": 14,
+            "penetrated": 0,
+            "retained_mean": 0.3375848426882047,
+            "retained_var": 0.0007431194659005512,
+            "retained_std": 0.027260217642208054,
+            "retained_min": 0.30791944311144276,
+            "retained_max": 0.41828556991684185
+          },
+          "C_initial": {
+            "n": 16,
+            "stopped": 2,
+            "degraded": 14,
+            "penetrated": 0,
+            "retained_mean": 0.3375848426882047,
+            "retained_var": 0.0007431194659005512,
+            "retained_std": 0.027260217642208054,
+            "retained_min": 0.30791944311144276,
+            "retained_max": 0.41828556991684185
+          }
+        },
+        "incidence": {
+          "B": {
+            "n": 16,
+            "stopped": 16,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.03874232914672575,
+            "retained_var": 1.9974764633174765e-05,
+            "retained_std": 0.0044693136646665075,
+            "retained_min": 0.03491830283803564,
+            "retained_max": 0.046161229613012264
+          },
+          "C": {
+            "n": 16,
+            "stopped": 0,
+            "degraded": 16,
+            "penetrated": 0,
+            "retained_mean": 0.3386152881337756,
+            "retained_var": 0.0004221810876791998,
+            "retained_std": 0.020547045716579303,
+            "retained_min": 0.3097315692204468,
+            "retained_max": 0.389225428596942
+          },
+          "C_initial": {
+            "n": 16,
+            "stopped": 0,
+            "degraded": 16,
+            "penetrated": 0,
+            "retained_mean": 0.3386152881337756,
+            "retained_var": 0.0004221810876791998,
+            "retained_std": 0.020547045716579303,
+            "retained_min": 0.3097315692204468,
+            "retained_max": 0.389225428596942
+          }
+        },
+        "path": {
+          "B": {
+            "n": 40,
+            "stopped": 40,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.04548793395570587,
+            "retained_var": 0.0002651767033185791,
+            "retained_std": 0.01628424709093359,
+            "retained_min": 0.034917290464688895,
+            "retained_max": 0.11825063552644174
+          },
+          "C": {
+            "n": 40,
+            "stopped": 2,
+            "degraded": 38,
+            "penetrated": 0,
+            "retained_mean": 0.34586929390922017,
+            "retained_var": 0.0009341442519083814,
+            "retained_std": 0.030563773522069907,
+            "retained_min": 0.30833034901249523,
+            "retained_max": 0.4650595764973024
+          },
+          "C_initial": {
+            "n": 40,
+            "stopped": 2,
+            "degraded": 38,
+            "penetrated": 0,
+            "retained_mean": 0.34586929390922017,
+            "retained_var": 0.0009341442519083814,
+            "retained_std": 0.030563773522069907,
+            "retained_min": 0.30833034901249523,
+            "retained_max": 0.4650595764973024
+          }
+        },
+        "point": {
+          "B": {
+            "n": 24,
+            "stopped": 24,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.0373246313478029,
+            "retained_var": 2.652018687120544e-05,
+            "retained_std": 0.0051497754194921395,
+            "retained_min": 0.034944535184005594,
+            "retained_max": 0.05913388024263761
+          },
+          "C": {
+            "n": 24,
+            "stopped": 0,
+            "degraded": 24,
+            "penetrated": 0,
+            "retained_mean": 0.3306265437635468,
+            "retained_var": 0.0001305706822625275,
+            "retained_std": 0.011426752918590981,
+            "retained_min": 0.3077164061130388,
+            "retained_max": 0.36105725196971883
+          },
+          "C_initial": {
+            "n": 24,
+            "stopped": 0,
+            "degraded": 24,
+            "penetrated": 0,
+            "retained_mean": 0.3306265437635468,
+            "retained_var": 0.0001305706822625275,
+            "retained_std": 0.011426752918590981,
+            "retained_min": 0.3077164061130388,
+            "retained_max": 0.36105725196971883
+          }
+        }
+      },
+      "overall": {
+        "B": {
+          "n": 96,
+          "stopped": 96,
+          "degraded": 0,
+          "penetrated": 0,
+          "retained_mean": 0.04188842849839205,
+          "retained_var": 0.0001706711051454805,
+          "retained_std": 0.013064115168869283,
+          "retained_min": 0.034917290464688895,
+          "retained_max": 0.11825063552644174
+        },
+        "C": {
+          "n": 96,
+          "stopped": 4,
+          "degraded": 92,
+          "penetrated": 0,
+          "retained_mean": 0.33946886354005845,
+          "retained_var": 0.0006534148388517132,
+          "retained_std": 0.025561980339005686,
+          "retained_min": 0.3077164061130388,
+          "retained_max": 0.4650595764973024
+        },
+        "C_initial": {
+          "n": 96,
+          "stopped": 4,
+          "degraded": 92,
+          "penetrated": 0,
+          "retained_mean": 0.33946886354005845,
+          "retained_var": 0.0006534148388517132,
+          "retained_std": 0.025561980339005686,
+          "retained_min": 0.3077164061130388,
+          "retained_max": 0.4650595764973024
+        }
+      },
+      "C_states_singles_and_packets": {
+        "held_as_built": 156,
+        "inherent": 0,
+        "open_defect": 0,
+        "correction_trials": 0
+      },
+      "trains": [
+        {
+          "train_id": "PBN01-ACC6",
+          "weapon_class": "particle_beam",
+          "kind": "accumulation /6",
+          "anchor_id": "PBN01",
+          "config": "B",
+          "packets": 6,
+          "pkt_stopped": 6,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.036492938111189276,
+          "worst_packet_retained": 0.036492938111189276,
+          "pkt_held": "",
+          "pkt_inherent": "",
+          "pkt_open": "",
+          "correction_trials": ""
+        },
+        {
+          "train_id": "PBN01-ACC6",
+          "weapon_class": "particle_beam",
+          "kind": "accumulation /6",
+          "anchor_id": "PBN01",
+          "config": "C",
+          "packets": 6,
+          "pkt_stopped": 0,
+          "pkt_degraded": 6,
+          "pkt_penetrated": 0,
+          "verdict": "degraded",
+          "retained_agg": 0.32169167994215037,
+          "worst_packet_retained": 0.32169167994215037,
+          "pkt_held": 6,
+          "pkt_inherent": 0,
+          "pkt_open": 0,
+          "correction_trials": 0
+        },
+        {
+          "train_id": "PBN01-ACC24",
+          "weapon_class": "particle_beam",
+          "kind": "accumulation /24",
+          "anchor_id": "PBN01",
+          "config": "B",
+          "packets": 24,
+          "pkt_stopped": 24,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.040440271176913824,
+          "worst_packet_retained": 0.040440271176913824,
+          "pkt_held": "",
+          "pkt_inherent": "",
+          "pkt_open": "",
+          "correction_trials": ""
+        },
+        {
+          "train_id": "PBN01-ACC24",
+          "weapon_class": "particle_beam",
+          "kind": "accumulation /24",
+          "anchor_id": "PBN01",
+          "config": "C",
+          "packets": 24,
+          "pkt_stopped": 0,
+          "pkt_degraded": 24,
+          "pkt_penetrated": 0,
+          "verdict": "degraded",
+          "retained_agg": 0.3427758331891147,
+          "worst_packet_retained": 0.3427758331891147,
+          "pkt_held": 24,
+          "pkt_inherent": 0,
+          "pkt_open": 0,
+          "correction_trials": 0
+        },
+        {
+          "train_id": "PBN03-ACC6",
+          "weapon_class": "particle_beam",
+          "kind": "accumulation /6",
+          "anchor_id": "PBN03",
+          "config": "B",
+          "packets": 6,
+          "pkt_stopped": 6,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.03738407778524531,
+          "worst_packet_retained": 0.03738407778524531,
+          "pkt_held": "",
+          "pkt_inherent": "",
+          "pkt_open": "",
+          "correction_trials": ""
+        },
+        {
+          "train_id": "PBN03-ACC6",
+          "weapon_class": "particle_beam",
+          "kind": "accumulation /6",
+          "anchor_id": "PBN03",
+          "config": "C",
+          "packets": 6,
+          "pkt_stopped": 0,
+          "pkt_degraded": 6,
+          "pkt_penetrated": 0,
+          "verdict": "degraded",
+          "retained_agg": 0.34461260476034,
+          "worst_packet_retained": 0.34461260476034,
+          "pkt_held": 6,
+          "pkt_inherent": 0,
+          "pkt_open": 0,
+          "correction_trials": 0
+        },
+        {
+          "train_id": "PBN03-ACC24",
+          "weapon_class": "particle_beam",
+          "kind": "accumulation /24",
+          "anchor_id": "PBN03",
+          "config": "B",
+          "packets": 24,
+          "pkt_stopped": 24,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.04301097345093292,
+          "worst_packet_retained": 0.04301097345093292,
+          "pkt_held": "",
+          "pkt_inherent": "",
+          "pkt_open": "",
+          "correction_trials": ""
+        },
+        {
+          "train_id": "PBN03-ACC24",
+          "weapon_class": "particle_beam",
+          "kind": "accumulation /24",
+          "anchor_id": "PBN03",
+          "config": "C",
+          "packets": 24,
+          "pkt_stopped": 0,
+          "pkt_degraded": 24,
+          "pkt_penetrated": 0,
+          "verdict": "degraded",
+          "retained_agg": 0.3788847793061356,
+          "worst_packet_retained": 0.3788847793061356,
+          "pkt_held": 24,
+          "pkt_inherent": 0,
+          "pkt_open": 0,
+          "correction_trials": 0
+        }
+      ]
+    },
+    "em_launch": {
+      "singles": 65,
+      "blocks": {
+        "incidence": {
+          "B": {
+            "n": 16,
+            "stopped": 16,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.028368608486848853,
+            "retained_var": 0.00021064855189424788,
+            "retained_std": 0.014513736662012574,
+            "retained_min": 0.004068024905767799,
+            "retained_max": 0.044525045178746205
+          },
+          "C": {
+            "n": 16,
+            "stopped": 4,
+            "degraded": 12,
+            "penetrated": 0,
+            "retained_mean": 0.28486101215359066,
+            "retained_var": 0.010990947459731816,
+            "retained_std": 0.10483771964198675,
+            "retained_min": 0.10001018499281797,
+            "retained_max": 0.36576498468954394
+          },
+          "C_initial": {
+            "n": 16,
+            "stopped": 4,
+            "degraded": 12,
+            "penetrated": 0,
+            "retained_mean": 0.28486101215359066,
+            "retained_var": 0.010990947459731816,
+            "retained_std": 0.10483771964198675,
+            "retained_min": 0.10001018499281797,
+            "retained_max": 0.36576498468954394
+          }
+        },
+        "path": {
+          "B": {
+            "n": 24,
+            "stopped": 24,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.02792844073367509,
+            "retained_var": 0.0002139464973555699,
+            "retained_std": 0.014626910041275632,
+            "retained_min": 0.0040528624154199154,
+            "retained_max": 0.05216838340427875
+          },
+          "C": {
+            "n": 24,
+            "stopped": 6,
+            "degraded": 18,
+            "penetrated": 0,
+            "retained_mean": 0.28777437179270354,
+            "retained_var": 0.010905616621098542,
+            "retained_std": 0.10442996036147166,
+            "retained_min": 0.10129602513655611,
+            "retained_max": 0.36299917949194965
+          },
+          "C_initial": {
+            "n": 24,
+            "stopped": 6,
+            "degraded": 18,
+            "penetrated": 0,
+            "retained_mean": 0.28777437179270354,
+            "retained_var": 0.010905616621098542,
+            "retained_std": 0.10442996036147166,
+            "retained_min": 0.10129602513655611,
+            "retained_max": 0.36299917949194965
+          }
+        },
+        "point": {
+          "B": {
+            "n": 24,
+            "stopped": 24,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.02515223503190961,
+            "retained_var": 0.00018506089104849187,
+            "retained_std": 0.013603708724038892,
+            "retained_min": 0.0040730275365584295,
+            "retained_max": 0.04693138363940669
+          },
+          "C": {
+            "n": 24,
+            "stopped": 6,
+            "degraded": 18,
+            "penetrated": 0,
+            "retained_mean": 0.29061174694980557,
+            "retained_var": 0.00698282143342591,
+            "retained_std": 0.08356327801986893,
+            "retained_min": 0.10016281361748972,
+            "retained_max": 0.3611050415537335
+          },
+          "C_initial": {
+            "n": 24,
+            "stopped": 6,
+            "degraded": 18,
+            "penetrated": 0,
+            "retained_mean": 0.29061174694980557,
+            "retained_var": 0.00698282143342591,
+            "retained_std": 0.08356327801986893,
+            "retained_min": 0.10016281361748972,
+            "retained_max": 0.3611050415537335
+          }
+        },
+        "train": {
+          "B": {
+            "n": 1,
+            "stopped": 1,
+            "degraded": 0,
+            "penetrated": 0,
+            "retained_mean": 0.03504140895966172,
+            "retained_var": 0.0,
+            "retained_std": 0.0,
+            "retained_min": 0.03504140895966172,
+            "retained_max": 0.03504140895966172
+          },
+          "C": {
+            "n": 1,
+            "stopped": 0,
+            "degraded": 1,
+            "penetrated": 0,
+            "retained_mean": 0.3435954673029598,
+            "retained_var": 0.0,
+            "retained_std": 0.0,
+            "retained_min": 0.3435954673029598,
+            "retained_max": 0.3435954673029598
+          },
+          "C_initial": {
+            "n": 1,
+            "stopped": 0,
+            "degraded": 1,
+            "penetrated": 0,
+            "retained_mean": 0.3435954673029598,
+            "retained_var": 0.0,
+            "retained_std": 0.0,
+            "retained_min": 0.3435954673029598,
+            "retained_max": 0.3435954673029598
+          }
+        }
+      },
+      "overall": {
+        "B": {
+          "n": 65,
+          "stopped": 65,
+          "degraded": 0,
+          "penetrated": 0,
+          "retained_mean": 0.027121159432665794,
+          "retained_var": 0.00020219789791286617,
+          "retained_std": 0.014219630723505662,
+          "retained_min": 0.0040528624154199154,
+          "retained_max": 0.05216838340427875
+        },
+        "C": {
+          "n": 65,
+          "stopped": 16,
+          "degraded": 49,
+          "penetrated": 0,
+          "retained_mean": 0.28896366940893276,
+          "retained_var": 0.009362011521106517,
+          "retained_std": 0.09675748819138763,
+          "retained_min": 0.10001018499281797,
+          "retained_max": 0.36576498468954394
+        },
+        "C_initial": {
+          "n": 65,
+          "stopped": 16,
+          "degraded": 49,
+          "penetrated": 0,
+          "retained_mean": 0.28896366940893276,
+          "retained_var": 0.009362011521106517,
+          "retained_std": 0.09675748819138763,
+          "retained_min": 0.10001018499281797,
+          "retained_max": 0.36576498468954394
+        }
+      },
+      "C_states_singles_and_packets": {
+        "held_as_built": 71,
+        "inherent": 0,
+        "open_defect": 0,
+        "correction_trials": 0
+      },
+      "trains": [
+        {
+          "train_id": "EMN01-SALVO6",
+          "weapon_class": "em_launch",
+          "kind": "salvo x6",
+          "anchor_id": "EMN01",
+          "config": "B",
+          "packets": 6,
+          "pkt_stopped": 6,
+          "pkt_degraded": 0,
+          "pkt_penetrated": 0,
+          "verdict": "stopped",
+          "retained_agg": 0.034270007088402006,
+          "worst_packet_retained": 0.03427000708840201,
+          "pkt_held": "",
+          "pkt_inherent": "",
+          "pkt_open": "",
+          "correction_trials": ""
+        },
+        {
+          "train_id": "EMN01-SALVO6",
+          "weapon_class": "em_launch",
+          "kind": "salvo x6",
+          "anchor_id": "EMN01",
+          "config": "C",
+          "packets": 6,
+          "pkt_stopped": 0,
+          "pkt_degraded": 6,
+          "pkt_penetrated": 0,
+          "verdict": "degraded",
+          "retained_agg": 0.34165536256176915,
+          "worst_packet_retained": 0.34165536256176915,
+          "pkt_held": 6,
+          "pkt_inherent": 0,
+          "pkt_open": 0,
+          "correction_trials": 0
+        }
+      ]
+    }
+  },
+  "runs_executed_incl_preflight_and_trials": 1356,
+  "zero_audit": {
+    "coherence_zeros": 0,
+    "velocity_zeros": 0,
+    "threat_zeros": 0,
+    "min_coherence": 0.0557280900008412
+  },
+  "elapsed_s": 45.24890685081482
+}

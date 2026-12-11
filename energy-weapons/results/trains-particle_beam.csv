@@ -1,0 +1,9 @@
+train_id,weapon_class,kind,anchor_id,config,packets,pkt_stopped,pkt_degraded,pkt_penetrated,verdict,retained_agg,worst_packet_retained,pkt_held,pkt_inherent,pkt_open,correction_trials
+PBN01-ACC6,particle_beam,accumulation /6,PBN01,B,6,6,0,0,stopped,0.036492938111189276,0.036492938111189276,,,,
+PBN01-ACC6,particle_beam,accumulation /6,PBN01,C,6,0,6,0,degraded,0.32169167994215037,0.32169167994215037,6,0,0,0
+PBN01-ACC24,particle_beam,accumulation /24,PBN01,B,24,24,0,0,stopped,0.040440271176913824,0.040440271176913824,,,,
+PBN01-ACC24,particle_beam,accumulation /24,PBN01,C,24,0,24,0,degraded,0.3427758331891147,0.3427758331891147,24,0,0,0
+PBN03-ACC6,particle_beam,accumulation /6,PBN03,B,6,6,0,0,stopped,0.03738407778524531,0.03738407778524531,,,,
+PBN03-ACC6,particle_beam,accumulation /6,PBN03,C,6,0,6,0,degraded,0.34461260476034,0.34461260476034,6,0,0,0
+PBN03-ACC24,particle_beam,accumulation /24,PBN03,B,24,24,0,0,stopped,0.04301097345093292,0.04301097345093292,,,,
+PBN03-ACC24,particle_beam,accumulation /24,PBN03,C,24,0,24,0,degraded,0.3788847793061356,0.3788847793061356,24,0,0,0

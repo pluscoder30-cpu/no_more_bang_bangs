@@ -1,0 +1,75 @@
+{
+  "road": "packet (Stillpoint engine)",
+  "drive": 8.0,
+  "threshold": 0.5618,
+  "classes": {
+    "plasma": {
+      "cases": 40,
+      "A": {
+        "destructive_interference": {
+          "stopped": 37,
+          "degraded": 3,
+          "penetrated": 0,
+          "mean_retained_threat": 0.4401402810704404,
+          "worst_retained": 0.8773618904796222
+        },
+        "dynamic_equilibrium": {
+          "stopped": 0,
+          "degraded": 40,
+          "penetrated": 0,
+          "mean_retained_threat": 0.5343339694981959,
+          "worst_retained": 0.5346151961149812
+        },
+        "pressure_equilibrium": {
+          "stopped": 7,
+          "degraded": 33,
+          "penetrated": 0,
+          "mean_retained_threat": 0.7965177445431684,
+          "worst_retained": 0.9999684840624801
+        },
+        "wave_field_nodes": {
+          "stopped": 28,
+          "degraded": 12,
+          "penetrated": 0,
+          "mean_retained_threat": 0.6093221259634187,
+          "worst_retained": 0.8096606584316887
+        }
+      },
+      "A_aegis_alone": "NO ROAD",
+      "B": {
+        "stopped": 40,
+        "degraded": 0,
+        "penetrated": 0,
+        "mean_retained_threat": 0.09540869447803499,
+        "worst_retained": 0.21102133061438405
+      },
+      "C": {
+        "stopped": 40,
+        "degraded": 0,
+        "penetrated": 0,
+        "mean_retained_threat": 0.4933466701133112,
+        "worst_retained": 0.5568929363567268
+      },
+      "C_initial_matched": {
+        "stopped": 40,
+        "degraded": 0,
+        "penetrated": 0,
+        "mean_retained_threat": 0.4933466701133112,
+        "worst_retained": 0.5568929363567268
+      },
+      "C_states": {
+        "held_as_built": 40,
+        "inherent": 0,
+        "open_defect": 0,
+        "correction_trials": 0
+      }
+    }
+  },
+  "zero_audit": {
+    "coherence": 0,
+    "velocity": 0,
+    "threat": 0,
+    "min_coherence": 0.0557280900008412
+  },
+  "elapsed_s": 5.039081573486328
+}

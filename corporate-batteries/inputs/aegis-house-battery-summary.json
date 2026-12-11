@@ -1,0 +1,844 @@
+{
+  "threshold": 0.5618,
+  "threshold_name": "spoken (Chris's constant, ruling 2026-12-08)",
+  "batteries_built": 92,
+  "batteries_of_convertible_standards": 92,
+  "documentation_only_standards": 43,
+  "total_tests": 1741,
+  "pass": 1664,
+  "fail": 77,
+  "per_battery": {
+    "B01": {
+      "census_no": 1,
+      "standard": "SF-1",
+      "title": "Fundamental Safety Principles",
+      "properties": "P1, P15",
+      "tests": 503,
+      "pass": 503,
+      "fail": 0
+    },
+    "B04": {
+      "census_no": 4,
+      "standard": "GSR Part 3",
+      "title": "Radiation Protection and Safety of Radiation Sources (BSS)",
+      "properties": "P10",
+      "tests": 6,
+      "pass": 0,
+      "fail": 6
+    },
+    "B05": {
+      "census_no": 5,
+      "standard": "GSR Part 4 (Rev. 1)",
+      "title": "Safety Assessment for Facilities and Activities",
+      "properties": "P1, P15",
+      "tests": 500,
+      "pass": 500,
+      "fail": 0
+    },
+    "B08": {
+      "census_no": 8,
+      "standard": "GSR Part 7",
+      "title": "Preparedness and Response for a Nuclear or Radiological Emergency",
+      "properties": "P1, P5, P7",
+      "tests": 6,
+      "pass": 6,
+      "fail": 0
+    },
+    "B10": {
+      "census_no": 10,
+      "standard": "SSR-2/1 (Rev. 1)",
+      "title": "Safety of Nuclear Power Plants: Design",
+      "properties": "P1, P2, P9",
+      "tests": 30,
+      "pass": 19,
+      "fail": 11
+    },
+    "B11": {
+      "census_no": 11,
+      "standard": "SSR-2/2 (Rev. 1)",
+      "title": "Safety of Nuclear Power Plants: Commissioning and Operation",
+      "properties": "P7, P11",
+      "tests": 4,
+      "pass": 4,
+      "fail": 0
+    },
+    "B12": {
+      "census_no": 12,
+      "standard": "SSR-3",
+      "title": "Safety of Research Reactors",
+      "properties": "P1, P15",
+      "tests": 242,
+      "pass": 242,
+      "fail": 0
+    },
+    "B15": {
+      "census_no": 15,
+      "standard": "SSG-2 (Rev. 1)",
+      "title": "Deterministic Safety Analysis for Nuclear Power Plants",
+      "properties": "P1, P13",
+      "tests": 9,
+      "pass": 9,
+      "fail": 0
+    },
+    "B16": {
+      "census_no": 16,
+      "standard": "SSG-3 (Rev. 1)",
+      "title": "Development and Application of Level 1 PSA for NPPs",
+      "properties": "P1, P12",
+      "tests": 6,
+      "pass": 5,
+      "fail": 1
+    },
+    "B17": {
+      "census_no": 17,
+      "standard": "SSG-4",
+      "title": "Development and Application of Level 2 PSA for NPPs",
+      "properties": "P10, P12",
+      "tests": 6,
+      "pass": 3,
+      "fail": 3
+    },
+    "B18": {
+      "census_no": 18,
+      "standard": "SSG-25",
+      "title": "Periodic Safety Review for Nuclear Power Plants",
+      "properties": "P7, P11",
+      "tests": 4,
+      "pass": 4,
+      "fail": 0
+    },
+    "B19": {
+      "census_no": 19,
+      "standard": "SSG-28",
+      "title": "Commissioning for Nuclear Power Plants",
+      "properties": "P5, P6",
+      "tests": 7,
+      "pass": 7,
+      "fail": 0
+    },
+    "B20": {
+      "census_no": 20,
+      "standard": "SSG-30",
+      "title": "Safety Classification of Structures, Systems and Components in NPPs",
+      "properties": "P4, P8",
+      "tests": 7,
+      "pass": 7,
+      "fail": 0
+    },
+    "B21": {
+      "census_no": 21,
+      "standard": "SSG-34",
+      "title": "Design of Electrical Power Systems for NPPs",
+      "properties": "P3, P5",
+      "tests": 9,
+      "pass": 9,
+      "fail": 0
+    },
+    "B22": {
+      "census_no": 22,
+      "standard": "SSG-39",
+      "title": "Design of Instrumentation and Control Systems for NPPs",
+      "properties": "P6, P12",
+      "tests": 5,
+      "pass": 5,
+      "fail": 0
+    },
+    "B24": {
+      "census_no": 24,
+      "standard": "SSG-52",
+      "title": "Design of the Reactor Core for NPPs",
+      "properties": "P15, P12",
+      "tests": 11,
+      "pass": 11,
+      "fail": 0
+    },
+    "B25": {
+      "census_no": 25,
+      "standard": "SSG-53",
+      "title": "Design of the Reactor Containment and Associated Systems for NPPs",
+      "properties": "P6, P15",
+      "tests": 15,
+      "pass": 5,
+      "fail": 10
+    },
+    "B26": {
+      "census_no": 26,
+      "standard": "SSG-54",
+      "title": "Accident Management Programmes for NPPs",
+      "properties": "P2, P8",
+      "tests": 3,
+      "pass": 2,
+      "fail": 1
+    },
+    "B28": {
+      "census_no": 28,
+      "standard": "SSG-67",
+      "title": "Consideration of External Events in the Design of NPPs",
+      "properties": "P14, P6",
+      "tests": 6,
+      "pass": 6,
+      "fail": 0
+    },
+    "B29": {
+      "census_no": 29,
+      "standard": "GSG-2",
+      "title": "Criteria for Use in Preparedness and Response for a Nuclear or Radiological Emergency",
+      "properties": "P11, P13",
+      "tests": 3,
+      "pass": 3,
+      "fail": 0
+    },
+    "B30": {
+      "census_no": 30,
+      "standard": "GSG-7",
+      "title": "Occupational Radiation Protection",
+      "properties": "P10, P7",
+      "tests": 3,
+      "pass": 2,
+      "fail": 1
+    },
+    "B32": {
+      "census_no": 32,
+      "standard": "TECDOC-1851",
+      "title": "Integrated Approach to Safety Classification of Mechanical Components for Fusion Applications",
+      "properties": "P4, P15",
+      "tests": 10,
+      "pass": 10,
+      "fail": 0
+    },
+    "B35": {
+      "census_no": 35,
+      "standard": "TECDOC-2076",
+      "title": "Experiences for Consideration in Fusion Power Plant Design: Safety and Safety Assessment",
+      "properties": "P15, P1",
+      "tests": 10,
+      "pass": 10,
+      "fail": 0
+    },
+    "B38": {
+      "census_no": 38,
+      "standard": "IEC 61513",
+      "title": "Nuclear power plants \u2014 I&C important to safety \u2014 General requirements for systems",
+      "properties": "P1, P12",
+      "tests": 4,
+      "pass": 4,
+      "fail": 0
+    },
+    "B39": {
+      "census_no": 39,
+      "standard": "IEC 61226",
+      "title": "NPP \u2014 I&C important to safety \u2014 Classification of I&C functions",
+      "properties": "P4, P8",
+      "tests": 3,
+      "pass": 3,
+      "fail": 0
+    },
+    "B40": {
+      "census_no": 40,
+      "standard": "IEC/IEEE 60880",
+      "title": "NPP \u2014 I&C important to safety \u2014 Software aspects for computer-based systems performing category A functions",
+      "properties": "P12, P6",
+      "tests": 4,
+      "pass": 4,
+      "fail": 0
+    },
+    "B41": {
+      "census_no": 41,
+      "standard": "IEC 62138",
+      "title": "NPP \u2014 I&C important for safety \u2014 Software aspects for systems performing category B or C functions",
+      "properties": "P12, P8",
+      "tests": 3,
+      "pass": 3,
+      "fail": 0
+    },
+    "B42": {
+      "census_no": 42,
+      "standard": "IEC 60987",
+      "title": "NPP \u2014 I&C important to safety \u2014 Hardware requirements for computer-based systems",
+      "properties": "P5, P3",
+      "tests": 5,
+      "pass": 5,
+      "fail": 0
+    },
+    "B43": {
+      "census_no": 43,
+      "standard": "IEC 60780",
+      "title": "NPP \u2014 Electrical equipment of the safety system \u2014 Qualification",
+      "properties": "P5, P14",
+      "tests": 8,
+      "pass": 8,
+      "fail": 0
+    },
+    "B44": {
+      "census_no": 44,
+      "standard": "IEC 60980",
+      "title": "Recommended practices for seismic qualification of electrical equipment of the safety system (now the IEC/IEEE 60980 series)",
+      "properties": "P14, P6",
+      "tests": 4,
+      "pass": 1,
+      "fail": 3
+    },
+    "B45": {
+      "census_no": 45,
+      "standard": "IEC 61500",
+      "title": "NPP \u2014 I&C important to safety \u2014 Data communication in systems performing category A functions",
+      "properties": "P5, P6",
+      "tests": 7,
+      "pass": 7,
+      "fail": 0
+    },
+    "B46": {
+      "census_no": 46,
+      "standard": "IEC 62003",
+      "title": "NPP \u2014 I&C important to safety \u2014 Requirements for electromagnetic compatibility testing",
+      "properties": "P14, P4",
+      "tests": 6,
+      "pass": 5,
+      "fail": 1
+    },
+    "B47": {
+      "census_no": 47,
+      "standard": "IEC 62340",
+      "title": "NPP \u2014 I&C systems important to safety \u2014 Requirements for coping with common cause failure",
+      "properties": "P9, P14",
+      "tests": 6,
+      "pass": 6,
+      "fail": 0
+    },
+    "B48": {
+      "census_no": 48,
+      "standard": "IEC 60671",
+      "title": "NPP \u2014 I&C systems important to safety \u2014 Surveillance testing",
+      "properties": "P7, P11",
+      "tests": 6,
+      "pass": 3,
+      "fail": 3
+    },
+    "B49": {
+      "census_no": 49,
+      "standard": "IEC 62566",
+      "title": "NPP \u2014 I&C important to safety \u2014 Development of HDL-programmed integrated circuits for systems performing category A functions",
+      "properties": "P6, P12",
+      "tests": 2,
+      "pass": 2,
+      "fail": 0
+    },
+    "B50": {
+      "census_no": 50,
+      "standard": "IEC 62645",
+      "title": "NPP \u2014 I&C and electrical power systems \u2014 Cybersecurity requirements",
+      "properties": "P6, P8",
+      "tests": 3,
+      "pass": 3,
+      "fail": 0
+    },
+    "B51": {
+      "census_no": 51,
+      "standard": "IEC 60709",
+      "title": "NPP \u2014 I&C and electrical power systems important to safety \u2014 Separation",
+      "properties": "P8, P5",
+      "tests": 4,
+      "pass": 4,
+      "fail": 0
+    },
+    "B53": {
+      "census_no": 53,
+      "standard": "IEC 60951",
+      "title": "NPP \u2014 Instrumentation important to safety \u2014 Radiation monitoring (series)",
+      "properties": "P11, P10",
+      "tests": 4,
+      "pass": 4,
+      "fail": 0
+    },
+    "B54": {
+      "census_no": 54,
+      "standard": "IEC 62705",
+      "title": "Radiation monitoring systems \u2014 lifecycle requirements",
+      "properties": "P10, P11",
+      "tests": 3,
+      "pass": 3,
+      "fail": 0
+    },
+    "B55": {
+      "census_no": 55,
+      "standard": "IEC 61508",
+      "title": "Functional safety of electrical/electronic/programmable electronic safety-related systems (Parts 1\u20137)",
+      "properties": "P1, P12",
+      "tests": 3,
+      "pass": 2,
+      "fail": 1
+    },
+    "B65": {
+      "census_no": 65,
+      "standard": "ISO 16646",
+      "title": "Fusion installations \u2014 Criteria for the design and operation of confinement and ventilation of tritium fusion facilities and fusion fuel handling facilities",
+      "properties": "P1, P16",
+      "tests": 3,
+      "pass": 3,
+      "fail": 0
+    },
+    "B67": {
+      "census_no": 67,
+      "standard": "ISO 10648-2",
+      "title": "Containment enclosures \u2014 Part 2: Classification according to leak tightness and associated checking methods",
+      "properties": "P5, P11",
+      "tests": 7,
+      "pass": 7,
+      "fail": 0
+    },
+    "B69": {
+      "census_no": 69,
+      "standard": "ASME BPVC Section III, Division 1",
+      "title": "Rules for Construction of Nuclear Facility Components",
+      "properties": "P16, P1",
+      "tests": 6,
+      "pass": 6,
+      "fail": 0
+    },
+    "B70": {
+      "census_no": 70,
+      "standard": "ASME BPVC Section III, Division 4",
+      "title": "Fusion Energy Devices (first edition 2023; 2025 edition current)",
+      "properties": "P15, P4",
+      "tests": 6,
+      "pass": 6,
+      "fail": 0
+    },
+    "B71": {
+      "census_no": 71,
+      "standard": "ASME BPVC Section XI",
+      "title": "Rules for Inservice Inspection of Nuclear Power Plant Components",
+      "properties": "P12, P7",
+      "tests": 2,
+      "pass": 2,
+      "fail": 0
+    },
+    "B74": {
+      "census_no": 74,
+      "standard": "RCC-MRx",
+      "title": "Rules for Design and Construction of Mechanical Components of Nuclear Installations (AFCEN; basis of ITER SDC-IC heritage)",
+      "properties": "P16, P2",
+      "tests": 3,
+      "pass": 3,
+      "fail": 0
+    },
+    "B75": {
+      "census_no": 75,
+      "standard": "IEEE 603",
+      "title": "Standard Criteria for Safety Systems for Nuclear Power Generating Stations",
+      "properties": "P2, P8",
+      "tests": 3,
+      "pass": 3,
+      "fail": 0
+    },
+    "B76": {
+      "census_no": 76,
+      "standard": "IEEE 7-4.3.2",
+      "title": "Standard Criteria for Digital Computer Systems in Safety Systems of Nuclear Power Generating Stations",
+      "properties": "P12, P6",
+      "tests": 6,
+      "pass": 6,
+      "fail": 0
+    },
+    "B77": {
+      "census_no": 77,
+      "standard": "IEEE 323",
+      "title": "Standard for Qualifying Class 1E Equipment for Nuclear Power Generating Stations",
+      "properties": "P14, P7",
+      "tests": 4,
+      "pass": 4,
+      "fail": 0
+    },
+    "B78": {
+      "census_no": 78,
+      "standard": "IEEE 344",
+      "title": "Recommended Practice for Seismic Qualification of Class 1E Equipment",
+      "properties": "P14, P5",
+      "tests": 6,
+      "pass": 6,
+      "fail": 0
+    },
+    "B79": {
+      "census_no": 79,
+      "standard": "IEEE 379",
+      "title": "Standard Application of the Single-Failure Criterion to Nuclear Power Generating Station Safety Systems",
+      "properties": "P8, P1",
+      "tests": 24,
+      "pass": 19,
+      "fail": 5
+    },
+    "B80": {
+      "census_no": 80,
+      "standard": "IEEE 384",
+      "title": "Standard Criteria for Independence of Class 1E Equipment and Circuits",
+      "properties": "P9, P5",
+      "tests": 5,
+      "pass": 5,
+      "fail": 0
+    },
+    "B81": {
+      "census_no": 81,
+      "standard": "IEEE 497",
+      "title": "Standard Criteria for Accident Monitoring Instrumentation for Nuclear Power Plants",
+      "properties": "P11, P12",
+      "tests": 6,
+      "pass": 6,
+      "fail": 0
+    },
+    "B82": {
+      "census_no": 82,
+      "standard": "IEEE 338",
+      "title": "Standard Criteria for the Periodic Testing of Nuclear Power Generating Station Safety Systems",
+      "properties": "P7, P11",
+      "tests": 3,
+      "pass": 3,
+      "fail": 0
+    },
+    "B83": {
+      "census_no": 83,
+      "standard": "10 CFR Part 20",
+      "title": "Standards for Protection Against Radiation",
+      "properties": "P10",
+      "tests": 6,
+      "pass": 2,
+      "fail": 4
+    },
+    "B84": {
+      "census_no": 84,
+      "standard": "10 CFR Part 30 (incl. the NRC fusion rulemaking, proposed rule Feb 2026, under NEIMA as amended by the ADVANCE Act)",
+      "title": "Rules of General Applicability to Domestic Licensing of Byproduct Material \u2014 the framework under which fusion machines are licensed",
+      "properties": "P1, P15",
+      "tests": 10,
+      "pass": 10,
+      "fail": 0
+    },
+    "B89": {
+      "census_no": 89,
+      "standard": "RG 1.89",
+      "title": "Environmental Qualification of Certain Electric Equipment Important to Safety for Nuclear Power Plants",
+      "properties": "P14, P1",
+      "tests": 3,
+      "pass": 3,
+      "fail": 0
+    },
+    "B90": {
+      "census_no": 90,
+      "standard": "RG 1.97",
+      "title": "Criteria for Accident Monitoring Instrumentation for Nuclear Power Plants",
+      "properties": "P11",
+      "tests": 3,
+      "pass": 3,
+      "fail": 0
+    },
+    "B91": {
+      "census_no": 91,
+      "standard": "RG 1.100",
+      "title": "Seismic Qualification of Electric and Active Mechanical Equipment for Nuclear Power Plants",
+      "properties": "P14, P5",
+      "tests": 4,
+      "pass": 4,
+      "fail": 0
+    },
+    "B92": {
+      "census_no": 92,
+      "standard": "RG 1.105",
+      "title": "Setpoints for Safety-Related Instrumentation",
+      "properties": "P13",
+      "tests": 7,
+      "pass": 7,
+      "fail": 0
+    },
+    "B93": {
+      "census_no": 93,
+      "standard": "RG 1.152",
+      "title": "Criteria for Use of Digital Computers in Safety Systems of Nuclear Power Plants",
+      "properties": "P12",
+      "tests": 2,
+      "pass": 2,
+      "fail": 0
+    },
+    "B94": {
+      "census_no": 94,
+      "standard": "RG 1.153",
+      "title": "Criteria for Safety Systems for Nuclear Power Plants",
+      "properties": "P2, P3",
+      "tests": 3,
+      "pass": 3,
+      "fail": 0
+    },
+    "B95": {
+      "census_no": 95,
+      "standard": "RG 1.174",
+      "title": "An Approach for Using Probabilistic Risk Assessment in Risk-Informed Decisions on Plant-Specific Changes",
+      "properties": "P1, P12",
+      "tests": 3,
+      "pass": 2,
+      "fail": 1
+    },
+    "B96": {
+      "census_no": 96,
+      "standard": "RG 1.180",
+      "title": "Guidelines for Evaluating Electromagnetic and Radio-Frequency Interference in Safety-Related I&C Systems",
+      "properties": "P14, P4",
+      "tests": 6,
+      "pass": 6,
+      "fail": 0
+    },
+    "B97": {
+      "census_no": 97,
+      "standard": "RG 1.200",
+      "title": "Technical Adequacy of Probabilistic Risk Assessment Results for Risk-Informed Activities",
+      "properties": "P12",
+      "tests": 2,
+      "pass": 2,
+      "fail": 0
+    },
+    "B98": {
+      "census_no": 98,
+      "standard": "RG 5.71",
+      "title": "Cyber Security Programs for Nuclear Power Reactors",
+      "properties": "P6, P8",
+      "tests": 2,
+      "pass": 2,
+      "fail": 0
+    },
+    "B99": {
+      "census_no": 99,
+      "standard": "DOE-STD-6002-96",
+      "title": "Safety of Magnetic Fusion Facilities \u2014 Requirements",
+      "properties": "P1, P15, P16",
+      "tests": 16,
+      "pass": 14,
+      "fail": 2
+    },
+    "B100": {
+      "census_no": 100,
+      "standard": "DOE-STD-6003-96",
+      "title": "Safety of Magnetic Fusion Facilities \u2014 Guidance",
+      "properties": "P1, P12",
+      "tests": 3,
+      "pass": 3,
+      "fail": 0
+    },
+    "B101": {
+      "census_no": 101,
+      "standard": "DOE-HDBK-6004-99",
+      "title": "Supplementary Guidance and Design Experience for the Fusion Safety Standards",
+      "properties": "P15",
+      "tests": 4,
+      "pass": 4,
+      "fail": 0
+    },
+    "B103": {
+      "census_no": 103,
+      "standard": "SDC-IC",
+      "title": "Structural Design Criteria for ITER In-Vessel Components",
+      "properties": "P16, P2",
+      "tests": 6,
+      "pass": 0,
+      "fail": 6
+    },
+    "B105": {
+      "census_no": 105,
+      "standard": "EUROfusion DEMO Design Criteria",
+      "title": "Design criteria for the EU DEMO fusion power plant (successor line to the JET-era criteria)",
+      "properties": "P15, P1",
+      "tests": 2,
+      "pass": 2,
+      "fail": 0
+    },
+    "B107": {
+      "census_no": 107,
+      "standard": "Council Directive 2013/59/Euratom",
+      "title": "Basic safety standards for protection against the dangers arising from exposure to ionising radiation",
+      "properties": "P10",
+      "tests": 3,
+      "pass": 0,
+      "fail": 3
+    },
+    "B109": {
+      "census_no": 109,
+      "standard": "WENRA Safety Objectives for New NPPs (2010; reaffirmed 2021)",
+      "title": "Safety objectives for new nuclear power plants",
+      "properties": "P1, P8",
+      "tests": 3,
+      "pass": 2,
+      "fail": 1
+    },
+    "B110": {
+      "census_no": 110,
+      "standard": "WENRA Safety Reference Levels for Existing Reactors (RHWG SRLs)",
+      "title": "Harmonised safety reference levels",
+      "properties": "P1, P2, P9",
+      "tests": 12,
+      "pass": 11,
+      "fail": 1
+    },
+    "B111": {
+      "census_no": 111,
+      "standard": "WENRA SRL Issue T \u2014 Natural Hazards guidance",
+      "title": "Guidance for the Safety Reference Levels on natural hazards",
+      "properties": "P14, P5",
+      "tests": 5,
+      "pass": 5,
+      "fail": 0
+    },
+    "B112": {
+      "census_no": 112,
+      "standard": "ICRP Publication 103",
+      "title": "The 2007 Recommendations of the ICRP",
+      "properties": "P10, P7",
+      "tests": 4,
+      "pass": 2,
+      "fail": 2
+    },
+    "B114": {
+      "census_no": 114,
+      "standard": "ICRP Publication 118",
+      "title": "ICRP Statement on Tissue Reactions / Early and Late Effects of Radiation in Normal Tissues and Organs",
+      "properties": "P10, P2",
+      "tests": 6,
+      "pass": 6,
+      "fail": 0
+    },
+    "B115": {
+      "census_no": 115,
+      "standard": "REGDOC-2.5.2",
+      "title": "Design of Reactor Facilities (Version 2)",
+      "properties": "P1, P15",
+      "tests": 4,
+      "pass": 4,
+      "fail": 0
+    },
+    "B117": {
+      "census_no": 117,
+      "standard": "SAPs (2014 Edition, Revision 1, 2020)",
+      "title": "Safety Assessment Principles for Nuclear Facilities",
+      "properties": "P1, P10, P12",
+      "tests": 4,
+      "pass": 2,
+      "fail": 2
+    },
+    "B121": {
+      "census_no": 121,
+      "standard": "ENSI-G01",
+      "title": "Safety Classification of Structures, Systems and Components (per the ENSI guideline set; aligned with IAEA SSG-30)",
+      "properties": "P4, P12",
+      "tests": 2,
+      "pass": 1,
+      "fail": 1
+    },
+    "B122": {
+      "census_no": 122,
+      "standard": "ENSI-A01",
+      "title": "Technical Safety Analysis for Existing Nuclear Installations: Scope, Methodology and Boundary Conditions",
+      "properties": "P1, P12",
+      "tests": 10,
+      "pass": 10,
+      "fail": 0
+    },
+    "B123": {
+      "census_no": 123,
+      "standard": "ENSI-A05 / ENSI-A06",
+      "title": "Probabilistic Safety Analysis: Quality and Scope / PSA: Applications",
+      "properties": "P12",
+      "tests": 2,
+      "pass": 2,
+      "fail": 0
+    },
+    "B124": {
+      "census_no": 124,
+      "standard": "ENSI-A03",
+      "title": "Periodic Safety Review for Nuclear Power Plants",
+      "properties": "P7, P11",
+      "tests": 6,
+      "pass": 6,
+      "fail": 0
+    },
+    "B127": {
+      "census_no": 127,
+      "standard": "YVL A.7",
+      "title": "Probabilistic Risk Assessment and Risk Management of a Nuclear Power Plant",
+      "properties": "P12, P1",
+      "tests": 3,
+      "pass": 3,
+      "fail": 0
+    },
+    "B128": {
+      "census_no": 128,
+      "standard": "YVL A.12",
+      "title": "Information Security Management of a Nuclear Facility",
+      "properties": "P6, P8",
+      "tests": 2,
+      "pass": 2,
+      "fail": 0
+    },
+    "B129": {
+      "census_no": 129,
+      "standard": "YVL B.1",
+      "title": "Safety Design of a Nuclear Power Plant",
+      "properties": "P2, P8, P14",
+      "tests": 3,
+      "pass": 2,
+      "fail": 1
+    },
+    "B130": {
+      "census_no": 130,
+      "standard": "YVL B.2",
+      "title": "Classification of Systems, Structures and Components of a Nuclear Facility",
+      "properties": "P4",
+      "tests": 2,
+      "pass": 1,
+      "fail": 1
+    },
+    "B131": {
+      "census_no": 131,
+      "standard": "YVL B.3",
+      "title": "Deterministic Safety Analyses for a Nuclear Power Plant",
+      "properties": "P1, P13",
+      "tests": 2,
+      "pass": 2,
+      "fail": 0
+    },
+    "B132": {
+      "census_no": 132,
+      "standard": "YVL B.6",
+      "title": "Containment of a Nuclear Power Plant",
+      "properties": "P6, P15",
+      "tests": 3,
+      "pass": 0,
+      "fail": 3
+    },
+    "B133": {
+      "census_no": 133,
+      "standard": "YVL B.7",
+      "title": "Provisions for Internal and External Hazards at a Nuclear Facility",
+      "properties": "P14, P8",
+      "tests": 12,
+      "pass": 12,
+      "fail": 0
+    },
+    "B134": {
+      "census_no": 134,
+      "standard": "YVL C.1",
+      "title": "Structural Radiation Safety at a Nuclear Facility",
+      "properties": "P10, P5",
+      "tests": 3,
+      "pass": 0,
+      "fail": 3
+    },
+    "B135": {
+      "census_no": 135,
+      "standard": "YVL E.7",
+      "title": "Electrical and I&C Equipment of a Nuclear Facility",
+      "properties": "P5, P3",
+      "tests": 4,
+      "pass": 4,
+      "fail": 0
+    }
+  },
+  "registry_census_mismatch": {
+    "in_census_not_registry": [],
+    "in_registry_not_census": []
+  }
+}

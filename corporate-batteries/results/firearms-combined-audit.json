@@ -1,0 +1,13 @@
+{
+  "coherence": 0,
+  "velocity": 0,
+  "threat": 0,
+  "min_coherence": 0.0557280900008412,
+  "elapsed_s": 92.78701782226562,
+  "C_states": {
+    "held_as_built": 500,
+    "inherent": 0,
+    "open_defect": 0,
+    "correction_trials": 0
+  }
+}

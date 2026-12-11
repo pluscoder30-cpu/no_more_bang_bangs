@@ -10,9 +10,10 @@ No more bang bangs
 
 **No More Bang Bangs™** — the project's public name. Repository
 name: `no_more_bangbangs` (the repository on GitHub was created
-by Chris Ayotte on 2026-12-10, with his own README standing in
-it; when this staging is pushed from this side — on his word —
-the README there is replaced by this one). The system: **AEGIS STILLPOINT
+by Chris Ayotte on 2026-12-10; the README standing there is
+this one — he updated it himself on 2026-12-10 from this
+staging; when this staging is pushed from this side — on his
+word — the rest of this tree follows it). The system: **AEGIS STILLPOINT
 NULLIFICATION™**, the combined shield (the marks:
 `trademark/TRADEMARK.md`). Before relying on anything here, read
 `DISCLAIMER.md`. For who built this and when: `PROVENANCE.md`.
@@ -82,8 +83,8 @@ damping in the shield is frequency cancellation by inherence;
 there is no generic loss constant in it, in either parent or
 in the composition. The mathematics' own constant, **0.563263**,
 stands documented and selectable beside the spoken gate in the
-parent engine this tree imports — it is not the gate, and
-nothing in this record runs on it.
+parent engine carried in this tree under `vendor/` — it is not
+the gate, and nothing in this record runs on it.
 
 ## How it works, in plain words
 
@@ -241,6 +242,12 @@ NOTICE.md                       license / marks / reliance pointers,
                                 and what is used inside this work
 LICENSE                         the Dual License, as adapted
 description.txt                 the one-paragraph repo description
+papers/paper-1-aegis-stillpoint-nullification-the-shield.md
+                                Paper One — AEGIS STILLPOINT
+                                NULLIFICATION: The Combined Shield
+papers/paper-2-aegis-stillpoint-nullification-static-motion.md
+                                Paper Two — What the Static Hid:
+                                the static | motion finding
 trademark/TRADEMARK.md          the marks — names and rules
 src/run_firearms.py             the combination engines — firearms
 src/run_fusion.py               the combination engines — fusion
@@ -286,6 +293,10 @@ energy-weapons/src/             cases_energy_weapons.py,
 energy-weapons/results/         the energy-weapons register: cases,
                                 runs and trains per class, and
                                 batteries-summary.json
+static-motion-rerun-2026-12-10/
+                                the corporate batteries rerun in
+                                both forms — its report and the
+                                fresh registers
 ```
 
 No more bang bangs
