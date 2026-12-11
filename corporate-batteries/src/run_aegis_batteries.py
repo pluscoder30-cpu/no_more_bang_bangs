@@ -21,7 +21,7 @@ corrected port):
      plus the battery's three baseline tests (ITER, SPARC, NIF
      baselines at mode 1, drive 8) — those three are run FRESH
      here, under the native engine (static) and the combined
-     simulation (motion B, and motion C with the correction
+     engine (motion B, and motion C with the correction
      loop), graded by run_fusion.grade_run.
 
 Writes ../results/aegis-battery-rows.csv (per-case bar outcomes

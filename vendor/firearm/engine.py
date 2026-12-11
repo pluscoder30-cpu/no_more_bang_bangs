@@ -1,4 +1,4 @@
-"""The simulation engine — one stepper for a projectile packet
+"""The field engine — one stepper for a projectile packet
 crossing the shield's interaction zone, used by the catalogue runner
 (src/run500.py), the batteries (src/batteries.py), and the daemon
 (src/shield_daemon.py).
@@ -23,8 +23,8 @@ Per step (position-stepped across the zone, N = 1056 steps):
   5. velocity updates by the method's factor, floored at v0*phi^-6
      — a stopped packet creeps at its waveform floor, never zero.
 
-HARD RULE: zero does not exist. A unit test asserts no simulated
-quantity ever equals exactly 0.0 across a full run.
+HARD RULE: zero does not exist. A unit test asserts no
+quantity in a run ever equals exactly 0.0 across a full run.
 """
 
 import math

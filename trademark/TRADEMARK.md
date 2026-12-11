@@ -67,7 +67,7 @@ outputs, including:
   in the plain composition and in the nullification form (the
   matched dynamic waveform with its correction loop), as
   modelled in this project;
-- the combination engines (`src/`) and the whole simulation
+- the combination engines (`src/`) and the whole run
   record of this tree;
 - the combination test and its results (`REPORT.md`, `results/`);
 - the coverage extension — its case builders, runners, and

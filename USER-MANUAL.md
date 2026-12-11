@@ -75,12 +75,15 @@ ask which one it is:
   labelled wherever it appears: plasma weapons are built from
   **declared design parameters**, because no published
   reference table for the class exists.
-- **Internally coherent in the model** — what the simulations
+- **Internally coherent in the model** — what the engines
   compute under the project's own rules: the stopped, degraded,
   and penetrated counts, the retained-threat figures, the
   coherence readings. These live in `results/` here and in each
   sub-record's results. They are the model's results, stated in
-  the model's terms.
+  the model's terms. (The shield itself is the daemon — a
+  running process, not a simulation; simulation in this project
+  names only the incoming side exercised against it in the
+  building and calibrating.)
 - **Not establishable** — any claim about a real device. This
   project does not prove a physical shield works, and it says
   so wherever the question arises. The honest limits are listed

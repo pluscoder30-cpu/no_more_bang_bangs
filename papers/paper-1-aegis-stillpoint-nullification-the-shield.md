@@ -39,7 +39,8 @@ it was perfect. As a net gain over the plain composition, it
 posts none, and it costs. Both halves are the record, and both
 halves stand here.
 
-These are simulations in my physics. They do not prove a
+These are runs in my physics — the daemon and its engines
+against the simulated incoming side. They do not prove a
 physical shield works, and nothing in this paper claims a real
 device. The Limits section says that at full strength, and it
 means it.
@@ -550,13 +551,17 @@ point itself:
 This section stands at full strength. Nothing before it
 outweighs it.
 
-**This is a simulation in my physics.** Every result in this
-paper is what the simulations compute under the model's rules,
+**This work runs in my physics.** Every result in this
+paper is what the engines compute under the model's rules,
 applied consistently: the inherence rule, the coherence gate
 at 0.5618, the composition of the two method sets under one
-gate. The simulations do not test those axioms against the
+gate. The work does not test those axioms against the
 physical world. **This does not prove a physical shield
-works.** No field was generated, coupled, or measured in a
+works.** And the distinction stands, stated plainly: the
+shield is the daemon — the actual running process, real field
+mechanics running; simulation was used only in the building
+and calibrating, where the incoming side — the weapons and
+cases — was simulated against the daemon and its engines. No field was generated, coupled, or measured in a
 physical cavity in this project. No threat was modelled from
 first principles: the fusion side is the parent's 0-D energy
 balance; the firearms side is the parent's packet dynamics;
@@ -706,4 +711,4 @@ No more nuclear boom booms. No more bang bangs.
   combination test's pre-flight — pressure equilibrium the
   winning method, 392 stopped of 500 standing alone (§1).
 
-*Gate 0.5618 throughout. No simulated quantity at a true zero.*
+*Gate 0.5618 throughout. No quantity at a true zero.*

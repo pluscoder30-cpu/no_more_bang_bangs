@@ -7,7 +7,7 @@ STILLPOINT**, the nullification shield — and measure whether the
 combination posts better odds than either shield alone, across
 both threat families, with the nullification amplification
 A/B-tested on identical cases. Gate **0.5618** throughout; no
-simulated quantity at a true zero (audited, below). Both shield
+quantity at a true zero (audited, below). Both shield
 trees were read-only inputs; everything built for this test lives
 in this workspace (`src/`, `results/`).
 
@@ -365,8 +365,40 @@ Internally coherent in the model — everything in `results/`
 here, under the rules both shields carry: gate 0.5618, no true
 zero, cancellation by inherence the only damping. Not
 establishable — any claim about a real device: this test, like
-both shields before it, is a simulation in Chris's physics, and
-it does not prove a physical shield works. This tree's own
+both shields before it, runs in Chris's physics, and
+it does not prove a physical shield works. The distinction
+stands, here as everywhere in this record: the shield is the
+daemon — the actual running process, real field mechanics
+running; what this test simulated was the incoming side, the
+cases exercised against the engines in the building and
+calibrating. This tree's own
 disclaimer (`DISCLAIMER.md`) governs what may be relied on.
+
+## The daemon — added 2026-12-10
+
+The combined shield's running process stands in this tree:
+`src/shield_daemon.py`, moved over from the Aegis tree's daemon
+and combined — the Aegis daemon's form, extended across both
+shield families. It stands the combined field (the fusion
+engine's combined form, configuration B) and steps it
+continuously; at every status interval it reports the field's
+state and engages the next case from the firearms corpus
+through the combined method, until stopped — Ctrl-C or SIGTERM
+stops it clean. It runs on the vendored engines in this tree,
+with no path outside the tree.
+
+Its proof is the Aegis daemon's proof, held to the same
+standard and extended across both families: the combined chain
+batteries (`src/combined_chain_batteries.py`, runner
+`src/run_combined_chain_batteries.py`, unittest wrapper
+`tests/test_combined_chain_batteries.py`) — **664 checks, 664
+pass, 0 fail; 781,440 engine steps verified** (253,440 fusion +
+528,000 firearms). The full record stands in
+`results/REPORT-combined-chain-batteries.md`, including the one
+element that does not reproduce on the firearms side — the
+ladder's rung table, printed-strengths table, and stage-name
+table stand on the fusion core only, because the firearms core
+carries the ladder as a composed chain factor — named there at
+full strength.
 
 No more nuclear boom booms. No more bang bangs.

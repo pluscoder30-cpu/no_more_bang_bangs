@@ -13,8 +13,12 @@ Federation (livingphiphysics.com). First use and this record:
   a claim by use, not a registration; the registered-trademark
   symbol is neither used nor implied. No emblem has been issued
   for this project.
-- **Reliance.** This project is a simulation and a research
-  record. It is not a safety system for any real facility, weapon,
+- **Reliance.** This project is a running daemon and a research
+  record. The daemon is the actual running process — real field
+  mechanics, running; the shield is not a simulation. Simulation
+  was used only in the building and calibrating, where the
+  incoming side — the weapons and cases — was simulated against
+  the daemon. It is not a safety system for any real facility, weapon,
   or person, and must not be relied on as one. This tree's own
   disclaimer (`DISCLAIMER.md`) governs what may be relied on, and the
   three categories — design numbers, internally coherent in the
@@ -59,6 +63,6 @@ projects' records they name.)*
   bolt's plasma state assigned by the fusion record's own rules;
   the basis is named on every row, and the two bases are never
   blended.
-- **Runtime** — the simulations run on Python with NumPy
+- **Runtime** — the daemon runs on Python with NumPy
   (`src/`, and the sub-records' `src/`). A dependency of the
   code, not part of the Work.

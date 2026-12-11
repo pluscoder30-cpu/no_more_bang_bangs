@@ -49,7 +49,7 @@ RESTING_P_AUX_W = 1.0e3   # the resting minimum of the heating waveform
 #   ip_ma, r_m, a_m, kappa (tokamak geometry; None where not applicable),
 #   source key (research/catalogue-500-notes.md §2)
 # Duration rule (documented addition): magnetic classes run 5 tau_E of
-# simulated burn; ICF runs 2 tau_E (as the project's NIF baseline);
+# the case's burn; ICF runs 2 tau_E (as the project's NIF baseline);
 # Z-pinch runs 10 tau_E. ITER / SPARC / NIF carry the project's own
 # baseline durations so the named cases reproduce the original three.
 # ---------------------------------------------------------------------------

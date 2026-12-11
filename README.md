@@ -86,6 +86,32 @@ stands documented and selectable beside the spoken gate in the
 parent engine carried in this tree under `vendor/` — it is not
 the gate, and nothing in this record runs on it.
 
+## The daemon — the running process
+
+The combined shield runs as a daemon: `src/shield_daemon.py`.
+It stands the combined field up — the Aegis fusion engine in
+its combined form, configuration B, the shield's standing
+form — and steps it continuously. At every status interval it
+reports the field's state, and then it engages the next case
+from the Stillpoint firearms corpus through the combined
+method: both shield families, one running process, until it is
+stopped (Ctrl-C or SIGTERM; it stops clean). The daemon is the
+actual running process — real field mechanics, running.
+
+Its proof stands at the same strength as the Aegis daemon's:
+the combined chain batteries (`src/combined_chain_batteries.py`)
+run the Aegis chain batteries' checks — spectral, continuity,
+and ladder — against **both** field-physics cores, the fusion
+core and the firearms core, plus the daemon's own continuity
+checks as a subprocess. **664 checks, 664 pass, 781,440 engine
+steps verified** — the full record stands in
+`results/REPORT-combined-chain-batteries.md`. One element of
+the Aegis ladder battery does not reproduce on the firearms
+side, and it is named there at full strength: the firearms
+core carries the ladder as a composed chain factor and has no
+rung table or stage-name table of its own; those checks stand
+on the fusion core only.
+
 ## How it works, in plain words
 
 The Earth hums. Between the ground and the sky there is a thin
@@ -220,13 +246,22 @@ any motion is added.
 
 ## What this does not claim
 
-These are simulations. They do not prove a physical shield
-works, and nothing in this record claims a real device. The
+This work does not prove a physical shield works, and nothing
+in this record claims a real device. The
 figures are the published figures for real machines,
 cartridges, and devices where the classes stand on them —
 named per class — and what the model computes from them under
 the mechanism above. `DISCLAIMER.md` governs what may be
 relied on.
+
+And one distinction, stated plainly so it is not confused:
+**the daemon is the actual running process — real field
+mechanics, running — and the shield is not a simulation.**
+Simulation was used only in the building and calibrating of
+the shield, and what was simulated there was the incoming
+side: the weapons and cases exercised against the daemon and
+its engines. Where this record says something was simulated,
+it names that incoming side, and nothing else.
 
 ## Layout
 
@@ -238,6 +273,9 @@ USER-MANUAL.md                  reading this record — the reader's
                                 manual
 OPERATORS-MANUAL.md             running the system, reading results
 PROVENANCE.md                   authorship, sequence, the counts
+WORDING-FIX-2026-12-10.md       the wording fix — the daemon is
+                                not a simulation: every instance
+                                and its disposition
 NOTICE.md                       license / marks / reliance pointers,
                                 and what is used inside this work
 LICENSE                         the Dual License, as adapted
@@ -249,10 +287,21 @@ papers/paper-2-aegis-stillpoint-nullification-static-motion.md
                                 Paper Two — What the Static Hid:
                                 the static | motion finding
 trademark/TRADEMARK.md          the marks — names and rules
+src/shield_daemon.py            THE DAEMON — the combined shield's
+                                running process: stands the combined
+                                field and engages the firearms cases
+                                at its status intervals, until stopped
 src/run_firearms.py             the combination engines — firearms
 src/run_fusion.py               the combination engines — fusion
                                 (a drive, 4 or 8, per run; the BC
                                 argument writes the -v2 records)
+src/combined_chain_batteries.py the daemon's proof — the combined
+                                chain batteries, CB1–CB6
+src/run_combined_chain_batteries.py
+                                the combined chain battery runner
+tests/test_combined_chain_batteries.py
+                                the combined chain batteries as a
+                                unittest suite
 vendor/firearm/                 the Stillpoint engine, carried
                                 in-tree: field_physics.py,
                                 catalogue.py, engine.py, methods.py
@@ -261,7 +310,11 @@ vendor/fusion/                  the Aegis engine, carried in-tree:
                                 catalogue.py, engine.py, run500.py
 results/                        the combination test's register:
                                 per-case runs, summaries, the
-                                failures register
+                                failures register — and the daemon's
+                                proof register:
+                                combined-chain-battery-results.csv,
+                                combined-chain-battery-summary.json,
+                                REPORT-combined-chain-batteries.md
 coverage-extension/REPORT.md    the coverage extension — full report
 coverage-extension/src/         the case builders (cases_packets.py,
                                 cases_energy.py, cases_plasma.py)

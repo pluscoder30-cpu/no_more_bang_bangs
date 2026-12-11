@@ -2,13 +2,17 @@
 
 **Read this before you rely on anything in this project.**
 
-This project is a **simulation and a research record**, built in
-Chris Ayotte's mathematics (the Conscious Mathematics): the two
+This project is a **running daemon and a research record**, built
+in Chris Ayotte's mathematics (the Conscious Mathematics): the two
 shields of the family — PHI AEGIS™, the fusion shield, and PHI
 STILLPOINT™, the firearms shield — composed into one shield,
 and that composition tested. It is the record of what that
 mathematics computes, tested as mathematics. That is what it
-is. What follows is what it is not.
+is. The daemon is the actual running process — real field
+mechanics, running; the shield is not a simulation. Simulation
+was used only in the building and calibrating, where the
+incoming side — the weapons and cases — was simulated against
+the daemon and its engines. What follows is what it is not.
 
 ## What is not claimed
 
@@ -22,14 +26,14 @@ is. What follows is what it is not.
   the model's delivered amplitude is the model's axiom, not a
   measured coupling coefficient.
 - **In-model verification only.** Every result in this tree is
-  what the simulations compute under the model's rules, applied
+  what the engines compute under the model's rules, applied
   consistently: the inherence rule, the coherence gate
   (0.5618 default — Chris's spoken constant; 0.563263 the
   mathematics' constant, documented and selectable in the
   parent engine carried in this tree under `vendor/`, never
   silently substituted), the
   composition of the two method sets under one gate. The
-  simulations do not test those axioms against the physical
+  work does not test those axioms against the physical
   world, and nothing here is evidence that a real device built
   this way would affect a real bullet, burn, or beam.
 - **No threat was modelled from first principles.** The fusion

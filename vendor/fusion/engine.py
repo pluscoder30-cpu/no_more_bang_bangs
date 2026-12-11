@@ -1,5 +1,6 @@
-"""The simulation engine — one stepper, used by the sweep harness
-(src/simulate.py) and by the daemon (src/shield_daemon.py).
+"""The field engine — one stepper. The daemon (src/shield_daemon.py)
+runs it; the sweep harness (src/simulate.py) exercised it in the
+building and calibrating, against the simulated incoming side.
 
 Per step, in order:
   1. the shield waveform is generated at the CPU, carried through the

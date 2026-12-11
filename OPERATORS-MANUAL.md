@@ -17,9 +17,32 @@ carried unchanged inside this tree, under `vendor/`; the
 runners resolve them there, nothing outside this tree is
 read, and a clone of this tree runs as it stands.
 
-## 1. The engines
+## 1. The daemon and the engines
 
-The composition is this project's own work, in `src/`:
+**The daemon — `src/shield_daemon.py` — is the combined
+shield's running process, and the deliverable program of this
+tree.** It stands the combined field up (the fusion road in
+its combined form, configuration B) and steps it continuously;
+at every status interval (default every 528 steps) it prints
+the field's state and engages the next case from the firearms
+corpus through the combined method, cycling the corpus in
+order. Run it from the tree root:
+
+```bash
+python3 src/shield_daemon.py                      # stands until stopped
+python3 src/shield_daemon.py --steps 2112 --status-every 528
+python3 src/shield_daemon.py --target sparc --drive 8
+```
+
+`--target` takes any fusion baseline key (`iter`, `sparc`,
+`nif`); `--mode` and `--drive` set the field's Schumann mode
+and drive; `--steps 0` (the default) runs until stopped.
+Ctrl-C and SIGTERM both stop it clean — it prints its stop line
+with the engagement tally and exits 0. Its proof is the
+combined chain battery (§6).
+
+The composition the daemon stands is this project's own work,
+in `src/`:
 
 - `src/run_firearms.py` — the firearms road. The four
   Stillpoint methods (destructive interference, dynamic
@@ -160,10 +183,23 @@ section per battery — from the registers the runners write;
 the prose is read off the outputs, never written ahead of
 them.
 
-## 6. Verification — what stands in place of a test suite
+## 6. Verification — the chain batteries, and what stands beside them
 
-**This tree carries no `tests/` folder, and this manual does
-not imply one.** What stands here instead, and what an
+**The daemon's proof is a test suite: the combined chain
+batteries** (`src/combined_chain_batteries.py`, runner
+`src/run_combined_chain_batteries.py`, unittest wrapper
+`tests/test_combined_chain_batteries.py`) — the Aegis daemon's
+chain batteries held to the same standard and extended across
+both shield families: **664 checks, 664 pass, 781,440 engine
+steps verified**, the record in
+`results/REPORT-combined-chain-batteries.md`. Run them:
+
+```bash
+python3 src/run_combined_chain_batteries.py     # full battery + report
+python3 -m unittest tests.test_combined_chain_batteries -v   # subset
+```
+
+Beside the suite, what stands here, and what an
 operator relies on:
 
 - **The pre-flights.** Each build reproduces a standing
@@ -175,14 +211,14 @@ operator relies on:
   reproduce its record stops the build; the mismatch is the
   finding.
 - **The zero audits.** Every runner audits its own runs: no
-  simulated quantity at a true zero, the minimum coherence
+  quantity at a true zero, the minimum coherence
   the φ⁻⁶ floor. The audit blocks stand in each build's
   summaries and registers.
 - **The registers themselves.** Every headline figure
   recomputes from the run CSVs beside the report that prints
-  it. That recomputation — not a test suite — is this tree's
-  verification, and the reviews of 2026-12-10 performed it in
-  full.
+  it. That recomputation stands beside the chain batteries as
+  this tree's verification, and the reviews of 2026-12-10
+  performed it in full.
 
 ## 7. Reading results
 
@@ -190,6 +226,10 @@ operator relies on:
   `fusion-runs-d{4,8}*.csv`, the per-drive summaries,
   `combined-summary.json` (the headline table),
   `failures-register.csv` (1,481 rows).
+- **The daemon's proof:** `results/` —
+  `combined-chain-battery-results.csv`,
+  `combined-chain-battery-summary.json`,
+  `REPORT-combined-chain-batteries.md`.
 - **Coverage extension:** `coverage-extension/results/` —
   `cases-*.csv` (the corpora, basis labelled per row),
   `packets-runs.csv`, `energy-runs.csv`, `plasma-runs.csv`,

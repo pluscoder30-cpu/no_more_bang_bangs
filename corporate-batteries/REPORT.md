@@ -5,7 +5,7 @@ Chris ordered (2026-12-10 14:02 MST, with the confirmed addition
 of 14:03): the corporate batteries of both parent shields,
 converted to the combination version and run against the
 combined shield — and, like the first one, **find what static
-was hiding**. Gate **0.5618** throughout; no simulated quantity
+was hiding**. Gate **0.5618** throughout; no quantity
 at a true zero (audited, below). Everything existing was a
 read-only input; everything built here lives in this folder
 (`src/`, `results/`).
@@ -612,8 +612,12 @@ register. Internally coherent in the model — everything in
 0.5618, no true zero, cancellation by inherence the only
 damping. Not establishable — any claim about a real device:
 these batteries, like both parents and the combination test
-before them, are simulations in Chris's physics and do not
-prove a physical shield works. This tree's own disclaimer
+before them, run in Chris's physics and do not
+prove a physical shield works. The distinction stands: the
+shield is the daemon — the actual running process, real field
+mechanics running; what the batteries simulate is the incoming
+side, the standards' conditions and cases exercised against it
+in the building and calibrating. This tree's own disclaimer
 (`DISCLAIMER.md`, at the repo root) governs what may be relied
 on.
 

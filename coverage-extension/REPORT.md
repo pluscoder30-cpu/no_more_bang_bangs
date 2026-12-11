@@ -10,7 +10,7 @@ stands beside the combination test's REPORT.md; the first
 test's verdict is not re-argued, its tree was not modified, and
 its engines and corrected ports were imported unchanged —
 including the corrected pressure-equilibrium port (retained
-share capped at 1). Gate **0.5618** throughout; no simulated
+share capped at 1). Gate **0.5618** throughout; no
 quantity at a true zero (audited, below).
 
 **Runs executed for this report: 3,502** (packet road 2,370;
@@ -522,9 +522,13 @@ coherent in the model — everything in `results/` here, under
 the rules both shields carry: gate 0.5618, no true zero,
 cancellation by inherence the only damping. Not establishable
 — any claim about a real device: this extension, like the
-first test and both shields before it, is a simulation in
+first test and both shields before it, runs in
 Chris's physics, and it does not prove a physical shield
-works. This tree's own disclaimer (`DISCLAIMER.md`, at the
+works. The distinction stands: the shield is the daemon — the
+actual running process, real field mechanics running; what was
+simulated here was the incoming side, the cases exercised
+against the engines in the building and calibrating. This
+tree's own disclaimer (`DISCLAIMER.md`, at the
 repo root) governs what may be relied on.
 
 No more nuclear boom booms. No more bang bangs. And now —

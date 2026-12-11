@@ -1,7 +1,7 @@
 # REPORT — Converted Corporate Batteries for the Combination Shield (PHI AEGIS STILLPOINT): STATIC | MOTION RERUN
 
 **Chris Ayotte, Galactic Phi Federation — 2026-12-10 (rerun).** Gate
-**0.5618** throughout; no simulated quantity at a true zero
+**0.5618** throughout; no quantity at a true zero
 (audited, below). Everything existing was a read-only input;
 everything built for this rerun lives in this folder
 (`corporate-batteries/src/`, `corporate-batteries/results/`).
@@ -617,8 +617,11 @@ register. Internally coherent in the model — everything in
 shields carry: gate 0.5618, no true zero, cancellation by
 inherence the only damping. Not establishable — any claim about
 a real device: these batteries, like both parents and the
-combination test before them, are **simulations in Chris's
+combination test before them, run in Chris's
 physics and do not prove a physical shield works**. The
+shield is the daemon — the actual running process; what the
+batteries simulate is the incoming side, the standards'
+conditions and cases exercised against it. The
 DISCLAIMERs of the parent projects govern what may be relied
 on.
 

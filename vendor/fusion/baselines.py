@@ -62,7 +62,7 @@ class Baseline:
     volume_m3: float             # plasma volume, m^3
     b_tesla: float               # toroidal field, T (ICF: no applied field)
     p_aux_w: float               # auxiliary heating, W (ICF burn: pre-loaded, resting minimum)
-    duration_s: float            # simulated burn window, s
+    duration_s: float            # the incoming case's burn window, s
     power_degradation: bool      # IPB98 tau ~ P^-0.69 (tokamaks)
     inertial: bool               # ICF: tau ~ r/c_s, c_s ~ sqrt(T) (research)
     design_p_fus_mw: float       # published design fusion power, MW
