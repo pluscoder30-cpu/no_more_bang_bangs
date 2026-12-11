@@ -1,0 +1,43 @@
+{
+  "family": "fusion",
+  "drive": 4.0,
+  "threshold": 0.5618,
+  "cases": 500,
+  "A": {
+    "stopped": 492,
+    "degraded": 5,
+    "penetrated": 3,
+    "mean_retained_threat": 0.6137617364918249
+  },
+  "B": {
+    "stopped": 500,
+    "degraded": 0,
+    "penetrated": 0,
+    "mean_retained_threat": 0.4976687012239637
+  },
+  "C": {
+    "stopped": 500,
+    "degraded": 0,
+    "penetrated": 0,
+    "mean_retained_threat": 0.6193132105036145
+  },
+  "C_initial_matched": {
+    "stopped": 438,
+    "degraded": 0,
+    "penetrated": 62,
+    "mean_retained_threat": 0.763527198832096
+  },
+  "C_states": {
+    "held_as_built": 438,
+    "inherent": 62,
+    "open_defect": 0,
+    "correction_trials": 248
+  },
+  "zero_audit": {
+    "coherence": 0,
+    "stored_energy": 0,
+    "burn_output": 0,
+    "min_coherence": 0.0557280900008412
+  },
+  "elapsed_s": 1220.8786461353302
+}

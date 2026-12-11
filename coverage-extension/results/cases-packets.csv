@@ -1,0 +1,356 @@
+case_id,case_kind,name,firearm_class,calibre_mm,source,mass_g,velocity_mps,diameter_mm,distance_m,angle_deg,ke_j,area_m2,sectional_kg_m2,f_char_hz,c0
+ART37N1,named,37mm HE (M1939 AA),artillery-37,37,published reference figures,730,880,37,10,0,282656,0.00107521,678.937,7432.43,0.985234
+ART37V001,variant,artillery-37 variant 001 (seed 528 sweep),artillery-37,37,reference-parameter sweep,824.298,872.596,37,15.487,0,313820,0.00107521,766.639,7369.9,0.986661
+ART37V002,variant,artillery-37 variant 002 (seed 528 sweep),artillery-37,37,reference-parameter sweep,854.686,823.287,37,23.9883,0,289654,0.00107521,794.902,6953.44,0.98558
+ART37V003,variant,artillery-37 variant 003 (seed 528 sweep),artillery-37,37,reference-parameter sweep,796.383,787.193,37,6.95094,15,246748,0.00107521,740.677,6648.59,0.983157
+ART37V004,variant,artillery-37 variant 004 (seed 528 sweep),artillery-37,37,reference-parameter sweep,658.667,771.794,37,11.1128,45,196173,0.00107521,612.594,6518.53,0.978997
+ART37V005,variant,artillery-37 variant 005 (seed 528 sweep),artillery-37,37,reference-parameter sweep,759.032,753.495,37,20.3357,0,215472,0.00107521,705.938,6363.98,0.980806
+ART37V006,variant,artillery-37 variant 006 (seed 528 sweep),artillery-37,37,reference-parameter sweep,750.367,858.602,37,21.7345,0,276584,0.00107521,697.879,7251.71,0.984919
+ART57N1,named,57mm BR-271 AP (ZiS-2),artillery-57,57,published reference figures,3140,990,57,10,0,1.53876e+06,0.00255176,1230.52,5427.63,0.993454
+ART57N2,named,57mm HE-FRAG (S-60 AA),artillery-57,57,published reference figures,2800,880,57,10,0,1.08416e+06,0.00255176,1097.28,4824.56,0.990759
+ART57V001,variant,artillery-57 variant 001 (seed 528 sweep),artillery-57,57,reference-parameter sweep,2893.58,745.669,57,20.0205,0,804449,0.00255176,1133.96,4088.1,0.987626
+ART57V002,variant,artillery-57 variant 002 (seed 528 sweep),artillery-57,57,reference-parameter sweep,3173.24,901.141,57,19.2438,15,1.28842e+06,0.00255176,1243.55,4940.47,0.992201
+ART57V003,variant,artillery-57 variant 003 (seed 528 sweep),artillery-57,57,reference-parameter sweep,2560.36,990.829,57,11.4247,0,1.25681e+06,0.00255176,1003.37,5432.18,0.992008
+ART57V004,variant,artillery-57 variant 004 (seed 528 sweep),artillery-57,57,reference-parameter sweep,2500.05,824.36,57,24.1414,0,849478,0.00255176,979.736,4519.52,0.988266
+ART57V005,variant,artillery-57 variant 005 (seed 528 sweep),artillery-57,57,reference-parameter sweep,2699.47,863.135,57,21.5269,0,1.00556e+06,0.00255176,1057.89,4732.1,0.990051
+ART57V006,variant,artillery-57 variant 006 (seed 528 sweep),artillery-57,57,reference-parameter sweep,2651.43,984.307,57,7.23491,15,1.28443e+06,0.00255176,1039.06,5396.42,0.992178
+ART75N1,named,75mm M48 HE (M3 gun),artillery-75,75,published reference figures,6620,463,75,10,0,709561,0.00441786,1498.46,1929.17,0.976277
+ART75N2,named,75mm Pzgr. (KwK 40),artillery-75,75,published reference figures,6800,740,75,10,0,1.86184e+06,0.00441786,1539.21,3083.33,0.990685
+ART75V001,variant,artillery-75 variant 001 (seed 528 sweep),artillery-75,75,reference-parameter sweep,7223.07,396.504,75,20.8197,0,567788,0.00441786,1634.97,1652.1,0.9707
+ART75V002,variant,artillery-75 variant 002 (seed 528 sweep),artillery-75,75,reference-parameter sweep,7029.97,565.361,75,15.1402,15,1.12351e+06,0.00441786,1591.26,2355.67,0.984751
+ART75V003,variant,artillery-75 variant 003 (seed 528 sweep),artillery-75,75,reference-parameter sweep,5800.1,374.645,75,15.273,30,407048,0.00441786,1312.87,1561.02,0.960055
+ART75V004,variant,artillery-75 variant 004 (seed 528 sweep),artillery-75,75,reference-parameter sweep,6842.05,725.738,75,19.7162,45,1.80184e+06,0.00441786,1548.72,3023.91,0.990381
+ART75V005,variant,artillery-75 variant 005 (seed 528 sweep),artillery-75,75,reference-parameter sweep,7275.82,360.924,75,3.91973,0,473897,0.00441786,1646.91,1503.85,0.965298
+ART75V006,variant,artillery-75 variant 006 (seed 528 sweep),artillery-75,75,reference-parameter sweep,7391.17,769.949,75,22.2776,0,2.19082e+06,0.00441786,1673.02,3208.12,0.992062
+ART76N1,named,76.2mm BR-350 AP (F-34),artillery-76,76,published reference figures,6500,655,76,10,0,1.39433e+06,0.00453646,1432.84,2693.26,0.987316
+ART76N2,named,76.2mm OF-350 HE (ZiS-3),artillery-76,76,published reference figures,6200,680,76,10,0,1.43344e+06,0.00453646,1366.7,2796.05,0.987654
+ART76V001,variant,artillery-76 variant 001 (seed 528 sweep),artillery-76,76,reference-parameter sweep,6795.06,804.829,76,24.8621,15,2.20075e+06,0.00453646,1497.88,3309.33,0.991888
+ART76V002,variant,artillery-76 variant 002 (seed 528 sweep),artillery-76,76,reference-parameter sweep,6465.5,730.575,76,22.0172,0,1.72544e+06,0.00453646,1425.23,3004.01,0.9897
+ART76V003,variant,artillery-76 variant 003 (seed 528 sweep),artillery-76,76,reference-parameter sweep,5943.66,637.277,76,8.27084,30,1.20692e+06,0.00453646,1310.2,2620.38,0.985404
+ART76V004,variant,artillery-76 variant 004 (seed 528 sweep),artillery-76,76,reference-parameter sweep,6047.29,799.588,76,24.4384,0,1.93314e+06,0.00453646,1333.04,3287.78,0.990786
+ART76V005,variant,artillery-76 variant 005 (seed 528 sweep),artillery-76,76,reference-parameter sweep,6609.8,613.743,76,7.95257,15,1.24489e+06,0.00453646,1457.04,2523.61,0.985837
+ART76V006,variant,artillery-76 variant 006 (seed 528 sweep),artillery-76,76,reference-parameter sweep,6598.27,868.212,76,23.8018,45,2.48686e+06,0.00453646,1454.5,3569.95,0.992808
+ART85N1,named,85mm BR-365 AP (D-44),artillery-85,85,published reference figures,9200,792,85,10,0,2.88541e+06,0.0056745,1621.29,2911.76,0.992255
+ART85N2,named,85mm O-365 HE,artillery-85,85,published reference figures,9540,793,85,10,0,2.99961e+06,0.0056745,1681.2,2915.44,0.992546
+ART85V001,variant,artillery-85 variant 001 (seed 528 sweep),artillery-85,85,reference-parameter sweep,9201.04,935.43,85,5.06156,15,4.02559e+06,0.0056745,1621.47,3439.08,0.994424
+ART85V002,variant,artillery-85 variant 002 (seed 528 sweep),artillery-85,85,reference-parameter sweep,9326.85,753.09,85,17.2152,0,2.64484e+06,0.0056745,1643.64,2768.71,0.991563
+ART85V003,variant,artillery-85 variant 003 (seed 528 sweep),artillery-85,85,reference-parameter sweep,9132.87,1048.04,85,21.3902,0,5.01574e+06,0.0056745,1609.46,3853.1,0.995515
+ART85V004,variant,artillery-85 variant 004 (seed 528 sweep),artillery-85,85,reference-parameter sweep,9572.83,805.018,85,8.26915,15,3.10186e+06,0.0056745,1686.99,2959.63,0.992788
+ART85V005,variant,artillery-85 variant 005 (seed 528 sweep),artillery-85,85,reference-parameter sweep,9182.46,837.562,85,22.7021,30,3.22079e+06,0.0056745,1618.2,3079.27,0.993051
+ART85V006,variant,artillery-85 variant 006 (seed 528 sweep),artillery-85,85,reference-parameter sweep,9255.35,973.865,85,5.4385,0,4.38895e+06,0.0056745,1631.04,3580.39,0.994881
+ART88N1,named,88mm Pzgr.39 (FlaK 36),artillery-88,88,published reference figures,10200,820,88,10,0,3.42924e+06,0.00608212,1677.05,2911.93,0.993005
+ART88N2,named,88mm Pzgr.39/43 (KwK 43),artillery-88,88,published reference figures,10160,1000,88,10,0,5.08e+06,0.00608212,1670.47,3551.14,0.995256
+ART88V001,variant,artillery-88 variant 001 (seed 528 sweep),artillery-88,88,reference-parameter sweep,8158.13,928.885,88,8.69697,15,3.51953e+06,0.00608212,1341.33,3298.6,0.993182
+ART88V002,variant,artillery-88 variant 002 (seed 528 sweep),artillery-88,88,reference-parameter sweep,9191.93,882.351,88,9.22728,15,3.57816e+06,0.00608212,1511.3,3133.35,0.993292
+ART88V003,variant,artillery-88 variant 003 (seed 528 sweep),artillery-88,88,reference-parameter sweep,7409.24,949.909,88,20.177,0,3.34278e+06,0.00608212,1218.2,3373.26,0.992826
+ART88V004,variant,artillery-88 variant 004 (seed 528 sweep),artillery-88,88,reference-parameter sweep,10328.4,839.037,88,18.4913,0,3.6355e+06,0.00608212,1698.16,2979.53,0.993396
+ART88V005,variant,artillery-88 variant 005 (seed 528 sweep),artillery-88,88,reference-parameter sweep,9008.89,925.967,88,15.3645,45,3.86217e+06,0.00608212,1481.21,3288.23,0.993779
+ART88V006,variant,artillery-88 variant 006 (seed 528 sweep),artillery-88,88,reference-parameter sweep,7792.68,770.187,88,24.2978,45,2.31126e+06,0.00608212,1281.24,2735.04,0.989691
+ART100N1,named,100mm BR-412 AP (BS-3),artillery-100,100,published reference figures,15900,895,100,10,0,6.36815e+06,0.00785398,2024.45,2796.88,0.995115
+ART100N2,named,100mm OF-412 HE (KS-19),artillery-100,100,published reference figures,15600,900,100,10,0,6.318e+06,0.00785398,1986.25,2812.5,0.995077
+ART100V001,variant,artillery-100 variant 001 (seed 528 sweep),artillery-100,100,reference-parameter sweep,15616.1,932.706,100,13.0932,0,6.79253e+06,0.00785398,1988.3,2914.71,0.995417
+ART100V002,variant,artillery-100 variant 002 (seed 528 sweep),artillery-100,100,reference-parameter sweep,15361.9,969.649,100,3.30083,0,7.22178e+06,0.00785398,1955.94,3030.15,0.995687
+ART100V003,variant,artillery-100 variant 003 (seed 528 sweep),artillery-100,100,reference-parameter sweep,15258.8,926.688,100,9.18082,0,6.55177e+06,0.00785398,1942.82,2895.9,0.995251
+ART100V004,variant,artillery-100 variant 004 (seed 528 sweep),artillery-100,100,reference-parameter sweep,15251.2,895.629,100,16.7586,45,6.11689e+06,0.00785398,1941.85,2798.84,0.994916
+ART100V005,variant,artillery-100 variant 005 (seed 528 sweep),artillery-100,100,reference-parameter sweep,15618,956.875,100,15.6379,0,7.15002e+06,0.00785398,1988.55,2990.24,0.995644
+ART100V006,variant,artillery-100 variant 006 (seed 528 sweep),artillery-100,100,reference-parameter sweep,15026.1,952.933,100,3.11653,0,6.82247e+06,0.00785398,1913.18,2977.92,0.995437
+ART105N1,named,105mm M1 HE (M2A1 howitzer),artillery-105,105,published reference figures,15000,494,105,10,0,1.83027e+06,0.00865901,1732.3,1470.24,0.981766
+ART105N2,named,105mm HE (leFH 18),artillery-105,105,published reference figures,14810,470,105,10,0,1.63576e+06,0.00865901,1710.36,1398.81,0.979686
+ART105V001,variant,artillery-105 variant 001 (seed 528 sweep),artillery-105,105,reference-parameter sweep,11141.4,644.335,105,18.2213,30,2.31278e+06,0.00865901,1286.68,1917.66,0.98546
+ART105V002,variant,artillery-105 variant 002 (seed 528 sweep),artillery-105,105,reference-parameter sweep,13944.5,523.042,105,21.1671,0,1.90742e+06,0.00865901,1610.41,1556.67,0.982478
+ART105V003,variant,artillery-105 variant 003 (seed 528 sweep),artillery-105,105,reference-parameter sweep,14538.4,528.926,105,15.199,15,2.03365e+06,0.00865901,1678.99,1574.18,0.98353
+ART105V004,variant,artillery-105 variant 004 (seed 528 sweep),artillery-105,105,reference-parameter sweep,11358.3,678.71,105,23.2116,0,2.61609e+06,0.00865901,1311.73,2019.97,0.987102
+ART105V005,variant,artillery-105 variant 005 (seed 528 sweep),artillery-105,105,reference-parameter sweep,14175.7,817.514,105,23.1482,0,4.73702e+06,0.00865901,1637.11,2433.08,0.992794
+ART105V006,variant,artillery-105 variant 006 (seed 528 sweep),artillery-105,105,reference-parameter sweep,14331.7,735.116,105,7.68191,0,3.8724e+06,0.00865901,1655.12,2187.85,0.991213
+ART122N1,named,122mm OF-471 HE (M-30),artillery-122,122,published reference figures,21760,515,122,10,0,2.88565e+06,0.0116899,1861.44,1319.16,0.984305
+ART122N2,named,122mm BR-471 AP (A-19),artillery-122,122,published reference figures,25000,780,122,10,0,7.605e+06,0.0116899,2138.6,1997.95,0.993926
+ART122V001,variant,artillery-122 variant 001 (seed 528 sweep),artillery-122,122,reference-parameter sweep,24262.4,689.109,122,15.2861,0,5.76076e+06,0.0116899,2075.51,1765.13,0.992013
+ART122V002,variant,artillery-122 variant 002 (seed 528 sweep),artillery-122,122,reference-parameter sweep,23387.4,612.88,122,16.9182,45,4.39241e+06,0.0116899,2000.65,1569.88,0.989576
+ART122V003,variant,artillery-122 variant 003 (seed 528 sweep),artillery-122,122,reference-parameter sweep,23065.1,631.715,122,11.8305,0,4.60221e+06,0.0116899,1973.08,1618.12,0.990042
+ART122V004,variant,artillery-122 variant 004 (seed 528 sweep),artillery-122,122,reference-parameter sweep,22095.4,527.446,122,8.06042,45,3.07346e+06,0.0116899,1890.13,1351.04,0.985235
+ART122V005,variant,artillery-122 variant 005 (seed 528 sweep),artillery-122,122,reference-parameter sweep,25347.6,602.385,122,22.3473,15,4.59891e+06,0.0116899,2168.34,1543,0.990035
+ART122V006,variant,artillery-122 variant 006 (seed 528 sweep),artillery-122,122,reference-parameter sweep,25185.1,518.279,122,4.78971,0,3.38253e+06,0.0116899,2154.44,1327.56,0.986548
+ART130N1,named,130mm OF-482 HE (M-46),artillery-130,130,published reference figures,33400,930,130,10,0,1.44438e+07,0.0132732,2516.34,2235.58,0.996351
+ART130N2,named,130mm BR-482 AP (M-46),artillery-130,130,published reference figures,33400,930,130,10,0,1.44438e+07,0.0132732,2516.34,2235.58,0.996351
+ART130V001,variant,artillery-130 variant 001 (seed 528 sweep),artillery-130,130,reference-parameter sweep,33723.8,959.536,130,7.90773,15,1.55249e+07,0.0132732,2540.74,2306.58,0.996603
+ART130V002,variant,artillery-130 variant 002 (seed 528 sweep),artillery-130,130,reference-parameter sweep,33514.6,925.8,130,18.4686,0,1.43628e+07,0.0132732,2524.98,2225.48,0.996331
+ART130V003,variant,artillery-130 variant 003 (seed 528 sweep),artillery-130,130,reference-parameter sweep,33311.6,939.343,130,24.7263,45,1.46965e+07,0.0132732,2509.68,2258.04,0.996413
+ART130V004,variant,artillery-130 variant 004 (seed 528 sweep),artillery-130,130,reference-parameter sweep,33056.2,936.311,130,11.6349,0,1.44898e+07,0.0132732,2490.44,2250.75,0.996363
+ART130V005,variant,artillery-130 variant 005 (seed 528 sweep),artillery-130,130,reference-parameter sweep,33622.2,906.051,130,7.29882,45,1.38007e+07,0.0132732,2533.08,2178.01,0.996182
+ART130V006,variant,artillery-130 variant 006 (seed 528 sweep),artillery-130,130,reference-parameter sweep,33774.1,913.805,130,24.8332,0,1.41013e+07,0.0132732,2544.53,2196.65,0.996263
+ART152N1,named,152mm OF-530 HE (ML-20),artillery-152,152,published reference figures,43560,655,152,10,0,9.34416e+06,0.0181458,2400.55,1346.63,0.992351
+ART152N2,named,152mm OF-540 HE (2A65),artillery-152,152,published reference figures,43560,828,152,10,0,1.4932e+07,0.0181458,2400.55,1702.3,0.995186
+ART152V001,variant,artillery-152 variant 001 (seed 528 sweep),artillery-152,152,reference-parameter sweep,43792.6,611.061,152,11.7926,0,8.17598e+06,0.0181458,2413.37,1256.29,0.991277
+ART152V002,variant,artillery-152 variant 002 (seed 528 sweep),artillery-152,152,reference-parameter sweep,43740.5,723.876,152,5.15733,0,1.14599e+07,0.0181458,2410.5,1488.23,0.993746
+ART152V003,variant,artillery-152 variant 003 (seed 528 sweep),artillery-152,152,reference-parameter sweep,45426.9,821.085,152,20.006,15,1.5313e+07,0.0181458,2503.43,1688.09,0.995305
+ART152V004,variant,artillery-152 variant 004 (seed 528 sweep),artillery-152,152,reference-parameter sweep,45224.9,724.585,152,11.8884,0,1.18721e+07,0.0181458,2492.3,1489.69,0.99396
+ART152V005,variant,artillery-152 variant 005 (seed 528 sweep),artillery-152,152,reference-parameter sweep,45281.7,812.955,152,9.43725,0,1.49633e+07,0.0181458,2495.43,1671.37,0.995196
+ART152V006,variant,artillery-152 variant 006 (seed 528 sweep),artillery-152,152,reference-parameter sweep,44320.5,737.344,152,21.1688,15,1.2048e+07,0.0181458,2442.46,1515.92,0.994047
+ART155N1,named,155mm M107 HE (M109),artillery-155,155,published reference figures,43200,684,155,10,0,1.01057e+07,0.0188692,2289.45,1379.03,0.992641
+ART155N2,named,155mm M795 HE (M777),artillery-155,155,published reference figures,46700,827,155,10,0,1.59697e+07,0.0188692,2474.93,1667.34,0.995318
+ART155V001,variant,artillery-155 variant 001 (seed 528 sweep),artillery-155,155,reference-parameter sweep,42694.8,762.71,155,24.8451,45,1.24183e+07,0.0188692,2262.67,1537.72,0.993995
+ART155V002,variant,artillery-155 variant 002 (seed 528 sweep),artillery-155,155,reference-parameter sweep,41246.5,598.785,155,18.2943,0,7.39432e+06,0.0188692,2185.92,1207.23,0.989997
+ART155V003,variant,artillery-155 variant 003 (seed 528 sweep),artillery-155,155,reference-parameter sweep,41371.8,578.391,155,9.7809,30,6.92017e+06,0.0188692,2192.56,1166.11,0.989326
+ART155V004,variant,artillery-155 variant 004 (seed 528 sweep),artillery-155,155,reference-parameter sweep,41678.6,715.076,155,3.43861,0,1.06558e+07,0.0188692,2208.82,1441.68,0.993016
+ART155V005,variant,artillery-155 variant 005 (seed 528 sweep),artillery-155,155,reference-parameter sweep,43399.2,575.586,155,6.85348,45,7.18906e+06,0.0188692,2300,1160.46,0.989717
+ART155V006,variant,artillery-155 variant 006 (seed 528 sweep),artillery-155,155,reference-parameter sweep,41012.2,756.823,155,17.6356,15,1.17455e+07,0.0188692,2173.5,1525.85,0.993656
+ART170N1,named,170mm Sprgr. (17cm K 18),artillery-170,170,published reference figures,68000,925,170,10,0,2.90912e+07,0.022698,2995.86,1700.37,0.996898
+ART170N2,named,170mm Pzgr. (17cm K 18),artillery-170,170,published reference figures,62800,925,170,10,0,2.68666e+07,0.022698,2766.76,1700.37,0.996643
+ART170V001,variant,artillery-170 variant 001 (seed 528 sweep),artillery-170,170,reference-parameter sweep,65613,903.457,170,3.63421,0,2.67778e+07,0.022698,2890.69,1660.77,0.996632
+ART170V002,variant,artillery-170 variant 002 (seed 528 sweep),artillery-170,170,reference-parameter sweep,65553,897.835,170,4.93808,15,2.64214e+07,0.022698,2888.05,1650.43,0.996587
+ART170V003,variant,artillery-170 variant 003 (seed 528 sweep),artillery-170,170,reference-parameter sweep,67475.8,863.843,170,14.4147,0,2.51761e+07,0.022698,2972.76,1587.95,0.99642
+ART170V004,variant,artillery-170 variant 004 (seed 528 sweep),artillery-170,170,reference-parameter sweep,64838,897.782,170,8.47562,0,2.61301e+07,0.022698,2856.55,1650.33,0.996549
+ART170V005,variant,artillery-170 variant 005 (seed 528 sweep),artillery-170,170,reference-parameter sweep,65768.5,921.935,170,4.00055,30,2.79504e+07,0.022698,2897.54,1694.73,0.996773
+ART170V006,variant,artillery-170 variant 006 (seed 528 sweep),artillery-170,170,reference-parameter sweep,65349.6,904.488,170,8.75975,0,2.67312e+07,0.022698,2879.09,1662.66,0.996626
+ART180N1,named,180mm G-832 HE (S-23),artillery-180,180,published reference figures,88000,790,180,10,0,2.74604e+07,0.0254469,3458.18,1371.53,0.996321
+ART180N2,named,180mm HE (SM-55 naval),artillery-180,180,published reference figures,97500,830,180,10,0,3.35839e+07,0.0254469,3831.51,1440.97,0.996987
+ART180V001,variant,artillery-180 variant 001 (seed 528 sweep),artillery-180,180,reference-parameter sweep,88612.9,808.727,180,6.20802,0,2.89782e+07,0.0254469,3482.27,1404.04,0.996512
+ART180V002,variant,artillery-180 variant 002 (seed 528 sweep),artillery-180,180,reference-parameter sweep,91074,802.682,180,19.6991,0,2.93394e+07,0.0254469,3578.98,1393.55,0.996555
+ART180V003,variant,artillery-180 variant 003 (seed 528 sweep),artillery-180,180,reference-parameter sweep,91580,797.26,180,8.81353,0,2.91052e+07,0.0254469,3598.87,1384.13,0.996527
+ART180V004,variant,artillery-180 variant 004 (seed 528 sweep),artillery-180,180,reference-parameter sweep,95783.9,814.077,180,5.34237,45,3.1739e+07,0.0254469,3764.07,1413.33,0.996813
+ART180V005,variant,artillery-180 variant 005 (seed 528 sweep),artillery-180,180,reference-parameter sweep,96024.3,821.552,180,11.8269,30,3.24057e+07,0.0254469,3773.52,1426.31,0.996879
+ART180V006,variant,artillery-180 variant 006 (seed 528 sweep),artillery-180,180,reference-parameter sweep,91752.4,821.356,180,10.9752,0,3.09493e+07,0.0254469,3605.64,1425.96,0.996733
+ART203N1,named,203mm F-625 HE (B-4),artillery-203,203,published reference figures,100000,607,203,10,0,1.84224e+07,0.0323655,3089.71,934.421,0.99307
+ART203N2,named,203mm M106 HE (M110),artillery-203,203,published reference figures,92500,711,203,10,0,2.33803e+07,0.0323655,2857.98,1094.52,0.994523
+ART203V001,variant,artillery-203 variant 001 (seed 528 sweep),artillery-203,203,reference-parameter sweep,100249,658.366,203,7.14943,15,2.17263e+07,0.0323655,3097.42,1013.49,0.994111
+ART203V002,variant,artillery-203 variant 002 (seed 528 sweep),artillery-203,203,reference-parameter sweep,102685,647.759,203,9.09874,0,2.15428e+07,0.0323655,3172.67,997.165,0.994062
+ART203V003,variant,artillery-203 variant 003 (seed 528 sweep),artillery-203,203,reference-parameter sweep,109856,855.43,203,17.7281,0,4.01941e+07,0.0323655,3394.23,1316.86,0.9968
+ART203V004,variant,artillery-203 variant 004 (seed 528 sweep),artillery-203,203,reference-parameter sweep,109281,637.636,203,16.4995,0,2.22156e+07,0.0323655,3376.46,981.583,0.99424
+ART203V005,variant,artillery-203 variant 005 (seed 528 sweep),artillery-203,203,reference-parameter sweep,99505.3,763.955,203,11.6228,30,2.9037e+07,0.0323655,3074.43,1176.04,0.995581
+ART203V006,variant,artillery-203 variant 006 (seed 528 sweep),artillery-203,203,reference-parameter sweep,106764,876.329,203,24.8586,0,4.09947e+07,0.0323655,3298.69,1349.03,0.996862
+ART210N1,named,210mm Sprgr. (21cm Mrs 18),artillery-210,210,published reference figures,113000,565,210,10,0,1.80362e+07,0.0346361,3262.5,840.774,0.992435
+ART210N2,named,210mm HE (21cm K 38),artillery-210,210,published reference figures,120000,905,210,10,0,4.91415e+07,0.0346361,3464.6,1346.73,0.997197
+ART210V001,variant,artillery-210 variant 001 (seed 528 sweep),artillery-210,210,reference-parameter sweep,131293,897.908,210,23.6833,0,5.29269e+07,0.0346361,3790.66,1336.17,0.997396
+ART210V002,variant,artillery-210 variant 002 (seed 528 sweep),artillery-210,210,reference-parameter sweep,122765,796.434,210,24.3502,0,3.89352e+07,0.0346361,3544.41,1185.17,0.996467
+ART210V003,variant,artillery-210 variant 003 (seed 528 sweep),artillery-210,210,reference-parameter sweep,133154,589.064,210,4.55842,15,2.3102e+07,0.0346361,3844.38,876.583,0.994074
+ART210V004,variant,artillery-210 variant 004 (seed 528 sweep),artillery-210,210,reference-parameter sweep,126012,884.811,210,22.1559,45,4.93268e+07,0.0346361,3638.17,1316.68,0.997207
+ART210V005,variant,artillery-210 variant 005 (seed 528 sweep),artillery-210,210,reference-parameter sweep,119589,785.842,210,10.0468,0,3.69261e+07,0.0346361,3452.74,1169.41,0.996276
+ART210V006,variant,artillery-210 variant 006 (seed 528 sweep),artillery-210,210,reference-parameter sweep,125779,655.54,210,16.8098,30,2.70256e+07,0.0346361,3631.44,975.506,0.994926
+ART240N1,named,240mm HE (M1918 howitzer),artillery-240,240,published reference figures,161000,518,240,10,0,2.16001e+07,0.0452389,3558.88,674.479,0.991761
+ART240N2,named,240mm AP (24cm SK L/40),artillery-240,240,published reference figures,140000,690,240,10,0,3.3327e+07,0.0452389,3094.68,898.438,0.994629
+ART240V001,variant,artillery-240 variant 001 (seed 528 sweep),artillery-240,240,reference-parameter sweep,152353,586.651,240,9.8073,30,2.62169e+07,0.0452389,3367.75,763.868,0.993192
+ART240V002,variant,artillery-240 variant 002 (seed 528 sweep),artillery-240,240,reference-parameter sweep,138941,701.146,240,4.47751,45,3.41521e+07,0.0452389,3071.27,912.951,0.994757
+ART240V003,variant,artillery-240 variant 003 (seed 528 sweep),artillery-240,240,reference-parameter sweep,130657,622.352,240,13.3618,0,2.53031e+07,0.0452389,2888.15,810.354,0.992949
+ART240V004,variant,artillery-240 variant 004 (seed 528 sweep),artillery-240,240,reference-parameter sweep,142972,571.374,240,14.9198,45,2.3338e+07,0.0452389,3160.38,743.977,0.992365
+ART240V005,variant,artillery-240 variant 005 (seed 528 sweep),artillery-240,240,reference-parameter sweep,161776,556.764,240,9.44142,15,2.50741e+07,0.0452389,3576.03,724.954,0.992886
+ART240V006,variant,artillery-240 variant 006 (seed 528 sweep),artillery-240,240,reference-parameter sweep,132234,659.786,240,13.8593,0,2.87818e+07,0.0452389,2923.01,859.096,0.993791
+ART280N1,named,280mm M67 (M65 Atomic Cannon),artillery-280,280,published reference figures,272000,762,280,10,0,7.89676e+07,0.0615752,4417.36,850.446,0.9969
+ART280N2,named,280mm AP (28cm SK L/50),artillery-280,280,published reference figures,302000,880,280,10,0,1.16934e+08,0.0615752,4904.57,982.143,0.997903
+ART280V001,variant,artillery-280 variant 001 (seed 528 sweep),artillery-280,280,reference-parameter sweep,277166,860.588,280,22.4878,45,1.02636e+08,0.0615752,4501.26,960.477,0.997612
+ART280V002,variant,artillery-280 variant 002 (seed 528 sweep),artillery-280,280,reference-parameter sweep,294017,709.883,280,13.9831,15,7.40826e+07,0.0615752,4774.93,792.28,0.996697
+ART280V003,variant,artillery-280 variant 003 (seed 528 sweep),artillery-280,280,reference-parameter sweep,281992,826.76,280,14.7365,0,9.63752e+07,0.0615752,4579.63,922.723,0.997457
+ART280V004,variant,artillery-280 variant 004 (seed 528 sweep),artillery-280,280,reference-parameter sweep,277163,760.186,280,18.5745,15,8.00839e+07,0.0615752,4501.21,848.422,0.996943
+ART280V005,variant,artillery-280 variant 005 (seed 528 sweep),artillery-280,280,reference-parameter sweep,293805,870.79,280,7.03887,0,1.11392e+08,0.0615752,4771.48,971.864,0.997799
+ART280V006,variant,artillery-280 variant 006 (seed 528 sweep),artillery-280,280,reference-parameter sweep,272524,822.989,280,12.0155,0,9.2292e+07,0.0615752,4425.88,918.515,0.997345
+ART305N1,named,305mm AP (12in/45 naval),artillery-305,305,published reference figures,386000,762,305,10,0,1.12064e+08,0.0730617,5283.21,780.738,0.997406
+ART305N2,named,305mm HE (Br-18 howitzer),artillery-305,305,published reference figures,330000,530,305,10,0,4.63485e+07,0.0730617,4516.73,543.033,0.993773
+ART305V001,variant,artillery-305 variant 001 (seed 528 sweep),artillery-305,305,reference-parameter sweep,292000,594.715,305,22.6634,45,5.16382e+07,0.0730617,3996.63,609.339,0.994404
+ART305V002,variant,artillery-305 variant 002 (seed 528 sweep),artillery-305,305,reference-parameter sweep,346798,727.189,305,10.178,0,9.1694e+07,0.0730617,4746.65,745.071,0.996833
+ART305V003,variant,artillery-305 variant 003 (seed 528 sweep),artillery-305,305,reference-parameter sweep,464270,822.621,305,11.1937,0,1.57087e+08,0.0730617,6354.49,842.849,0.998146
+ART305V004,variant,artillery-305 variant 004 (seed 528 sweep),artillery-305,305,reference-parameter sweep,446542,715.666,305,8.38327,0,1.14355e+08,0.0730617,6111.86,733.265,0.997457
+ART305V005,variant,artillery-305 variant 005 (seed 528 sweep),artillery-305,305,reference-parameter sweep,384027,550.939,305,21.9804,0,5.82827e+07,0.0730617,5256.21,564.487,0.995035
+ART305V006,variant,artillery-305 variant 006 (seed 528 sweep),artillery-305,305,reference-parameter sweep,389513,670.027,305,23.8254,0,8.74331e+07,0.0730617,5331.29,686.503,0.99668
+ART356N1,named,356mm AP (14in/45 naval),artillery-356,356,published reference figures,635000,790,356,10,0,1.98152e+08,0.0995382,6379.46,693.469,0.997999
+ART356N2,named,356mm AP (14in/50 naval),artillery-356,356,published reference figures,680000,823,356,10,0,2.30292e+08,0.0995382,6831.55,722.437,0.998277
+ART356V001,variant,artillery-356 variant 001 (seed 528 sweep),artillery-356,356,reference-parameter sweep,583787,791.256,356,9.91709,15,1.8275e+08,0.0995382,5864.95,694.571,0.997831
+ART356V002,variant,artillery-356 variant 002 (seed 528 sweep),artillery-356,356,reference-parameter sweep,604407,754.795,356,7.7207,0,1.7217e+08,0.0995382,6072.11,662.566,0.997698
+ART356V003,variant,artillery-356 variant 003 (seed 528 sweep),artillery-356,356,reference-parameter sweep,586681,765.713,356,21.3731,0,1.7199e+08,0.0995382,5894.03,672.15,0.997696
+ART356V004,variant,artillery-356 variant 004 (seed 528 sweep),artillery-356,356,reference-parameter sweep,681706,799.377,356,16.593,0,2.17807e+08,0.0995382,6848.69,701.701,0.998179
+ART356V005,variant,artillery-356 variant 005 (seed 528 sweep),artillery-356,356,reference-parameter sweep,613901,793.088,356,18.0672,15,1.93069e+08,0.0995382,6167.49,696.18,0.997946
+ART356V006,variant,artillery-356 variant 006 (seed 528 sweep),artillery-356,356,reference-parameter sweep,686239,737.094,356,9.85155,0,1.86419e+08,0.0995382,6894.23,647.028,0.997873
+ART380N1,named,380mm Psgr. (38cm SK C/34),artillery-380,380,published reference figures,800000,820,380,10,0,2.6896e+08,0.113411,7053.96,674.342,0.998319
+ART380N2,named,380mm HE (15in/42 naval),artillery-380,380,published reference figures,879000,749,380,10,0,2.4656e+08,0.113411,7750.54,615.954,0.998167
+ART380V001,variant,artillery-380 variant 001 (seed 528 sweep),artillery-380,380,reference-parameter sweep,878283,809.878,380,14.1231,0,2.88034e+08,0.113411,7744.21,666.018,0.99843
+ART380V002,variant,artillery-380 variant 002 (seed 528 sweep),artillery-380,380,reference-parameter sweep,849251,817.129,380,14.0976,30,2.83523e+08,0.113411,7488.23,671.981,0.998405
+ART380V003,variant,artillery-380 variant 003 (seed 528 sweep),artillery-380,380,reference-parameter sweep,831315,825.202,380,23.0721,0,2.83045e+08,0.113411,7330.08,678.62,0.998402
+ART380V004,variant,artillery-380 variant 004 (seed 528 sweep),artillery-380,380,reference-parameter sweep,757091,738.767,380,22.3885,0,2.06601e+08,0.113411,6675.61,607.538,0.997814
+ART380V005,variant,artillery-380 variant 005 (seed 528 sweep),artillery-380,380,reference-parameter sweep,827594,819.118,380,3.22039,0,2.77639e+08,0.113411,7297.27,673.617,0.998371
+ART380V006,variant,artillery-380 variant 006 (seed 528 sweep),artillery-380,380,reference-parameter sweep,837835,786.614,380,11.6433,15,2.5921e+08,0.113411,7387.56,646.887,0.998256
+ART406N1,named,406mm Mk 8 AP (16in/50),artillery-406,406,published reference figures,1.225e+06,762,406,10,0,3.55644e+08,0.129462,9462.24,586.515,0.998548
+ART406N2,named,406mm Mk 13 HC (16in/50),artillery-406,406,published reference figures,862000,820,406,10,0,2.89804e+08,0.129462,6658.33,631.158,0.998219
+ART406V001,variant,artillery-406 variant 001 (seed 528 sweep),artillery-406,406,reference-parameter sweep,1.19352e+06,756.196,406,6.5851,45,3.41248e+08,0.129462,9219.1,582.048,0.998487
+ART406V002,variant,artillery-406 variant 002 (seed 528 sweep),artillery-406,406,reference-parameter sweep,1.04195e+06,754.648,406,21.9213,0,2.96691e+08,0.129462,8048.29,580.856,0.998261
+ART406V003,variant,artillery-406 variant 003 (seed 528 sweep),artillery-406,406,reference-parameter sweep,1.16666e+06,765.646,406,17.552,0,3.41956e+08,0.129462,9011.61,589.321,0.99849
+ART406V004,variant,artillery-406 variant 004 (seed 528 sweep),artillery-406,406,reference-parameter sweep,925892,818.34,406,22.0783,30,3.10026e+08,0.129462,7151.85,629.88,0.998335
+ART406V005,variant,artillery-406 variant 005 (seed 528 sweep),artillery-406,406,reference-parameter sweep,1.10471e+06,793.196,406,18.2445,0,3.47519e+08,0.129462,8533.07,610.526,0.998514
+ART406V006,variant,artillery-406 variant 006 (seed 528 sweep),artillery-406,406,reference-parameter sweep,890590,758.052,406,21.0277,0,2.55885e+08,0.129462,6879.16,583.476,0.997984
+ART460N1,named,460mm Type 91 AP (18.1in),artillery-460,460,published reference figures,1.46e+06,780,460,10,0,4.44132e+08,0.16619,8785.11,529.891,0.998508
+ART460N2,named,460mm Type 0 HE (18.1in),artillery-460,460,published reference figures,1.36e+06,805,460,10,0,4.40657e+08,0.16619,8183.39,546.875,0.998496
+ART460V001,variant,artillery-460 variant 001 (seed 528 sweep),artillery-460,460,reference-parameter sweep,1.43835e+06,762.706,460,18.518,0,4.1836e+08,0.16619,8654.85,518.143,0.998416
+ART460V002,variant,artillery-460 variant 002 (seed 528 sweep),artillery-460,460,reference-parameter sweep,1.36053e+06,733.264,460,23.771,30,3.65764e+08,0.16619,8186.61,498.142,0.998189
+ART460V003,variant,artillery-460 variant 003 (seed 528 sweep),artillery-460,460,reference-parameter sweep,1.34425e+06,734.293,460,3.50818,45,3.62399e+08,0.16619,8088.6,498.84,0.998172
+ART460V004,variant,artillery-460 variant 004 (seed 528 sweep),artillery-460,460,reference-parameter sweep,1.42642e+06,741.054,460,14.1317,30,3.91667e+08,0.16619,8583.04,503.434,0.998308
+ART460V005,variant,artillery-460 variant 005 (seed 528 sweep),artillery-460,460,reference-parameter sweep,1.33043e+06,770.804,460,4.83408,15,3.95229e+08,0.16619,8005.44,523.644,0.998324
+ART460V006,variant,artillery-460 variant 006 (seed 528 sweep),artillery-460,460,reference-parameter sweep,1.43186e+06,774.909,460,5.43387,0,4.29906e+08,0.16619,8615.81,526.433,0.998458
+ART600N1,named,"600mm s.Gr. (Karl-Gerät, siege mortar)",artillery-600,600,published reference figures,2.17e+06,220,600,10,0,5.2514e+07,0.282743,7674.81,114.583,0.979353
+ART600N2,named,"600mm l.Gr. (Karl-Gerät, siege mortar)",artillery-600,600,published reference figures,1.7e+06,283,600,10,0,6.80756e+07,0.282743,6012.52,147.396,0.983921
+ART600V001,variant,artillery-600 variant 001 (seed 528 sweep),artillery-600,600,reference-parameter sweep,1.92638e+06,266.994,600,20.9726,0,6.86617e+07,0.282743,6813.19,139.059,0.984054
+ART600V002,variant,artillery-600 variant 002 (seed 528 sweep),artillery-600,600,reference-parameter sweep,1.78851e+06,245.888,600,11.94,30,5.40675e+07,0.282743,6325.56,128.067,0.979922
+ART600V003,variant,artillery-600 variant 003 (seed 528 sweep),artillery-600,600,reference-parameter sweep,2.16482e+06,221.196,600,21.3362,0,5.29596e+07,0.282743,7656.5,115.206,0.979519
+ART600V004,variant,artillery-600 variant 004 (seed 528 sweep),artillery-600,600,reference-parameter sweep,2.05785e+06,262.235,600,9.99792,0,7.07566e+07,0.282743,7278.17,136.581,0.984511
+ART600V005,variant,artillery-600 variant 005 (seed 528 sweep),artillery-600,600,reference-parameter sweep,1.88984e+06,253.588,600,14.2962,0,6.07649e+07,0.282743,6683.96,132.077,0.982056
+ART600V006,variant,artillery-600 variant 006 (seed 528 sweep),artillery-600,600,reference-parameter sweep,2.01815e+06,284.003,600,19.3396,0,8.13901e+07,0.282743,7137.76,147.918,0.98648
+ART800N1,named,800mm AP (Schwerer Gustav),artillery-800,800,published reference figures,7.1e+06,720,800,10,0,1.84032e+09,0.502655,14125,281.25,0.99891
+ART800N2,named,800mm HE (Schwerer Gustav),artillery-800,800,published reference figures,4.8e+06,820,800,10,0,1.61376e+09,0.502655,9549.3,320.312,0.998757
+ART800V001,variant,artillery-800 variant 001 (seed 528 sweep),artillery-800,800,reference-parameter sweep,4.84006e+06,709.703,800,14.0163,15,1.21892e+09,0.502655,9629,277.228,0.998356
+ART800V002,variant,artillery-800 variant 002 (seed 528 sweep),artillery-800,800,reference-parameter sweep,6.2944e+06,791.162,800,8.12822,15,1.96995e+09,0.502655,12522.3,309.048,0.998981
+ART800V003,variant,artillery-800 variant 003 (seed 528 sweep),artillery-800,800,reference-parameter sweep,6.58875e+06,772.324,800,15.9321,0,1.96504e+09,0.502655,13107.9,301.689,0.998979
+ART800V004,variant,artillery-800 variant 004 (seed 528 sweep),artillery-800,800,reference-parameter sweep,5.23998e+06,727.004,800,22.5374,0,1.38475e+09,0.502655,10424.6,283.986,0.998552
+ART800V005,variant,artillery-800 variant 005 (seed 528 sweep),artillery-800,800,reference-parameter sweep,5.42795e+06,742.806,800,5.76963,0,1.49747e+09,0.502655,10798.6,290.159,0.998661
+ART800V006,variant,artillery-800 variant 006 (seed 528 sweep),artillery-800,800,reference-parameter sweep,5.59981e+06,808.587,800,3.08274,15,1.83061e+09,0.502655,11140.5,315.854,0.998904
+MORN01,named,60mm M720 HE,mortars,60,published reference figures,1700,158,60,10,0,21219.4,0.00282743,601.252,822.917,0.742016
+MORN02,named,81mm M374 HE,mortars,81,published reference figures,4200,274,81,10,0,157660,0.005153,815.06,1057.1,0.896362
+MORN03,named,82mm O-832 HE,mortars,82,published reference figures,3300,211,82,10,0,73459.6,0.00528102,624.88,804.116,0.817436
+MORN04,named,107mm M329 HE,mortars,107,published reference figures,12300,290,107,10,0,517215,0.00899202,1367.88,846.963,0.938949
+MORN05,named,120mm OF-843 HE,mortars,120,published reference figures,16000,272,120,10,0,591872,0.0113097,1414.71,708.333,0.933701
+MORN06,named,160mm F-852 HE,mortars,160,published reference figures,38700,343,160,10,0,2.27651e+06,0.0201062,1924.78,669.922,0.967003
+MORN07,named,240mm F-864 HE (2S4),mortars,240,published reference figures,130700,362,240,10,0,8.56373e+06,0.0452389,2889.1,471.354,0.979726
+MORV001,variant,mortars variant 001 (seed 528 sweep),mortars,,reference-parameter sweep,1909.3,255.214,120,3.25417,0,62180.4,0.0113097,168.819,664.62,0.703659
+MORV002,variant,mortars variant 002 (seed 528 sweep),mortars,,reference-parameter sweep,1547.6,250.326,82,16.2555,0,48488.7,0.00528102,293.049,953.988,0.767194
+MORV003,variant,mortars variant 003 (seed 528 sweep),mortars,,reference-parameter sweep,9630.62,310.273,240,17.9695,0,463567,0.0452389,212.883,404.001,0.780787
+MORV004,variant,mortars variant 004 (seed 528 sweep),mortars,,reference-parameter sweep,2279.59,274.637,82,4.89327,30,85969.3,0.00528102,431.657,1046.63,0.835248
+MORV005,variant,mortars variant 005 (seed 528 sweep),mortars,,reference-parameter sweep,4826.11,228.623,160,7.64666,30,126127,0.0201062,240.031,446.529,0.719751
+MORV006,variant,mortars variant 006 (seed 528 sweep),mortars,,reference-parameter sweep,21656.9,330.118,81,12.48,0,1.18006e+06,0.005153,4202.77,1273.6,0.983123
+MORV007,variant,mortars variant 007 (seed 528 sweep),mortars,,reference-parameter sweep,36625.6,264.748,160,12.7988,0,1.28357e+06,0.0201062,1821.61,517.085,0.94432
+MORV008,variant,mortars variant 008 (seed 528 sweep),mortars,,reference-parameter sweep,7678.35,159.37,107,15.2225,0,97510.1,0.00899202,853.907,465.449,0.787732
+MORV009,variant,mortars variant 009 (seed 528 sweep),mortars,,reference-parameter sweep,64282.6,342.119,60,5.16082,0,3.762e+06,0.00282743,22735.3,1781.87,0.997012
+MORV010,variant,mortars variant 010 (seed 528 sweep),mortars,,reference-parameter sweep,14297.1,164.562,240,23.0629,30,193587,0.0452389,316.036,214.273,0.674246
+MORV011,variant,mortars variant 011 (seed 528 sweep),mortars,,reference-parameter sweep,10813.1,344.639,82,17.9276,0,642167,0.00528102,2047.54,1313.41,0.969136
+MORV012,variant,mortars variant 012 (seed 528 sweep),mortars,,reference-parameter sweep,3571.94,354.425,60,22.2414,30,224349,0.00282743,1263.31,1845.97,0.954206
+MORV013,variant,mortars variant 013 (seed 528 sweep),mortars,,reference-parameter sweep,2067.53,167.407,120,14.9536,0,28971.5,0.0113097,182.81,435.956,0.621271
+MORV014,variant,mortars variant 014 (seed 528 sweep),mortars,,reference-parameter sweep,1978.26,318.455,120,22.4638,45,100311,0.0113097,174.917,829.309,0.762885
+MORV015,variant,mortars variant 015 (seed 528 sweep),mortars,,reference-parameter sweep,25299.5,217.417,81,11.5027,0,597953,0.005153,4909.66,838.799,0.967752
+MORV016,variant,mortars variant 016 (seed 528 sweep),mortars,,reference-parameter sweep,42840,191.081,60,5.43838,45,782083,0.00282743,15151.5,995.212,0.985945
+MORV017,variant,mortars variant 017 (seed 528 sweep),mortars,,reference-parameter sweep,6192.02,236.771,240,16.2841,0,173564,0.0452389,136.874,308.296,0.662066
+MORV018,variant,mortars variant 018 (seed 528 sweep),mortars,,reference-parameter sweep,9707.18,330.113,60,4.35397,45,528918,0.00282743,3433.21,1719.34,0.979494
+MORV019,variant,mortars variant 019 (seed 528 sweep),mortars,,reference-parameter sweep,104786,296.651,82,15.2328,45,4.61067e+06,0.00528102,19841.9,1130.53,0.99546
+MORV020,variant,mortars variant 020 (seed 528 sweep),mortars,,reference-parameter sweep,3768.09,343.655,160,19.8407,15,222503,0.0201062,187.409,671.2,0.790207
+MORV021,variant,mortars variant 021 (seed 528 sweep),mortars,,reference-parameter sweep,35676.1,166.097,240,7.03254,45,492121,0.0452389,788.615,216.272,0.788116
+MORV022,variant,mortars variant 022 (seed 528 sweep),mortars,,reference-parameter sweep,106638,260.698,160,19.1581,45,3.62377e+06,0.0201062,5303.76,509.176,0.97875
+MORV023,variant,mortars variant 023 (seed 528 sweep),mortars,,reference-parameter sweep,15703.7,309.225,60,10.3967,30,750793,0.00282743,5554.05,1610.55,0.985377
+MORV024,variant,mortars variant 024 (seed 528 sweep),mortars,,reference-parameter sweep,96956.3,300.897,107,7.71997,30,4.38916e+06,0.00899202,10782.5,878.787,0.991937
+MORV025,variant,mortars variant 025 (seed 528 sweep),mortars,,reference-parameter sweep,1520.01,217.384,240,20.0054,45,35914.6,0.0452389,33.5995,283.052,0.545139
+MORV026,variant,mortars variant 026 (seed 528 sweep),mortars,,reference-parameter sweep,106069,268.955,82,10.9073,0,3.83635e+06,0.00528102,20085,1024.98,0.994554
+MORV027,variant,mortars variant 027 (seed 528 sweep),mortars,,reference-parameter sweep,2688.39,156.049,107,22.7658,15,32732.8,0.00899202,298.975,455.75,0.656363
+MORV028,variant,mortars variant 028 (seed 528 sweep),mortars,,reference-parameter sweep,9665.11,169.664,107,13.7808,30,139109,0.00899202,1074.85,495.514,0.829572
+MORV029,variant,mortars variant 029 (seed 528 sweep),mortars,,reference-parameter sweep,54724.9,187.346,240,23.6592,0,960378,0.0452389,1209.69,243.939,0.86315
+MORV030,variant,mortars variant 030 (seed 528 sweep),mortars,,reference-parameter sweep,4552.5,151.914,81,3.01744,0,52531.3,0.005153,883.466,586.089,0.780151
+MORV031,variant,mortars variant 031 (seed 528 sweep),mortars,,reference-parameter sweep,111788,349.385,60,22.4236,0,6.823e+06,0.00282743,39537,1819.72,0.998348
+MORV032,variant,mortars variant 032 (seed 528 sweep),mortars,,reference-parameter sweep,3727.45,352.819,60,8.1174,15,231998,0.00282743,1318.31,1837.6,0.955581
+MORV033,variant,mortars variant 033 (seed 528 sweep),mortars,,reference-parameter sweep,9456.61,233.058,107,18.1721,0,256822,0.00899202,1051.67,680.659,0.890594
+RKTN01,named,RPG-7 PG-7VL (flight body),rockets_missiles,85,published reference figures,2600,300,85,10,0,117000,0.0056745,458.19,1102.94,0.860231
+RKTN02,named,FIM-92 Stinger (flight body),rockets_missiles,70,published reference figures,10100,750,70,10,0,2.84062e+06,0.00384845,2624.43,3348.21,0.994639
+RKTN03,named,9K38 Igla (flight body),rockets_missiles,72,published reference figures,10800,650,72,10,0,2.2815e+06,0.0040715,2652.58,2821.18,0.992962
+RKTN04,named,FGM-148 Javelin (flight body),rockets_missiles,127,published reference figures,11800,300,127,10,0,531000,0.0126677,931.504,738.189,0.919868
+RKTN05,named,BGM-71 TOW (flight body),rockets_missiles,152,published reference figures,18700,320,152,10,0,957440,0.0181458,1030.54,657.895,0.934171
+RKTN06,named,M-13 Katyusha rocket,rockets_missiles,132,published reference figures,42500,355,132,10,0,2.67803e+06,0.0136848,3105.64,840.436,0.980363
+RKTN07,named,9M22 Grad rocket (flight body),rockets_missiles,122,published reference figures,66000,690,122,10,0,1.57113e+07,0.0116899,5645.92,1767.42,0.997041
+RKTN08,named,M31 GMLRS rocket (flight body),rockets_missiles,227,published reference figures,301000,850,227,10,0,1.08736e+08,0.0404708,7437.46,1170.15,0.998516
+RKTV001,variant,rockets_missiles variant 001 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,10688.7,662.903,227,6.49465,0,2.34852e+06,0.0404708,264.109,912.587,0.939422
+RKTV002,variant,rockets_missiles variant 002 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,9912.48,431.693,227,24.2197,45,923641,0.0404708,244.929,594.292,0.870224
+RKTV003,variant,rockets_missiles variant 003 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,46501.9,333.262,132,5.45824,0,2.58233e+06,0.0136848,3398.08,788.972,0.979665
+RKTV004,variant,rockets_missiles variant 004 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,27239.2,538.08,127,8.15832,45,3.94327e+06,0.0126677,2150.29,1324.01,0.987472
+RKTV005,variant,rockets_missiles variant 005 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,266044,327.851,227,18.0353,0,1.42981e+07,0.0404708,6573.74,451.337,0.988929
+RKTV006,variant,rockets_missiles variant 006 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,16651.8,688.282,127,18.2659,15,3.94425e+06,0.0126677,1314.51,1693.61,0.987475
+RKTV007,variant,rockets_missiles variant 007 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,6168.61,465.717,70,14.9572,15,668963,0.00384845,1602.88,2079.09,0.978001
+RKTV008,variant,rockets_missiles variant 008 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,243832,819.109,72,22.8791,0,8.17984e+07,0.0040715,59887.5,3555.16,0.999801
+RKTV009,variant,rockets_missiles variant 009 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,10229.2,639.588,227,15.8939,0,2.09225e+06,0.0404708,252.756,880.49,0.932996
+RKTV010,variant,rockets_missiles variant 010 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,153622,595.534,70,9.22963,0,2.72419e+07,0.00384845,39918,2658.63,0.999436
+RKTV011,variant,rockets_missiles variant 011 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,107039,862.336,152,20.1526,30,3.97986e+07,0.0181458,5898.84,1772.9,0.998183
+RKTV012,variant,rockets_missiles variant 012 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,265654,334.819,72,13.2197,30,1.48904e+07,0.0040715,65247.2,1453.21,0.998909
+RKTV013,variant,rockets_missiles variant 013 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,7928.07,608.845,227,5.47205,0,1.46944e+06,0.0404708,195.896,838.168,0.909724
+RKTV014,variant,rockets_missiles variant 014 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,45808.6,301.982,85,3.16157,0,2.08871e+06,0.0056745,8072.71,1110.23,0.989364
+RKTV015,variant,rockets_missiles variant 015 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,4289.16,887.236,85,13.0092,45,1.68819e+06,0.0056745,755.866,3261.9,0.986907
+RKTV016,variant,rockets_missiles variant 016 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,16023.5,702.149,152,12.4237,0,3.94989e+06,0.0181458,883.038,1443.56,0.982275
+RKTV017,variant,rockets_missiles variant 017 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,4432.57,624.773,227,15.3947,30,865106,0.0404708,109.525,860.094,0.863835
+RKTV018,variant,rockets_missiles variant 018 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,3702.56,514.442,127,24.3675,45,489943,0.0126677,292.284,1265.85,0.914304
+RKTV019,variant,rockets_missiles variant 019 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,6362.72,352.809,152,14.6924,15,395998,0.0181458,350.643,725.348,0.865876
+RKTV020,variant,rockets_missiles variant 020 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,171606,306.122,85,8.52804,0,8.04067e+06,0.0056745,30241.6,1125.45,0.997193
+RKTV021,variant,rockets_missiles variant 021 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,74904.9,652.861,227,15.5631,0,1.59633e+07,0.0404708,1850.84,898.763,0.990061
+RKTV022,variant,rockets_missiles variant 022 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,15444,807.034,85,10.9344,45,5.02937e+06,0.0056745,2721.65,2967.04,0.995527
+RKTV023,variant,rockets_missiles variant 023 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,4416.04,814.01,122,9.92429,0,1.46306e+06,0.0116899,377.766,2085.07,0.96996
+RKTV024,variant,rockets_missiles variant 024 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,49109.5,439.917,152,18.3513,15,4.75199e+06,0.0181458,2706.38,904.434,0.985178
+RKTV025,variant,rockets_missiles variant 025 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,32474.8,361.902,132,13.6582,30,2.12666e+06,0.0136848,2373.06,856.775,0.975521
+RKTV026,variant,rockets_missiles variant 026 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,7105.98,834.16,122,3.63108,0,2.47225e+06,0.0116899,607.875,2136.68,0.981776
+RKTV027,variant,rockets_missiles variant 027 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,7411.8,875.953,152,22.6378,0,2.84351e+06,0.0181458,408.457,1800.89,0.975714
+RKTV028,variant,rockets_missiles variant 028 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,7530.59,837.696,152,4.93396,15,2.64224e+06,0.0181458,415.004,1722.24,0.97396
+RKTV029,variant,rockets_missiles variant 029 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,143859,677.076,227,8.73681,0,3.29747e+07,0.0404708,3554.63,932.098,0.995138
+RKTV030,variant,rockets_missiles variant 030 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,23181.1,296.053,85,9.44232,45,1.01588e+06,0.0056745,4085.13,1088.43,0.978613
+RKTV031,variant,rockets_missiles variant 031 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,50468.7,375.158,70,24.8898,0,3.55158e+06,0.00384845,13114,1674.81,0.995703
+RKTV032,variant,rockets_missiles variant 032 (seed 528 sweep),rockets_missiles,,reference-parameter sweep,7014.36,489.85,72,10.6993,45,841558,0.0040715,1722.79,2126.09,0.981369
+GRNN01,named,40x46 LV M406 grenade,grenades,40,published reference figures,230,76,40,10,0,664.24,0.00125664,183.028,593.75,0.530989
+GRNN02,named,40x53 HV grenade (Mk 19),grenades,40,published reference figures,240,240,40,10,0,6912,0.00125664,190.986,1875,0.703712
+GRNN03,named,M67 hand grenade (body),grenades,64,published reference figures,400,25,64,10,0,125,0.00321699,124.34,122.07,0.502417
+GRNN04,named,F1 hand grenade (body),grenades,55,published reference figures,600,25,55,10,0,187.5,0.00237583,252.543,142.045,0.504884
+GRNN05,named,Mk 2 hand grenade (body),grenades,57,published reference figures,600,25,57,10,0,187.5,0.00255176,235.132,137.061,0.504551
+GRNN06,named,ENERGA rifle grenade,grenades,75,published reference figures,765,75,75,10,0,2151.56,0.00441786,173.161,312.5,0.528692
+GRNV001,variant,grenades variant 001 (seed 528 sweep),grenades,,reference-parameter sweep,248.758,228.958,55,3.55729,0,6520.2,0.00237583,104.704,1300.9,0.627713
+GRNV002,variant,grenades variant 002 (seed 528 sweep),grenades,,reference-parameter sweep,274.388,187.308,55,21.1499,0,4813.36,0.00237583,115.491,1064.25,0.601036
+GRNV003,variant,grenades variant 003 (seed 528 sweep),grenades,,reference-parameter sweep,356,38.3111,75,12.5867,0,261.258,0.00441786,80.582,159.63,0.503669
+GRNV004,variant,grenades variant 004 (seed 528 sweep),grenades,,reference-parameter sweep,213.808,208.549,55,16.3349,0,4649.53,0.00237583,89.9931,1184.94,0.598273
+GRNV005,variant,grenades variant 005 (seed 528 sweep),grenades,,reference-parameter sweep,416.147,179.463,40,22.4894,15,6701.45,0.00125664,331.159,1402.06,0.699989
+GRNV006,variant,grenades variant 006 (seed 528 sweep),grenades,,reference-parameter sweep,289.166,25.5484,64,24.7645,45,94.3723,0.00321699,89.8872,124.748,0.501827
+GRNV007,variant,grenades variant 007 (seed 528 sweep),grenades,,reference-parameter sweep,366.961,239.746,75,19.856,0,10546.1,0.00441786,83.063,998.941,0.614909
+GRNV008,variant,grenades variant 008 (seed 528 sweep),grenades,,reference-parameter sweep,339.35,103.947,75,16.3781,30,1833.35,0.00441786,76.8131,433.114,0.524658
+GRNV009,variant,grenades variant 009 (seed 528 sweep),grenades,,reference-parameter sweep,404.882,102.042,40,6.24038,15,2107.95,0.00125664,322.195,797.206,0.586668
+GRNV010,variant,grenades variant 010 (seed 528 sweep),grenades,,reference-parameter sweep,370.731,236.996,75,3.13902,0,10411.4,0.00441786,83.9162,987.483,0.613775
+GRNV011,variant,grenades variant 011 (seed 528 sweep),grenades,,reference-parameter sweep,385.61,66.4573,57,8.7533,15,851.537,0.00255176,151.115,364.349,0.520021
+GRNV012,variant,grenades variant 012 (seed 528 sweep),grenades,,reference-parameter sweep,258.429,21.1459,75,6.0232,45,57.7781,0.00441786,58.4963,88.1079,0.500816
+GRNV013,variant,grenades variant 013 (seed 528 sweep),grenades,,reference-parameter sweep,508.001,226.131,40,23.4944,15,12988.4,0.00125664,404.255,1766.65,0.781848
+GRNV014,variant,grenades variant 014 (seed 528 sweep),grenades,,reference-parameter sweep,442.712,156.905,40,10.4869,0,5449.59,0.00125664,352.299,1225.82,0.675763
+GRNV015,variant,grenades variant 015 (seed 528 sweep),grenades,,reference-parameter sweep,592.012,203.133,55,11.4735,0,12214.1,0.00237583,249.181,1154.16,0.695608
+GRNV016,variant,grenades variant 016 (seed 528 sweep),grenades,,reference-parameter sweep,671.128,106.559,55,22.6201,45,3810.28,0.00237583,282.481,605.45,0.583497
+GRNV017,variant,grenades variant 017 (seed 528 sweep),grenades,,reference-parameter sweep,295.426,231.115,64,17.2116,45,7889.98,0.00321699,91.8332,1128.49,0.61732
+GRNV018,variant,grenades variant 018 (seed 528 sweep),grenades,,reference-parameter sweep,397.486,133.049,75,20.249,30,3518.17,0.00441786,89.9724,554.372,0.545266
+GRNV019,variant,grenades variant 019 (seed 528 sweep),grenades,,reference-parameter sweep,682.902,197.582,64,21.5966,15,13329.8,0.00321699,212.28,964.755,0.670607
+GRNV020,variant,grenades variant 020 (seed 528 sweep),grenades,,reference-parameter sweep,639.849,19.4255,55,7.48903,30,120.723,0.00237583,269.316,110.372,0.503156
+GRNV021,variant,grenades variant 021 (seed 528 sweep),grenades,,reference-parameter sweep,504.552,213.981,64,12.0432,0,11551.2,0.00321699,156.84,1044.83,0.654895
+GRNV022,variant,grenades variant 022 (seed 528 sweep),grenades,,reference-parameter sweep,618.851,155.327,55,17.4449,45,7465.33,0.00237583,260.478,882.539,0.641004
+GRNV023,variant,grenades variant 023 (seed 528 sweep),grenades,,reference-parameter sweep,620.867,115.446,75,17.5561,0,4137.39,0.00441786,140.536,481.025,0.552398
+GRNV024,variant,grenades variant 024 (seed 528 sweep),grenades,,reference-parameter sweep,575.194,194.554,40,11.517,30,10885.9,0.00125664,457.725,1519.95,0.759944
+GRNV025,variant,grenades variant 025 (seed 528 sweep),grenades,,reference-parameter sweep,588.993,245.694,64,20.4443,15,17777.5,0.00321699,183.088,1199.68,0.704276
+GRNV026,variant,grenades variant 026 (seed 528 sweep),grenades,,reference-parameter sweep,226.054,220.049,40,16.3566,0,5472.97,0.00125664,179.888,1719.14,0.676251
+GRNV027,variant,grenades variant 027 (seed 528 sweep),grenades,,reference-parameter sweep,467.282,79.6788,75,16.9905,30,1483.32,0.00441786,105.771,331.995,0.520139
+GRNV028,variant,grenades variant 028 (seed 528 sweep),grenades,,reference-parameter sweep,498.64,165.612,57,21.6853,0,6838.15,0.00255176,195.41,907.959,0.62546
+GRNV029,variant,grenades variant 029 (seed 528 sweep),grenades,,reference-parameter sweep,648.628,74.6532,57,3.96021,0,1807.43,0.00255176,254.189,409.283,0.540669
+GRNV030,variant,grenades variant 030 (seed 528 sweep),grenades,,reference-parameter sweep,683.87,177.04,55,16.0368,30,10717.3,0.00237583,287.845,1005.91,0.680281
+AUTN01,named,20x102 M61 HEI,autocannon,20,published reference figures,101,1030,20,10,0,53575.5,0.000314159,321.493,16093.8,0.977596
+AUTN02,named,20x139 (HS.820),autocannon,20,published reference figures,120,1100,20,10,0,72600,0.000314159,381.972,17187.5,0.98327
+AUTN03,named,23x115 (NR-23),autocannon,23,published reference figures,200,690,23,10,0,47610,0.000415476,481.376,9375,0.967371
+AUTN04,named,25x137 M792 HEI-T,autocannon,25,published reference figures,185,1100,25,10,0,111925,0.000490874,376.879,13750,0.983052
+AUTN05,named,30x173 PGU-14 (GAU-8),autocannon,30,published reference figures,395,1010,30,10,0,201470,0.000706858,558.811,10520.8,0.986349
+AUTN06,named,30x165 (AO-18),autocannon,30,published reference figures,390,960,30,10,0,179712,0.000706858,551.737,10000,0.984747
+AUTN07,named,35x228 Oerlikon HEI,autocannon,35,published reference figures,550,1175,35,10,0,379672,0.000962113,571.659,10491.1,0.990065
+AUTN08,named,40x364R Bofors L/70 HE,autocannon,40,published reference figures,960,1012,40,10,0,491589,0.00125664,763.944,7906.25,0.98998
+AUTV001,variant,autocannon variant 001 (seed 528 sweep),autocannon,,reference-parameter sweep,312.332,765.522,40,14.2856,45,91517,0.00125664,248.546,5980.64,0.950512
+AUTV002,variant,autocannon variant 002 (seed 528 sweep),autocannon,,reference-parameter sweep,302.985,799.392,20,6.94135,0,96807.7,0.000314159,964.43,12490.5,0.987348
+AUTV003,variant,autocannon variant 003 (seed 528 sweep),autocannon,,reference-parameter sweep,125.502,768.221,23,22.3595,0,37033.3,0.000415476,302.067,10437.8,0.95882
+AUTV004,variant,autocannon variant 004 (seed 528 sweep),autocannon,,reference-parameter sweep,987.334,931.748,35,5.21429,0,428579,0.000962113,1026.21,8319.18,0.991179
+AUTV005,variant,autocannon variant 005 (seed 528 sweep),autocannon,,reference-parameter sweep,621.682,1101.45,25,19.9122,30,377109,0.000490874,1266.48,13768.1,0.994847
+AUTV006,variant,autocannon variant 006 (seed 528 sweep),autocannon,,reference-parameter sweep,777.099,1281.56,25,7.62935,15,638154,0.000490874,1583.09,16019.5,0.996942
+AUTV007,variant,autocannon variant 007 (seed 528 sweep),autocannon,,reference-parameter sweep,454.187,697.464,20,23.8865,0,110471,0.000314159,1445.72,10897.9,0.988878
+AUTV008,variant,autocannon variant 008 (seed 528 sweep),autocannon,,reference-parameter sweep,242.995,1002.3,35,5.51076,45,122058,0.000962113,252.564,8949.13,0.970341
+AUTV009,variant,autocannon variant 009 (seed 528 sweep),autocannon,,reference-parameter sweep,761.902,1234.82,25,15.1222,0,580863,0.000490874,1552.13,15435.2,0.996642
+AUTV010,variant,autocannon variant 010 (seed 528 sweep),autocannon,,reference-parameter sweep,436.753,1326.99,25,10.6812,45,384542,0.000490874,889.745,16587.4,0.994946
+AUTV011,variant,autocannon variant 011 (seed 528 sweep),autocannon,,reference-parameter sweep,596.303,1074.29,30,18.1798,30,344099,0.000706858,843.596,11190.6,0.991916
+AUTV012,variant,autocannon variant 012 (seed 528 sweep),autocannon,,reference-parameter sweep,627.079,690.265,40,9.66421,15,149391,0.00125664,499.013,5392.7,0.968475
+AUTV013,variant,autocannon variant 013 (seed 528 sweep),autocannon,,reference-parameter sweep,102.717,1098.68,20,14.9128,0,61994.8,0.000314159,326.958,17166.9,0.98052
+AUTV014,variant,autocannon variant 014 (seed 528 sweep),autocannon,,reference-parameter sweep,219.822,880.332,25,24.5694,15,85179.1,0.000490874,447.817,11004.1,0.977965
+AUTV015,variant,autocannon variant 015 (seed 528 sweep),autocannon,,reference-parameter sweep,320.664,1311.93,23,10.1761,45,275955,0.000415476,771.799,17825.1,0.994049
+AUTV016,variant,autocannon variant 016 (seed 528 sweep),autocannon,,reference-parameter sweep,285.871,979.676,20,18.9069,15,137185,0.000314159,909.956,15307.4,0.991005
+AUTV017,variant,autocannon variant 017 (seed 528 sweep),autocannon,,reference-parameter sweep,251.368,1307.08,25,20.7608,0,214725,0.000490874,512.082,16338.5,0.99102
+AUTV018,variant,autocannon variant 018 (seed 528 sweep),autocannon,,reference-parameter sweep,189.561,1101.1,30,9.66469,0,114914,0.000706858,268.173,11469.8,0.976549
+AUTV019,variant,autocannon variant 019 (seed 528 sweep),autocannon,,reference-parameter sweep,402.701,814.265,23,15.6978,0,133501,0.000415476,969.254,11063.4,0.987854
+AUTV020,variant,autocannon variant 020 (seed 528 sweep),autocannon,,reference-parameter sweep,265.663,1074.86,20,5.77701,0,153462,0.000314159,845.632,16794.6,0.991943
+AUTV021,variant,autocannon variant 021 (seed 528 sweep),autocannon,,reference-parameter sweep,184.898,1255.67,40,7.26351,45,145764,0.00125664,147.137,9809.88,0.967741
+AUTV022,variant,autocannon variant 022 (seed 528 sweep),autocannon,,reference-parameter sweep,200.169,904.934,35,3.28906,0,81959.6,0.000962113,208.051,8079.77,0.957076
+AUTV023,variant,autocannon variant 023 (seed 528 sweep),autocannon,,reference-parameter sweep,809.199,793.127,30,12.8666,15,254514,0.000706858,1144.78,8261.74,0.989132
+AUTV024,variant,autocannon variant 024 (seed 528 sweep),autocannon,,reference-parameter sweep,113.276,1317.65,20,15.6039,30,98334.8,0.000314159,360.568,20588.3,0.987539
+AUTV025,variant,autocannon variant 025 (seed 528 sweep),autocannon,,reference-parameter sweep,437.64,812.848,40,16.9427,30,144579,0.00125664,348.263,6350.37,0.967493
+AUTV026,variant,autocannon variant 026 (seed 528 sweep),autocannon,,reference-parameter sweep,924.272,1132.45,35,6.84965,15,592663,0.000962113,960.669,10111.2,0.99359
+AUTV027,variant,autocannon variant 027 (seed 528 sweep),autocannon,,reference-parameter sweep,134.809,715.533,20,19.7223,15,34510.2,0.000314159,429.11,11180.2,0.966058
+AUTV028,variant,autocannon variant 028 (seed 528 sweep),autocannon,,reference-parameter sweep,253.087,1333.38,23,7.79082,30,224982,0.000415476,609.15,18116.6,0.992721
+AUTV029,variant,autocannon variant 029 (seed 528 sweep),autocannon,,reference-parameter sweep,178.368,1131.26,23,10.8255,0,114134,0.000415476,429.31,15370.4,0.985851
+AUTV030,variant,autocannon variant 030 (seed 528 sweep),autocannon,,reference-parameter sweep,101.08,962.695,20,24.4968,0,46839.4,0.000314159,321.747,15042.1,0.974538
+AUTV031,variant,autocannon variant 031 (seed 528 sweep),autocannon,,reference-parameter sweep,290.812,1373.41,35,14.6498,30,274272,0.000962113,302.264,12262.6,0.986352
+AUTV032,variant,autocannon variant 032 (seed 528 sweep),autocannon,,reference-parameter sweep,995.234,781.055,23,7.21528,0,303570,0.000415476,2395.41,10612.2,0.994585

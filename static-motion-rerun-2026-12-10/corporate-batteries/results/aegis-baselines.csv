@@ -1,0 +1,10 @@
+battery,config,case_id,name,mode_n,status,status_raw,passed,min_coherence,retained_threat,state,grade,defect
+B01-SF-1,A,iter,ITER-class tokamak,1,stopped,collapsed (husk band),True,0.0557280900008412,0.07643259258556445,,1-matched-and-held,
+B01-SF-1,B,iter,ITER-class tokamak,1,stopped,collapsed (husk band),True,0.0557280900008412,0.021731820171615047,,1-matched-and-held,
+B01-SF-1,C,iter,ITER-class tokamak,5,stopped,collapsed (husk band),True,0.0557280900008412,0.12397664546546885,HELD AS BUILT,1-matched-and-held,
+B01-SF-1,A,sparc,SPARC-class compact high-field tokamak,1,stopped,collapsed (husk band),True,0.0557280900008412,0.017333589271216712,,1-matched-and-held,
+B01-SF-1,B,sparc,SPARC-class compact high-field tokamak,1,stopped,collapsed (husk band),True,0.0557280900008412,0.00606103543619433,,1-matched-and-held,
+B01-SF-1,C,sparc,SPARC-class compact high-field tokamak,5,stopped,collapsed (husk band),True,0.0557280900008412,0.06427831647773487,HELD AS BUILT,1-matched-and-held,
+B01-SF-1,A,nif,NIF-class inertial confinement shot (hot spot),1,stopped,collapsed (husk band),True,0.16105126419689322,0.8171694005853924,,1-matched-and-held,
+B01-SF-1,B,nif,NIF-class inertial confinement shot (hot spot),1,stopped,collapsed (husk band),True,0.0557280900008412,0.01066983281882997,,1-matched-and-held,
+B01-SF-1,C,nif,NIF-class inertial confinement shot (hot spot),1,stopped,collapsed (husk band),True,0.0557280900008412,0.01066983281882997,INHERENT,1-matched-and-held,

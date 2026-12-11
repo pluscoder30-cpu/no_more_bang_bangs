@@ -1,0 +1,13 @@
+PRE-FLIGHT: PASS [3s]
+plasma: 81 singles, 1 trains [8s]
+laser: 96 singles, 5 trains [20s]
+hpm: 96 singles, 5 trains [32s]
+particle_beam: 96 singles, 4 trains [40s]
+em_launch: 65 singles, 1 trains [45s]
+{
+  "coherence_zeros": 0,
+  "velocity_zeros": 0,
+  "threat_zeros": 0,
+  "min_coherence": 0.0557280900008412
+}
+DONE [45s]

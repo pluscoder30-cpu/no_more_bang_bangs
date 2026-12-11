@@ -1,0 +1,100 @@
+{
+  "firearms_d8": {
+    "B": {
+      "stopped": 500,
+      "degraded": 0,
+      "penetrated": 0,
+      "mean_retained_threat": 0.0114
+    },
+    "C": {
+      "stopped": 337,
+      "degraded": 163,
+      "penetrated": 0,
+      "mean_retained_threat": 0.2212
+    },
+    "destructive_interference": {
+      "stopped": 287,
+      "degraded": 167,
+      "penetrated": 46,
+      "mean_retained_threat": 0.4197
+    },
+    "dynamic_equilibrium": {
+      "stopped": 0,
+      "degraded": 500,
+      "penetrated": 0,
+      "mean_retained_threat": 0.3458
+    },
+    "pressure_equilibrium": {
+      "stopped": 392,
+      "degraded": 60,
+      "penetrated": 48,
+      "mean_retained_threat": 0.1072
+    },
+    "wave_field_nodes": {
+      "stopped": 103,
+      "degraded": 305,
+      "penetrated": 92,
+      "mean_retained_threat": 0.5488
+    }
+  },
+  "fusion_d4": {
+    "A": {
+      "stopped": 492,
+      "degraded": 5,
+      "penetrated": 3,
+      "mean_retained_threat": 0.6138
+    },
+    "B": {
+      "stopped": 500,
+      "degraded": 0,
+      "penetrated": 0,
+      "mean_retained_threat": 0.486
+    },
+    "C": {
+      "stopped": 462,
+      "degraded": 38,
+      "penetrated": 0,
+      "mean_retained_threat": 0.6676
+    }
+  },
+  "fusion_d8": {
+    "A": {
+      "stopped": 500,
+      "degraded": 0,
+      "penetrated": 0,
+      "mean_retained_threat": 0.518
+    },
+    "B": {
+      "stopped": 500,
+      "degraded": 0,
+      "penetrated": 0,
+      "mean_retained_threat": 0.4645
+    },
+    "C": {
+      "stopped": 483,
+      "degraded": 17,
+      "penetrated": 0,
+      "mean_retained_threat": 0.6277
+    }
+  },
+  "overall_d8_1000_cases": {
+    "each_alone": {
+      "stopped": 892,
+      "degraded": 60,
+      "penetrated": 48,
+      "mean_retained_threat": 0.3126
+    },
+    "B_combined": {
+      "stopped": 1000,
+      "degraded": 0,
+      "penetrated": 0,
+      "mean_retained_threat": 0.238
+    },
+    "C_combined_nullification": {
+      "stopped": 820,
+      "degraded": 180,
+      "penetrated": 0,
+      "mean_retained_threat": 0.4244
+    }
+  }
+}

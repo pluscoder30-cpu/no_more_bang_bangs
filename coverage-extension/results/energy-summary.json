@@ -1,0 +1,261 @@
+{
+  "road": "energy-release (Aegis engine)",
+  "threshold": 0.5618,
+  "classes": {
+    "fission": {
+      "cases": 40,
+      "A_stillpoint_alone": "NO ROAD",
+      "drives": {
+        "d4": {
+          "A": {
+            "stopped": 40,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.7110884021940603,
+            "worst_retained": 0.9915154236429434
+          },
+          "B": {
+            "stopped": 40,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.6725589493912196,
+            "worst_retained": 0.9887955477640116
+          },
+          "C": {
+            "stopped": 40,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.9476748675908,
+            "worst_retained": 1.000664389079512
+          },
+          "C_initial_matched": {
+            "stopped": 36,
+            "degraded": 0,
+            "penetrated": 4,
+            "mean_retained_threat": 0.9973962960127395,
+            "worst_retained": 1.000664389079512
+          },
+          "C_states": {
+            "held_as_built": 36,
+            "inherent": 4,
+            "open_defect": 0,
+            "correction_trials": 16
+          }
+        },
+        "d8": {
+          "A": {
+            "stopped": 40,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.6893077905606522,
+            "worst_retained": 0.9912299884569468
+          },
+          "B": {
+            "stopped": 40,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.625140185688769,
+            "worst_retained": 0.984253223416478
+          },
+          "C": {
+            "stopped": 39,
+            "degraded": 1,
+            "penetrated": 0,
+            "mean_retained_threat": 0.9429643828241996,
+            "worst_retained": 0.9986892157453164
+          },
+          "C_initial_matched": {
+            "stopped": 39,
+            "degraded": 1,
+            "penetrated": 0,
+            "mean_retained_threat": 0.9429643828241996,
+            "worst_retained": 0.9986892157453164
+          },
+          "C_states": {
+            "held_as_built": 40,
+            "inherent": 0,
+            "open_defect": 0,
+            "correction_trials": 0
+          }
+        }
+      }
+    },
+    "bomb_one_case": {
+      "cases": 40,
+      "A_stillpoint_alone": "NO ROAD",
+      "drives": {
+        "d4": {
+          "A": {
+            "stopped": 40,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.6829589547384216,
+            "worst_retained": 1.008833079724432
+          },
+          "B": {
+            "stopped": 40,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.6157461357485013,
+            "worst_retained": 1.0089536285260978
+          },
+          "C": {
+            "stopped": 40,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.6180875662411991,
+            "worst_retained": 1.0
+          },
+          "C_initial_matched": {
+            "stopped": 1,
+            "degraded": 0,
+            "penetrated": 39,
+            "mean_retained_threat": 0.9991433977411258,
+            "worst_retained": 1.0001562659573302
+          },
+          "C_states": {
+            "held_as_built": 1,
+            "inherent": 39,
+            "open_defect": 0,
+            "correction_trials": 156
+          }
+        },
+        "d8": {
+          "A": {
+            "stopped": 40,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.6404180429307516,
+            "worst_retained": 1.0086381936943123
+          },
+          "B": {
+            "stopped": 40,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 0.5273783010632387,
+            "worst_retained": 1.0083006591654018
+          },
+          "C": {
+            "stopped": 22,
+            "degraded": 18,
+            "penetrated": 0,
+            "mean_retained_threat": 0.9679348305169203,
+            "worst_retained": 1.0027767771435994
+          },
+          "C_initial_matched": {
+            "stopped": 22,
+            "degraded": 18,
+            "penetrated": 0,
+            "mean_retained_threat": 0.9679348305169203,
+            "worst_retained": 1.0027767771435994
+          },
+          "C_states": {
+            "held_as_built": 40,
+            "inherent": 0,
+            "open_defect": 0,
+            "correction_trials": 0
+          }
+        }
+      }
+    },
+    "chemical": {
+      "cases": 40,
+      "A_stillpoint_alone": "NO ROAD",
+      "drives": {
+        "d4": {
+          "A": {
+            "stopped": 40,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 1.0,
+            "worst_retained": 1.0
+          },
+          "B": {
+            "stopped": 40,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 1.0,
+            "worst_retained": 1.0
+          },
+          "C": {
+            "stopped": 40,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 1.0,
+            "worst_retained": 1.0
+          },
+          "C_initial_matched": {
+            "stopped": 40,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 1.0,
+            "worst_retained": 1.0
+          },
+          "C_states": {
+            "held_as_built": 40,
+            "inherent": 0,
+            "open_defect": 0,
+            "correction_trials": 0
+          }
+        },
+        "d8": {
+          "A": {
+            "stopped": 40,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 1.0,
+            "worst_retained": 1.0
+          },
+          "B": {
+            "stopped": 40,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 1.0,
+            "worst_retained": 1.0
+          },
+          "C": {
+            "stopped": 40,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 1.0,
+            "worst_retained": 1.0
+          },
+          "C_initial_matched": {
+            "stopped": 40,
+            "degraded": 0,
+            "penetrated": 0,
+            "mean_retained_threat": 1.0,
+            "worst_retained": 1.0
+          },
+          "C_states": {
+            "held_as_built": 40,
+            "inherent": 0,
+            "open_defect": 0,
+            "correction_trials": 0
+          }
+        }
+      }
+    }
+  },
+  "zero_audit_cumulative": {
+    "coherence": 0,
+    "stored_energy": 0,
+    "burn_output": 0,
+    "min_coherence": 0.0557280900008412
+  },
+  "zero_audit_by_drive": {
+    "d4": {
+      "coherence": 0,
+      "stored_energy": 0,
+      "burn_output": 0,
+      "min_coherence": 0.0557280900008412
+    },
+    "d8": {
+      "coherence": 0,
+      "stored_energy": 0,
+      "burn_output": 0,
+      "min_coherence": 0.0557280900008412
+    }
+  },
+  "elapsed_s": 473.00428915023804
+}

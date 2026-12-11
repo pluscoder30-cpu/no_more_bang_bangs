@@ -1,0 +1,13 @@
+drive 4.0 fission done [87s]
+drive 4.0 bomb_one_case done [202s]
+drive 4.0 chemical done [258s]
+drive 8.0 fission done [312s]
+drive 8.0 bomb_one_case done [394s]
+drive 8.0 chemical done [473s]
+{
+  "coherence": 0,
+  "stored_energy": 0,
+  "burn_output": 0,
+  "min_coherence": 0.0557280900008412
+}
+total elapsed 473s

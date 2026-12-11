@@ -1,0 +1,38 @@
+{
+  "family": "fusion",
+  "drive": 8.0,
+  "threshold": 0.5618,
+  "cases": 500,
+  "A": "not re-run in v2 (v1 A stands \u2014 native engine, unaffected by the port defect)",
+  "B": {
+    "stopped": 500,
+    "degraded": 0,
+    "penetrated": 0,
+    "mean_retained_threat": 0.46448631283846203
+  },
+  "C": {
+    "stopped": 483,
+    "degraded": 17,
+    "penetrated": 0,
+    "mean_retained_threat": 0.6277250196661355
+  },
+  "C_initial_matched": {
+    "stopped": 470,
+    "degraded": 17,
+    "penetrated": 13,
+    "mean_retained_threat": 0.6437098189711972
+  },
+  "C_states": {
+    "held_as_built": 487,
+    "inherent": 13,
+    "open_defect": 0,
+    "correction_trials": 52
+  },
+  "zero_audit": {
+    "coherence": 0,
+    "stored_energy": 0,
+    "burn_output": 0,
+    "min_coherence": 0.0557280900008412
+  },
+  "elapsed_s": 628.2340614795685
+}

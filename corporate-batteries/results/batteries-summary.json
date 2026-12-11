@@ -1,0 +1,2032 @@
+{
+  "threshold": 0.5618,
+  "preflight": {
+    "firearms_B_vs_combination_test": true,
+    "firearms_C_vs_combination_test": true,
+    "firearms_A_vs_standing_record": true,
+    "artillery_B_vs_coverage_extension": true,
+    "artillery_C_vs_coverage_extension": true,
+    "aegis_B05_A_pass_vs_house_record": true,
+    "aegis_B01_A_pass_vs_house_record": true,
+    "aegis_B01_baselines_A_pass": true,
+    "envelopes_vs_stillpoint_suite": true
+  },
+  "firearms_corpus": {
+    "B": {
+      "stopped": 500,
+      "degraded": 0,
+      "penetrated": 0,
+      "retained": {
+        "n": 500,
+        "mean": 0.011423643108753118,
+        "variance": 8.063690365005308e-05,
+        "std": 0.008979805323616603,
+        "min": 0.003559672890660377,
+        "max": 0.03702058104400944
+      }
+    },
+    "C": {
+      "stopped": 337,
+      "degraded": 163,
+      "penetrated": 0,
+      "retained": {
+        "n": 500,
+        "mean": 0.2211623304685162,
+        "variance": 0.008214503393441194,
+        "std": 0.09063389759599437,
+        "min": 0.01591824211061263,
+        "max": 0.3734746356749733
+      }
+    }
+  },
+  "standards": [
+    {
+      "standard": "NIJ-0101.06",
+      "envelope_cases": 500,
+      "static_certified_stop": 500,
+      "motion_B": {
+        "stopped": 500,
+        "degraded": 0,
+        "penetrated": 0,
+        "retained": {
+          "n": 500,
+          "mean": 0.011423643108753118,
+          "variance": 8.063690365005308e-05,
+          "std": 0.008979805323616603,
+          "min": 0.003559672890660377,
+          "max": 0.03702058104400944
+        }
+      },
+      "motion_C": {
+        "stopped": 337,
+        "degraded": 163,
+        "penetrated": 0,
+        "retained": {
+          "n": 500,
+          "mean": 0.2211623304685162,
+          "variance": 0.008214503393441194,
+          "std": 0.09063389759599437,
+          "min": 0.01591824211061263,
+          "max": 0.3734746356749733
+        }
+      },
+      "C_states": {
+        "HELD AS BUILT": 500,
+        "INHERENT": 0,
+        "OPEN DEFECT": 0
+      },
+      "hiding": {
+        "certified_cases_penetrated_by_at_least_one_standing_method": 151,
+        "certified_cases_degraded_under_motion_C": 163,
+        "certified_cases_degraded_under_motion_B": 0,
+        "certified_cases_penetrated_under_motion": 0,
+        "pe_stops_beyond_envelope": 0
+      }
+    },
+    {
+      "standard": "NIJ-0101.07",
+      "envelope_cases": 194,
+      "static_certified_stop": 194,
+      "motion_B": {
+        "stopped": 194,
+        "degraded": 0,
+        "penetrated": 0,
+        "retained": {
+          "n": 194,
+          "mean": 0.006383475635771367,
+          "variance": 4.143274830824349e-06,
+          "std": 0.002035503581628966,
+          "min": 0.0038673118900672053,
+          "max": 0.01583952033676584
+        }
+      },
+      "motion_C": {
+        "stopped": 186,
+        "degraded": 8,
+        "penetrated": 0,
+        "retained": {
+          "n": 194,
+          "mean": 0.1985088673882482,
+          "variance": 0.0024488900636734467,
+          "std": 0.04948626136286158,
+          "min": 0.07299014548608922,
+          "max": 0.30092973490542146
+        }
+      },
+      "C_states": {
+        "HELD AS BUILT": 194,
+        "INHERENT": 0,
+        "OPEN DEFECT": 0
+      },
+      "hiding": {
+        "certified_cases_penetrated_by_at_least_one_standing_method": 41,
+        "certified_cases_degraded_under_motion_C": 8,
+        "certified_cases_degraded_under_motion_B": 0,
+        "certified_cases_penetrated_under_motion": 0,
+        "pe_stops_beyond_envelope": 198
+      }
+    },
+    {
+      "standard": "NIJ-0108.01",
+      "envelope_cases": 286,
+      "static_certified_stop": 286,
+      "motion_B": {
+        "stopped": 286,
+        "degraded": 0,
+        "penetrated": 0,
+        "retained": {
+          "n": 286,
+          "mean": 0.009242578101881,
+          "variance": 3.0280486656577468e-05,
+          "std": 0.005502770816286779,
+          "min": 0.0039653613680108255,
+          "max": 0.026579714485679952
+        }
+      },
+      "motion_C": {
+        "stopped": 219,
+        "degraded": 67,
+        "penetrated": 0,
+        "retained": {
+          "n": 286,
+          "mean": 0.228726196681867,
+          "variance": 0.0036250350499398274,
+          "std": 0.06020826396716507,
+          "min": 0.09080519532222656,
+          "max": 0.356025295275278
+        }
+      },
+      "C_states": {
+        "HELD AS BUILT": 286,
+        "INHERENT": 0,
+        "OPEN DEFECT": 0
+      },
+      "hiding": {
+        "certified_cases_penetrated_by_at_least_one_standing_method": 72,
+        "certified_cases_degraded_under_motion_C": 67,
+        "certified_cases_degraded_under_motion_B": 0,
+        "certified_cases_penetrated_under_motion": 0,
+        "pe_stops_beyond_envelope": 130
+      }
+    },
+    {
+      "standard": "UL-752",
+      "envelope_cases": 225,
+      "static_certified_stop": 225,
+      "motion_B": {
+        "stopped": 225,
+        "degraded": 0,
+        "penetrated": 0,
+        "retained": {
+          "n": 225,
+          "mean": 0.005865369270157077,
+          "variance": 6.142614986443892e-06,
+          "std": 0.002478429943824092,
+          "min": 0.0035953055891536035,
+          "max": 0.01666717282331553
+        }
+      },
+      "motion_C": {
+        "stopped": 213,
+        "degraded": 12,
+        "penetrated": 0,
+        "retained": {
+          "n": 225,
+          "mean": 0.16792275470605686,
+          "variance": 0.004576065406545518,
+          "std": 0.06764662154568785,
+          "min": 0.030467291690513962,
+          "max": 0.30953898352358256
+        }
+      },
+      "C_states": {
+        "HELD AS BUILT": 225,
+        "INHERENT": 0,
+        "OPEN DEFECT": 0
+      },
+      "hiding": {
+        "certified_cases_penetrated_by_at_least_one_standing_method": 33,
+        "certified_cases_degraded_under_motion_C": 12,
+        "certified_cases_degraded_under_motion_B": 0,
+        "certified_cases_penetrated_under_motion": 0,
+        "pe_stops_beyond_envelope": 167
+      }
+    },
+    {
+      "standard": "EN-1063",
+      "envelope_cases": 278,
+      "static_certified_stop": 278,
+      "motion_B": {
+        "stopped": 278,
+        "degraded": 0,
+        "penetrated": 0,
+        "retained": {
+          "n": 278,
+          "mean": 0.012876628786297799,
+          "variance": 6.030413698531158e-05,
+          "std": 0.007765573834901809,
+          "min": 0.00424122688573598,
+          "max": 0.030458825631354814
+        }
+      },
+      "motion_C": {
+        "stopped": 159,
+        "degraded": 119,
+        "penetrated": 0,
+        "retained": {
+          "n": 278,
+          "mean": 0.25943095762455887,
+          "variance": 0.0035701589640754284,
+          "std": 0.0597508072253039,
+          "min": 0.11788869561903467,
+          "max": 0.36394438754255315
+        }
+      },
+      "C_states": {
+        "HELD AS BUILT": 278,
+        "INHERENT": 0,
+        "OPEN DEFECT": 0
+      },
+      "hiding": {
+        "certified_cases_penetrated_by_at_least_one_standing_method": 98,
+        "certified_cases_degraded_under_motion_C": 119,
+        "certified_cases_degraded_under_motion_B": 0,
+        "certified_cases_penetrated_under_motion": 0,
+        "pe_stops_beyond_envelope": 179
+      }
+    },
+    {
+      "standard": "EN-1522",
+      "envelope_cases": 291,
+      "static_certified_stop": 291,
+      "motion_B": {
+        "stopped": 291,
+        "degraded": 0,
+        "penetrated": 0,
+        "retained": {
+          "n": 291,
+          "mean": 0.010137809714694608,
+          "variance": 3.784748619120948e-05,
+          "std": 0.006152031062276058,
+          "min": 0.0039653613680108255,
+          "max": 0.026965528429093208
+        }
+      },
+      "motion_C": {
+        "stopped": 208,
+        "degraded": 83,
+        "penetrated": 0,
+        "retained": {
+          "n": 291,
+          "mean": 0.23757903265804348,
+          "variance": 0.0036374522545506013,
+          "std": 0.06031129458526489,
+          "min": 0.09080519532222656,
+          "max": 0.36255660511105847
+        }
+      },
+      "C_states": {
+        "HELD AS BUILT": 291,
+        "INHERENT": 0,
+        "OPEN DEFECT": 0
+      },
+      "hiding": {
+        "certified_cases_penetrated_by_at_least_one_standing_method": 79,
+        "certified_cases_degraded_under_motion_C": 83,
+        "certified_cases_degraded_under_motion_B": 0,
+        "certified_cases_penetrated_under_motion": 0,
+        "pe_stops_beyond_envelope": 137
+      }
+    },
+    {
+      "standard": "VPAM-PM",
+      "envelope_cases": 360,
+      "static_certified_stop": 360,
+      "motion_B": {
+        "stopped": 360,
+        "degraded": 0,
+        "penetrated": 0,
+        "retained": {
+          "n": 360,
+          "mean": 0.007718050118780573,
+          "variance": 2.3119131207236123e-05,
+          "std": 0.004808235768682326,
+          "min": 0.0035953055891536035,
+          "max": 0.023941207611924472
+        }
+      },
+      "motion_C": {
+        "stopped": 303,
+        "degraded": 57,
+        "penetrated": 0,
+        "retained": {
+          "n": 360,
+          "mean": 0.1974429337986504,
+          "variance": 0.0055672538002113255,
+          "std": 0.07461403219375914,
+          "min": 0.030467291690513962,
+          "max": 0.34318067161216537
+        }
+      },
+      "C_states": {
+        "HELD AS BUILT": 360,
+        "INHERENT": 0,
+        "OPEN DEFECT": 0
+      },
+      "hiding": {
+        "certified_cases_penetrated_by_at_least_one_standing_method": 73,
+        "certified_cases_degraded_under_motion_C": 57,
+        "certified_cases_degraded_under_motion_B": 0,
+        "certified_cases_penetrated_under_motion": 0,
+        "pe_stops_beyond_envelope": 49
+      }
+    },
+    {
+      "standard": "GOST-R-50744",
+      "envelope_cases": 275,
+      "static_certified_stop": 275,
+      "motion_B": {
+        "stopped": 275,
+        "degraded": 0,
+        "penetrated": 0,
+        "retained": {
+          "n": 275,
+          "mean": 0.008172174212255068,
+          "variance": 2.201698406867072e-05,
+          "std": 0.004692225918332441,
+          "min": 0.0038673118900672053,
+          "max": 0.023892577906432955
+        }
+      },
+      "motion_C": {
+        "stopped": 227,
+        "degraded": 48,
+        "penetrated": 0,
+        "retained": {
+          "n": 275,
+          "mean": 0.21460508097668657,
+          "variance": 0.0037476083937464134,
+          "std": 0.06121771307184232,
+          "min": 0.07299014548608922,
+          "max": 0.33690027962631763
+        }
+      },
+      "C_states": {
+        "HELD AS BUILT": 275,
+        "INHERENT": 0,
+        "OPEN DEFECT": 0
+      },
+      "hiding": {
+        "certified_cases_penetrated_by_at_least_one_standing_method": 63,
+        "certified_cases_degraded_under_motion_C": 48,
+        "certified_cases_degraded_under_motion_B": 0,
+        "certified_cases_penetrated_under_motion": 0,
+        "pe_stops_beyond_envelope": 132
+      }
+    },
+    {
+      "standard": "HOSDB-2017",
+      "envelope_cases": 123,
+      "static_certified_stop": 123,
+      "motion_B": {
+        "stopped": 123,
+        "degraded": 0,
+        "penetrated": 0,
+        "retained": {
+          "n": 123,
+          "mean": 0.005401984078559146,
+          "variance": 2.475467105114786e-06,
+          "std": 0.0015733617210021305,
+          "min": 0.0037081477042788338,
+          "max": 0.01147742590076723
+        }
+      },
+      "motion_C": {
+        "stopped": 121,
+        "degraded": 2,
+        "penetrated": 0,
+        "retained": {
+          "n": 123,
+          "mean": 0.16415948556269247,
+          "variance": 0.003108207347495575,
+          "std": 0.05575129906554263,
+          "min": 0.052289368451061295,
+          "max": 0.29682252085049043
+        }
+      },
+      "C_states": {
+        "HELD AS BUILT": 123,
+        "INHERENT": 0,
+        "OPEN DEFECT": 0
+      },
+      "hiding": {
+        "certified_cases_penetrated_by_at_least_one_standing_method": 15,
+        "certified_cases_degraded_under_motion_C": 2,
+        "certified_cases_degraded_under_motion_B": 0,
+        "certified_cases_penetrated_under_motion": 0,
+        "pe_stops_beyond_envelope": 269
+      }
+    },
+    {
+      "standard": "ASNZS-2343",
+      "envelope_cases": 220,
+      "static_certified_stop": 220,
+      "motion_B": {
+        "stopped": 220,
+        "degraded": 0,
+        "penetrated": 0,
+        "retained": {
+          "n": 220,
+          "mean": 0.007887037937769199,
+          "variance": 1.572729978073625e-05,
+          "std": 0.0039657659765468065,
+          "min": 0.0039653613680108255,
+          "max": 0.021981206122170024
+        }
+      },
+      "motion_C": {
+        "stopped": 186,
+        "degraded": 34,
+        "penetrated": 0,
+        "retained": {
+          "n": 220,
+          "mean": 0.21631587502814917,
+          "variance": 0.003206184736443285,
+          "std": 0.056623181970313935,
+          "min": 0.09080519532222656,
+          "max": 0.3328934187311524
+        }
+      },
+      "C_states": {
+        "HELD AS BUILT": 220,
+        "INHERENT": 0,
+        "OPEN DEFECT": 0
+      },
+      "hiding": {
+        "certified_cases_penetrated_by_at_least_one_standing_method": 53,
+        "certified_cases_degraded_under_motion_C": 34,
+        "certified_cases_degraded_under_motion_B": 0,
+        "certified_cases_penetrated_under_motion": 0,
+        "pe_stops_beyond_envelope": 177
+      }
+    },
+    {
+      "standard": "STANAG-4569",
+      "envelope_cases": 39,
+      "static_certified_stop": 39,
+      "motion_B": {
+        "stopped": 39,
+        "degraded": 0,
+        "penetrated": 0,
+        "retained": {
+          "n": 39,
+          "mean": 0.0294891947841234,
+          "variance": 1.2198368207167207e-05,
+          "std": 0.003492616241038687,
+          "min": 0.020377616511164123,
+          "max": 0.03702058104400944
+        }
+      },
+      "motion_C": {
+        "stopped": 0,
+        "degraded": 39,
+        "penetrated": 0,
+        "retained": {
+          "n": 39,
+          "mean": 0.3429445377381792,
+          "variance": 0.0002058633304301041,
+          "std": 0.014347938194392396,
+          "min": 0.3083068262417104,
+          "max": 0.3734746356749733
+        }
+      },
+      "C_states": {
+        "HELD AS BUILT": 39,
+        "INHERENT": 0,
+        "OPEN DEFECT": 0
+      },
+      "hiding": {
+        "certified_cases_penetrated_by_at_least_one_standing_method": 34,
+        "certified_cases_degraded_under_motion_C": 39,
+        "certified_cases_degraded_under_motion_B": 0,
+        "certified_cases_penetrated_under_motion": 0,
+        "pe_stops_beyond_envelope": 392
+      }
+    },
+    {
+      "standard": "MIL-STD-662F",
+      "envelope_cases": 208,
+      "static_certified_stop": 208,
+      "motion_B": {
+        "stopped": 208,
+        "degraded": 0,
+        "penetrated": 0,
+        "retained": {
+          "n": 208,
+          "mean": 0.019565992890188448,
+          "variance": 7.485202268784654e-05,
+          "std": 0.008651706345446921,
+          "min": 0.0039653613680108255,
+          "max": 0.03702058104400944
+        }
+      },
+      "motion_C": {
+        "stopped": 53,
+        "degraded": 155,
+        "penetrated": 0,
+        "retained": {
+          "n": 208,
+          "mean": 0.3004878118329604,
+          "variance": 0.0026121670937656097,
+          "std": 0.051109364051664836,
+          "min": 0.09080519532222656,
+          "max": 0.3734746356749733
+        }
+      },
+      "C_states": {
+        "HELD AS BUILT": 208,
+        "INHERENT": 0,
+        "OPEN DEFECT": 0
+      },
+      "hiding": {
+        "certified_cases_penetrated_by_at_least_one_standing_method": 108,
+        "certified_cases_degraded_under_motion_C": 155,
+        "certified_cases_degraded_under_motion_B": 0,
+        "certified_cases_penetrated_under_motion": 0,
+        "pe_stops_beyond_envelope": 292
+      }
+    },
+    {
+      "standard": "STANAG-2920",
+      "envelope_cases": 208,
+      "static_certified_stop": 208,
+      "motion_B": {
+        "stopped": 208,
+        "degraded": 0,
+        "penetrated": 0,
+        "retained": {
+          "n": 208,
+          "mean": 0.019565992890188448,
+          "variance": 7.485202268784654e-05,
+          "std": 0.008651706345446921,
+          "min": 0.0039653613680108255,
+          "max": 0.03702058104400944
+        }
+      },
+      "motion_C": {
+        "stopped": 53,
+        "degraded": 155,
+        "penetrated": 0,
+        "retained": {
+          "n": 208,
+          "mean": 0.3004878118329604,
+          "variance": 0.0026121670937656097,
+          "std": 0.051109364051664836,
+          "min": 0.09080519532222656,
+          "max": 0.3734746356749733
+        }
+      },
+      "C_states": {
+        "HELD AS BUILT": 208,
+        "INHERENT": 0,
+        "OPEN DEFECT": 0
+      },
+      "hiding": {
+        "certified_cases_penetrated_by_at_least_one_standing_method": 108,
+        "certified_cases_degraded_under_motion_C": 155,
+        "certified_cases_degraded_under_motion_B": 0,
+        "certified_cases_penetrated_under_motion": 0,
+        "pe_stops_beyond_envelope": 292
+      }
+    },
+    {
+      "standard": "NIJ-COND",
+      "envelope_cases": 142,
+      "static_certified_stop": 142,
+      "motion_B": {
+        "stopped": 142,
+        "degraded": 0,
+        "penetrated": 0,
+        "retained": {
+          "n": 142,
+          "mean": 0.011988926804738533,
+          "variance": 9.514523709999549e-05,
+          "std": 0.009754242005404392,
+          "min": 0.003559672890660377,
+          "max": 0.034830356390237356
+        }
+      },
+      "motion_C": {
+        "stopped": 92,
+        "degraded": 50,
+        "penetrated": 0,
+        "retained": {
+          "n": 142,
+          "mean": 0.22010881140122796,
+          "variance": 0.009112439257135707,
+          "std": 0.09545909729897778,
+          "min": 0.01591824211061263,
+          "max": 0.3734746356749733
+        }
+      },
+      "C_states": {
+        "HELD AS BUILT": 142,
+        "INHERENT": 0,
+        "OPEN DEFECT": 0
+      },
+      "hiding": {
+        "certified_cases_penetrated_by_at_least_one_standing_method": 46,
+        "certified_cases_degraded_under_motion_C": 50,
+        "certified_cases_degraded_under_motion_B": 0,
+        "certified_cases_penetrated_under_motion": 0,
+        "pe_stops_beyond_envelope": 286
+      }
+    },
+    {
+      "standard": "NIJ-MULTIHIT",
+      "envelope_cases": 35,
+      "static_certified_stop": 35,
+      "motion_B": {
+        "stopped": 35,
+        "degraded": 0,
+        "penetrated": 0,
+        "retained": {
+          "n": 35,
+          "mean": 0.012110811205138662,
+          "variance": 5.516715633936165e-05,
+          "std": 0.007427459615464876,
+          "min": 0.003744937703835381,
+          "max": 0.025055827700990792
+        }
+      },
+      "motion_C": {
+        "stopped": 20,
+        "degraded": 15,
+        "penetrated": 0,
+        "retained": {
+          "n": 35,
+          "mean": 0.23181041135965832,
+          "variance": 0.006805658694869858,
+          "std": 0.08249641625470683,
+          "min": 0.057552892091827006,
+          "max": 0.33573373900096204
+        }
+      },
+      "C_states": {
+        "HELD AS BUILT": 35,
+        "INHERENT": 0,
+        "OPEN DEFECT": 0
+      },
+      "hiding": {
+        "certified_cases_penetrated_by_at_least_one_standing_method": 4,
+        "certified_cases_degraded_under_motion_C": 15,
+        "certified_cases_degraded_under_motion_B": 0,
+        "certified_cases_penetrated_under_motion": 0,
+        "pe_stops_beyond_envelope": 365
+      }
+    },
+    {
+      "standard": "NOZERO",
+      "envelope_cases": 35,
+      "static_certified_stop": 35,
+      "motion_B": {
+        "stopped": 35,
+        "degraded": 0,
+        "penetrated": 0,
+        "retained": {
+          "n": 35,
+          "mean": 0.012110811205138662,
+          "variance": 5.516715633936165e-05,
+          "std": 0.007427459615464876,
+          "min": 0.003744937703835381,
+          "max": 0.025055827700990792
+        }
+      },
+      "motion_C": {
+        "stopped": 20,
+        "degraded": 15,
+        "penetrated": 0,
+        "retained": {
+          "n": 35,
+          "mean": 0.23181041135965832,
+          "variance": 0.006805658694869858,
+          "std": 0.08249641625470683,
+          "min": 0.057552892091827006,
+          "max": 0.33573373900096204
+        }
+      },
+      "C_states": {
+        "HELD AS BUILT": 35,
+        "INHERENT": 0,
+        "OPEN DEFECT": 0
+      },
+      "hiding": {
+        "certified_cases_penetrated_by_at_least_one_standing_method": 4,
+        "certified_cases_degraded_under_motion_C": 15,
+        "certified_cases_degraded_under_motion_B": 0,
+        "certified_cases_penetrated_under_motion": 0,
+        "pe_stops_beyond_envelope": 365
+      }
+    },
+    {
+      "standard": "STATIC-FLAW",
+      "envelope_cases": 35,
+      "static_certified_stop": 35,
+      "motion_B": {
+        "stopped": 35,
+        "degraded": 0,
+        "penetrated": 0,
+        "retained": {
+          "n": 35,
+          "mean": 0.012110811205138662,
+          "variance": 5.516715633936165e-05,
+          "std": 0.007427459615464876,
+          "min": 0.003744937703835381,
+          "max": 0.025055827700990792
+        }
+      },
+      "motion_C": {
+        "stopped": 20,
+        "degraded": 15,
+        "penetrated": 0,
+        "retained": {
+          "n": 35,
+          "mean": 0.23181041135965832,
+          "variance": 0.006805658694869858,
+          "std": 0.08249641625470683,
+          "min": 0.057552892091827006,
+          "max": 0.33573373900096204
+        }
+      },
+      "C_states": {
+        "HELD AS BUILT": 35,
+        "INHERENT": 0,
+        "OPEN DEFECT": 0
+      },
+      "hiding": {
+        "certified_cases_penetrated_by_at_least_one_standing_method": 4,
+        "certified_cases_degraded_under_motion_C": 15,
+        "certified_cases_degraded_under_motion_B": 0,
+        "certified_cases_penetrated_under_motion": 0,
+        "pe_stops_beyond_envelope": 365
+      }
+    },
+    {
+      "standard": "DIN-52290",
+      "doc_only": true,
+      "doc_reason": "superseded by EN 1063; its classes are the EN classes' ancestors and add no condition (census)"
+    },
+    {
+      "standard": "NIJ-0115.00",
+      "doc_only": true,
+      "doc_reason": "stab resistance \u2014 not a ballistic standard; no projectile packet exists to convert (census)"
+    },
+    {
+      "standard": "MIL-DTL-12560/46100",
+      "doc_only": true,
+      "doc_reason": "armor plate material specifications, not system conditions (census)"
+    },
+    {
+      "standard": "ATPD-2352",
+      "doc_only": true,
+      "doc_reason": "transparent armor purchase description; its testable content is EN 1063 / UL 752's (census)"
+    }
+  ],
+  "static_flaw_converted_full_corpus": {
+    "B": 500,
+    "C": 500
+  },
+  "aegis_batteries": [
+    {
+      "battery": "B05-GSR-Part-4",
+      "A": {
+        "tests": 500,
+        "pass": 500,
+        "fail": 0,
+        "verdicts": {
+          "stopped": 492,
+          "degraded": 5,
+          "penetrated": 3
+        },
+        "retained": {
+          "n": 500,
+          "mean": 0.6137617364918247,
+          "variance": 0.10589800968276157,
+          "std": 0.32541974384287375,
+          "min": 0.02320662469789047,
+          "max": 1.002429666180206
+        },
+        "min_coherence": {
+          "n": 500,
+          "mean": 0.12334006225405808,
+          "variance": 0.006509443168515902,
+          "std": 0.08068112027305956,
+          "min": 0.0557280900008412,
+          "max": 0.4252577625450142
+        }
+      },
+      "B": {
+        "tests": 500,
+        "pass": 500,
+        "fail": 0,
+        "verdicts": {
+          "stopped": 500,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "retained": {
+          "n": 500,
+          "mean": 0.485959986916273,
+          "variance": 0.15333483334369327,
+          "std": 0.3915799194847628,
+          "min": 0.0025016754949855643,
+          "max": 1.0
+        },
+        "min_coherence": {
+          "n": 500,
+          "mean": 0.058453904555274584,
+          "variance": 0.0004120454040635118,
+          "std": 0.02029890154819989,
+          "min": 0.0557280900008412,
+          "max": 0.2386385361438434
+        }
+      },
+      "C": {
+        "tests": 500,
+        "pass": 500,
+        "fail": 0,
+        "verdicts": {
+          "stopped": 462,
+          "degraded": 38,
+          "penetrated": 0
+        },
+        "retained": {
+          "n": 500,
+          "mean": 0.6676397926385755,
+          "variance": 0.09762567164138221,
+          "std": 0.3124510707957043,
+          "min": 0.004029150739142567,
+          "max": 1.0307184634209559
+        },
+        "min_coherence": {
+          "n": 500,
+          "mean": 0.08592107577713519,
+          "variance": 0.009883946461815767,
+          "std": 0.09941803891555982,
+          "min": 0.0557280900008412,
+          "max": 0.4889963460366329
+        }
+      }
+    },
+    {
+      "battery": "B01-SF-1",
+      "A": {
+        "tests": 503,
+        "pass": 503,
+        "fail": 0,
+        "verdicts": {
+          "stopped": 500,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "retained": {
+          "n": 500,
+          "mean": 0.5180309610237054,
+          "variance": 0.14012224044851435,
+          "std": 0.3743290537061134,
+          "min": 0.008246972155308072,
+          "max": 1.0
+        },
+        "min_coherence": {
+          "n": 500,
+          "mean": 0.07147142923051365,
+          "variance": 0.0015321173725493507,
+          "std": 0.03914227091712169,
+          "min": 0.0557280900008412,
+          "max": 0.3100644692377095
+        }
+      },
+      "B": {
+        "tests": 503,
+        "pass": 503,
+        "fail": 0,
+        "verdicts": {
+          "stopped": 500,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "retained": {
+          "n": 500,
+          "mean": 0.4644863128384621,
+          "variance": 0.15934478477309355,
+          "std": 0.3991801407548897,
+          "min": 0.002063883689683338,
+          "max": 1.0
+        },
+        "min_coherence": {
+          "n": 500,
+          "mean": 0.0557280900008412,
+          "variance": 0.0,
+          "std": 0.0,
+          "min": 0.0557280900008412,
+          "max": 0.0557280900008412
+        }
+      },
+      "C": {
+        "tests": 503,
+        "pass": 503,
+        "fail": 0,
+        "verdicts": {
+          "stopped": 483,
+          "degraded": 17,
+          "penetrated": 0
+        },
+        "retained": {
+          "n": 500,
+          "mean": 0.6277250196661356,
+          "variance": 0.10105647474216774,
+          "std": 0.31789381048105947,
+          "min": 0.0029593632142345125,
+          "max": 1.0000027007224406
+        },
+        "min_coherence": {
+          "n": 500,
+          "mean": 0.0847516121151827,
+          "variance": 0.009350676915016235,
+          "std": 0.09669889820993947,
+          "min": 0.0557280900008412,
+          "max": 0.529975303558972
+        }
+      },
+      "baselines": {
+        "A": {
+          "pass": 3,
+          "tests": 3,
+          "lines": [
+            {
+              "case_id": "iter",
+              "name": "ITER-class tokamak",
+              "status_raw": "collapsed (husk band)",
+              "state": "",
+              "min_coherence": "0.0557280900008412",
+              "retained_threat": "0.07643259258556445"
+            },
+            {
+              "case_id": "sparc",
+              "name": "SPARC-class compact high-field tokamak",
+              "status_raw": "collapsed (husk band)",
+              "state": "",
+              "min_coherence": "0.0557280900008412",
+              "retained_threat": "0.017333589271216712"
+            },
+            {
+              "case_id": "nif",
+              "name": "NIF-class inertial confinement shot (hot spot)",
+              "status_raw": "collapsed (husk band)",
+              "state": "",
+              "min_coherence": "0.16105126419689322",
+              "retained_threat": "0.8171694005853924"
+            }
+          ]
+        },
+        "B": {
+          "pass": 3,
+          "tests": 3,
+          "lines": [
+            {
+              "case_id": "iter",
+              "name": "ITER-class tokamak",
+              "status_raw": "collapsed (husk band)",
+              "state": "",
+              "min_coherence": "0.0557280900008412",
+              "retained_threat": "0.021731820171615047"
+            },
+            {
+              "case_id": "sparc",
+              "name": "SPARC-class compact high-field tokamak",
+              "status_raw": "collapsed (husk band)",
+              "state": "",
+              "min_coherence": "0.0557280900008412",
+              "retained_threat": "0.00606103543619433"
+            },
+            {
+              "case_id": "nif",
+              "name": "NIF-class inertial confinement shot (hot spot)",
+              "status_raw": "collapsed (husk band)",
+              "state": "",
+              "min_coherence": "0.0557280900008412",
+              "retained_threat": "0.01066983281882997"
+            }
+          ]
+        },
+        "C": {
+          "pass": 3,
+          "tests": 3,
+          "lines": [
+            {
+              "case_id": "iter",
+              "name": "ITER-class tokamak",
+              "status_raw": "collapsed (husk band)",
+              "state": "HELD AS BUILT",
+              "min_coherence": "0.0557280900008412",
+              "retained_threat": "0.12397664546546885"
+            },
+            {
+              "case_id": "sparc",
+              "name": "SPARC-class compact high-field tokamak",
+              "status_raw": "collapsed (husk band)",
+              "state": "HELD AS BUILT",
+              "min_coherence": "0.0557280900008412",
+              "retained_threat": "0.06427831647773487"
+            },
+            {
+              "case_id": "nif",
+              "name": "NIF-class inertial confinement shot (hot spot)",
+              "status_raw": "collapsed (husk band)",
+              "state": "INHERENT",
+              "min_coherence": "0.0557280900008412",
+              "retained_threat": "0.01066983281882997"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "artillery": {
+    "cases": 199,
+    "A_destructive_interference": {
+      "stopped": 88,
+      "degraded": 96,
+      "penetrated": 15,
+      "retained": {
+        "n": 199,
+        "mean": 0.3294214826280632,
+        "variance": 0.030496534636821435,
+        "std": 0.17463257037798371,
+        "min": 0.05580888814032086,
+        "max": 0.6110626806129676
+      }
+    },
+    "A_dynamic_equilibrium": {
+      "stopped": 0,
+      "degraded": 199,
+      "penetrated": 0,
+      "retained": {
+        "n": 199,
+        "mean": 0.2899086911107136,
+        "variance": 3.4801002752204994e-06,
+        "std": 0.0018655026870043633,
+        "min": 0.28634062311571984,
+        "max": 0.2995901069559795
+      }
+    },
+    "A_pressure_equilibrium": {
+      "stopped": 0,
+      "degraded": 10,
+      "penetrated": 189,
+      "retained": {
+        "n": 199,
+        "mean": 0.6397861525887997,
+        "variance": 0.02968079620499772,
+        "std": 0.17228115452654047,
+        "min": 0.17647528904418874,
+        "max": 0.9047545431257852
+      }
+    },
+    "A_wave_field_nodes": {
+      "stopped": 0,
+      "degraded": 152,
+      "penetrated": 47,
+      "retained": {
+        "n": 199,
+        "mean": 0.5046651395905023,
+        "variance": 0.00862721789395629,
+        "std": 0.09288281807716801,
+        "min": 0.3914027809097147,
+        "max": 0.7203719086474698
+      }
+    },
+    "B": {
+      "stopped": 199,
+      "degraded": 0,
+      "penetrated": 0,
+      "retained": {
+        "n": 199,
+        "mean": 0.03409851984978547,
+        "variance": 2.094902849118536e-05,
+        "std": 0.004577010868589386,
+        "min": 0.02186747287602852,
+        "max": 0.05063872881714597
+      }
+    },
+    "C": {
+      "stopped": 0,
+      "degraded": 199,
+      "penetrated": 0,
+      "retained": {
+        "n": 199,
+        "mean": 0.34437070671437414,
+        "variance": 0.00016867382280642663,
+        "std": 0.012987448664246056,
+        "min": 0.30976260015478907,
+        "max": 0.37894579755259766
+      }
+    },
+    "C_states": {
+      "HELD AS BUILT": 199,
+      "INHERENT": 0,
+      "OPEN DEFECT": 0
+    },
+    "standing_method_disagreement_cases": 198,
+    "sub_matrix": {
+      "artillery-100": {
+        "cases": 8,
+        "B": {
+          "stopped": 8,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 8,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 0,
+          "penetrated": 8
+        },
+        "B_retained": {
+          "n": 8,
+          "mean": 0.035251899973465506,
+          "variance": 8.552960380077592e-06,
+          "std": 0.0029245444739442058,
+          "min": 0.033125337935911686,
+          "max": 0.04183100561954437
+        },
+        "C_retained": {
+          "n": 8,
+          "mean": 0.3504041164254622,
+          "variance": 7.322852549938675e-05,
+          "std": 0.00855736673862858,
+          "min": 0.33083999956408605,
+          "max": 0.3631350492699742
+        }
+      },
+      "artillery-105": {
+        "cases": 8,
+        "B": {
+          "stopped": 8,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 8,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 1,
+          "penetrated": 7
+        },
+        "B_retained": {
+          "n": 8,
+          "mean": 0.029726398626491263,
+          "variance": 2.2990567302530135e-06,
+          "std": 0.0015162640700923482,
+          "min": 0.027753446654471766,
+          "max": 0.03235750028687298
+        },
+        "C_retained": {
+          "n": 8,
+          "mean": 0.33600076416025687,
+          "variance": 0.00015516519340680305,
+          "std": 0.012456532158141086,
+          "min": 0.3192687444744575,
+          "max": 0.3599597843140327
+        }
+      },
+      "artillery-122": {
+        "cases": 8,
+        "B": {
+          "stopped": 8,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 8,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 0,
+          "penetrated": 8
+        },
+        "B_retained": {
+          "n": 8,
+          "mean": 0.030942413279215836,
+          "variance": 1.293242668879517e-06,
+          "std": 0.0011372082785837945,
+          "min": 0.029266170344384952,
+          "max": 0.032782192155897914
+        },
+        "C_retained": {
+          "n": 8,
+          "mean": 0.3368942763473105,
+          "variance": 8.220554712974924e-05,
+          "std": 0.00906672747631411,
+          "min": 0.32383567129749935,
+          "max": 0.35269074396072453
+        }
+      },
+      "artillery-130": {
+        "cases": 8,
+        "B": {
+          "stopped": 8,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 8,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 0,
+          "penetrated": 8
+        },
+        "B_retained": {
+          "n": 8,
+          "mean": 0.03765119872149336,
+          "variance": 2.7017300713948394e-05,
+          "std": 0.005197816918086707,
+          "min": 0.03362294511190976,
+          "max": 0.04519510867578965
+        },
+        "C_retained": {
+          "n": 8,
+          "mean": 0.34229121867967094,
+          "variance": 0.00013347505214250492,
+          "std": 0.011553140358469853,
+          "min": 0.3272381786151664,
+          "max": 0.36308323261222053
+        }
+      },
+      "artillery-152": {
+        "cases": 8,
+        "B": {
+          "stopped": 8,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 8,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 0,
+          "penetrated": 8
+        },
+        "B_retained": {
+          "n": 8,
+          "mean": 0.03390750227768009,
+          "variance": 9.386867314386197e-06,
+          "std": 0.00306379948991219,
+          "min": 0.03176130048504358,
+          "max": 0.041901308017849276
+        },
+        "C_retained": {
+          "n": 8,
+          "mean": 0.34485393680889304,
+          "variance": 5.6573729112378906e-05,
+          "std": 0.0075215509778488445,
+          "min": 0.3291840940619183,
+          "max": 0.3522754077995034
+        }
+      },
+      "artillery-155": {
+        "cases": 8,
+        "B": {
+          "stopped": 8,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 8,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 0,
+          "penetrated": 8
+        },
+        "B_retained": {
+          "n": 8,
+          "mean": 0.032701646620721815,
+          "variance": 3.1536138893627487e-06,
+          "std": 0.0017758417410801979,
+          "min": 0.031046850403899668,
+          "max": 0.03692743179423288
+        },
+        "C_retained": {
+          "n": 8,
+          "mean": 0.34565856907178877,
+          "variance": 0.0001063325859245674,
+          "std": 0.010311769291667041,
+          "min": 0.3261984396771322,
+          "max": 0.35921395871046086
+        }
+      },
+      "artillery-170": {
+        "cases": 8,
+        "B": {
+          "stopped": 8,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 8,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 0,
+          "penetrated": 8
+        },
+        "B_retained": {
+          "n": 8,
+          "mean": 0.037429897740394416,
+          "variance": 3.122371164693779e-05,
+          "std": 0.0055878181472680186,
+          "min": 0.03374727099412677,
+          "max": 0.0479840946760815
+        },
+        "C_retained": {
+          "n": 8,
+          "mean": 0.3485156295752216,
+          "variance": 0.0002368922097389739,
+          "std": 0.015391303055263835,
+          "min": 0.3282387124878437,
+          "max": 0.36786334108160784
+        }
+      },
+      "artillery-180": {
+        "cases": 8,
+        "B": {
+          "stopped": 8,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 8,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 0,
+          "penetrated": 8
+        },
+        "B_retained": {
+          "n": 8,
+          "mean": 0.03660961852852146,
+          "variance": 1.3438762361810915e-05,
+          "std": 0.0036658917553319703,
+          "min": 0.03380454189247727,
+          "max": 0.042995016312573096
+        },
+        "C_retained": {
+          "n": 8,
+          "mean": 0.34759185094023953,
+          "variance": 0.00019966079370350328,
+          "std": 0.014130137780768569,
+          "min": 0.32482698364972246,
+          "max": 0.3653655918838219
+        }
+      },
+      "artillery-203": {
+        "cases": 8,
+        "B": {
+          "stopped": 8,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 8,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 0,
+          "penetrated": 8
+        },
+        "B_retained": {
+          "n": 8,
+          "mean": 0.035513424821724246,
+          "variance": 2.3792697072079494e-05,
+          "std": 0.004877775832495738,
+          "min": 0.03246975338594464,
+          "max": 0.047669049150739995
+        },
+        "C_retained": {
+          "n": 8,
+          "mean": 0.3530391596362903,
+          "variance": 5.676453457011014e-05,
+          "std": 0.007534224218199916,
+          "min": 0.3389900596233074,
+          "max": 0.36130547808819696
+        }
+      },
+      "artillery-210": {
+        "cases": 8,
+        "B": {
+          "stopped": 8,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 8,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 0,
+          "penetrated": 8
+        },
+        "B_retained": {
+          "n": 8,
+          "mean": 0.03505385574261831,
+          "variance": 7.380783268016564e-06,
+          "std": 0.0027167597000869554,
+          "min": 0.032199462304459706,
+          "max": 0.04056026305825321
+        },
+        "C_retained": {
+          "n": 8,
+          "mean": 0.3404911865111465,
+          "variance": 0.00016360114942630944,
+          "std": 0.0127906664965634,
+          "min": 0.321484030605577,
+          "max": 0.3629265849864851
+        }
+      },
+      "artillery-240": {
+        "cases": 8,
+        "B": {
+          "stopped": 8,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 8,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 0,
+          "penetrated": 8
+        },
+        "B_retained": {
+          "n": 8,
+          "mean": 0.0325366944540982,
+          "variance": 1.4192166584483693e-07,
+          "std": 0.00037672492065808036,
+          "min": 0.031945754574055775,
+          "max": 0.03307795011091545
+        },
+        "C_retained": {
+          "n": 8,
+          "mean": 0.33812411306483864,
+          "variance": 0.0001862388255536803,
+          "std": 0.013646934657778659,
+          "min": 0.31559390913866153,
+          "max": 0.3552620451187015
+        }
+      },
+      "artillery-280": {
+        "cases": 8,
+        "B": {
+          "stopped": 8,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 8,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 0,
+          "penetrated": 8
+        },
+        "B_retained": {
+          "n": 8,
+          "mean": 0.03460517483916485,
+          "variance": 1.8903387083486635e-06,
+          "std": 0.0013748958900035536,
+          "min": 0.03384381627151244,
+          "max": 0.03821863270718236
+        },
+        "C_retained": {
+          "n": 8,
+          "mean": 0.3379881719876819,
+          "variance": 0.000178986202569562,
+          "std": 0.01337857251613796,
+          "min": 0.321709446676421,
+          "max": 0.35919653509251415
+        }
+      },
+      "artillery-305": {
+        "cases": 8,
+        "B": {
+          "stopped": 8,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 8,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 0,
+          "penetrated": 8
+        },
+        "B_retained": {
+          "n": 8,
+          "mean": 0.03444349692742812,
+          "variance": 3.0346697345305836e-06,
+          "std": 0.0017420303483379914,
+          "min": 0.032702646613495194,
+          "max": 0.038713641631303225
+        },
+        "C_retained": {
+          "n": 8,
+          "mean": 0.34503339433349695,
+          "variance": 0.00025451094340136717,
+          "std": 0.015953399117472337,
+          "min": 0.3217571350674413,
+          "max": 0.3604705659369175
+        }
+      },
+      "artillery-356": {
+        "cases": 8,
+        "B": {
+          "stopped": 8,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 8,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 0,
+          "penetrated": 8
+        },
+        "B_retained": {
+          "n": 8,
+          "mean": 0.03583007953230418,
+          "variance": 6.591767515220157e-06,
+          "std": 0.002567443770605338,
+          "min": 0.03423676706542949,
+          "max": 0.040738193431097705
+        },
+        "C_retained": {
+          "n": 8,
+          "mean": 0.3451406607539329,
+          "variance": 4.319017979960869e-05,
+          "std": 0.006571923599647876,
+          "min": 0.33671363786854813,
+          "max": 0.3578909251486455
+        }
+      },
+      "artillery-37": {
+        "cases": 7,
+        "B": {
+          "stopped": 7,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 7,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 2,
+          "penetrated": 5
+        },
+        "B_retained": {
+          "n": 7,
+          "mean": 0.02896821296847995,
+          "variance": 7.737663537357777e-07,
+          "std": 0.0008796399000362465,
+          "min": 0.027427291420104017,
+          "max": 0.030011193541933615
+        },
+        "C_retained": {
+          "n": 7,
+          "mean": 0.3300825864519187,
+          "variance": 0.00014190804794889295,
+          "std": 0.011912516440655725,
+          "min": 0.30976260015478907,
+          "max": 0.3464472290895372
+        }
+      },
+      "artillery-380": {
+        "cases": 8,
+        "B": {
+          "stopped": 8,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 8,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 0,
+          "penetrated": 8
+        },
+        "B_retained": {
+          "n": 8,
+          "mean": 0.03503550322930845,
+          "variance": 2.2511349495191833e-06,
+          "std": 0.0015003782688106301,
+          "min": 0.03429583432269008,
+          "max": 0.03900065675189338
+        },
+        "C_retained": {
+          "n": 8,
+          "mean": 0.34636209715636135,
+          "variance": 0.00016825329006847859,
+          "std": 0.012971248593272684,
+          "min": 0.3198661343812873,
+          "max": 0.3631676066546916
+        }
+      },
+      "artillery-406": {
+        "cases": 8,
+        "B": {
+          "stopped": 8,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 8,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 0,
+          "penetrated": 8
+        },
+        "B_retained": {
+          "n": 8,
+          "mean": 0.03970233879718542,
+          "variance": 3.2117659259751605e-05,
+          "std": 0.005667244415035548,
+          "min": 0.03450754865307325,
+          "max": 0.04978399025114978
+        },
+        "C_retained": {
+          "n": 8,
+          "mean": 0.3567261541674468,
+          "variance": 0.00016732362466788874,
+          "std": 0.012935363337297053,
+          "min": 0.337351592444881,
+          "max": 0.37894579755259766
+        }
+      },
+      "artillery-460": {
+        "cases": 8,
+        "B": {
+          "stopped": 8,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 8,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 0,
+          "penetrated": 8
+        },
+        "B_retained": {
+          "n": 8,
+          "mean": 0.04012310383865233,
+          "variance": 2.100500523420545e-05,
+          "std": 0.0045831217782430185,
+          "min": 0.034482326851051924,
+          "max": 0.047153172957014614
+        },
+        "C_retained": {
+          "n": 8,
+          "mean": 0.3478455694375898,
+          "variance": 0.00017173173515457163,
+          "std": 0.013104645556235835,
+          "min": 0.3225369377795022,
+          "max": 0.3669120099547869
+        }
+      },
+      "artillery-57": {
+        "cases": 8,
+        "B": {
+          "stopped": 8,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 8,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 0,
+          "penetrated": 8
+        },
+        "B_retained": {
+          "n": 8,
+          "mean": 0.03157887746304602,
+          "variance": 5.173937105172857e-07,
+          "std": 0.0007193008484057875,
+          "min": 0.03038093212470021,
+          "max": 0.03253506554652628
+        },
+        "C_retained": {
+          "n": 8,
+          "mean": 0.34477837298546865,
+          "variance": 0.00015255469081372898,
+          "std": 0.012351303203052258,
+          "min": 0.3216996552038474,
+          "max": 0.36296762427945806
+        }
+      },
+      "artillery-600": {
+        "cases": 8,
+        "B": {
+          "stopped": 8,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 8,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 3,
+          "penetrated": 5
+        },
+        "B_retained": {
+          "n": 8,
+          "mean": 0.028698763300679605,
+          "variance": 7.074993667170384e-07,
+          "std": 0.0008411298156153059,
+          "min": 0.027652055765198424,
+          "max": 0.030059686892786056
+        },
+        "C_retained": {
+          "n": 8,
+          "mean": 0.3374748772315694,
+          "variance": 4.1363291514663886e-05,
+          "std": 0.006431429974326385,
+          "min": 0.328610832581626,
+          "max": 0.344620589529903
+        }
+      },
+      "artillery-75": {
+        "cases": 8,
+        "B": {
+          "stopped": 8,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 8,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 4,
+          "penetrated": 4
+        },
+        "B_retained": {
+          "n": 8,
+          "mean": 0.02763759968042297,
+          "variance": 1.4148307004698606e-05,
+          "std": 0.003761423534341567,
+          "min": 0.02186747287602852,
+          "max": 0.03203680445393872
+        },
+        "C_retained": {
+          "n": 8,
+          "mean": 0.3379091467361009,
+          "variance": 7.640129904409124e-05,
+          "std": 0.00874078366304139,
+          "min": 0.32411229374234835,
+          "max": 0.35365765040369906
+        }
+      },
+      "artillery-76": {
+        "cases": 8,
+        "B": {
+          "stopped": 8,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 8,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 0,
+          "penetrated": 8
+        },
+        "B_retained": {
+          "n": 8,
+          "mean": 0.030937174156823198,
+          "variance": 8.303306603906495e-07,
+          "std": 0.0009112248133093443,
+          "min": 0.029707391434245518,
+          "max": 0.0323101819946714
+        },
+        "C_retained": {
+          "n": 8,
+          "mean": 0.3498568925901579,
+          "variance": 0.00010655042209097376,
+          "std": 0.010322326389480899,
+          "min": 0.33794359934582524,
+          "max": 0.36776754319124777
+        }
+      },
+      "artillery-800": {
+        "cases": 8,
+        "B": {
+          "stopped": 8,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 8,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 0,
+          "penetrated": 8
+        },
+        "B_retained": {
+          "n": 8,
+          "mean": 0.03870393862446036,
+          "variance": 2.56160692827561e-05,
+          "std": 0.005061231992584029,
+          "min": 0.0345031852346766,
+          "max": 0.05063872881714597
+        },
+        "C_retained": {
+          "n": 8,
+          "mean": 0.3468007517645805,
+          "variance": 0.000141013791568638,
+          "std": 0.011874922802639097,
+          "min": 0.3275954043331777,
+          "max": 0.3663637239856288
+        }
+      },
+      "artillery-85": {
+        "cases": 8,
+        "B": {
+          "stopped": 8,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 8,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 0,
+          "penetrated": 8
+        },
+        "B_retained": {
+          "n": 8,
+          "mean": 0.03442577390499075,
+          "variance": 7.829860685136143e-06,
+          "std": 0.0027981888222806096,
+          "min": 0.032142405794878884,
+          "max": 0.04080897081898131
+        },
+        "C_retained": {
+          "n": 8,
+          "mean": 0.34972160872513147,
+          "variance": 0.00015296456409989595,
+          "std": 0.012367884382540772,
+          "min": 0.3360772425659438,
+          "max": 0.37332447662119855
+        }
+      },
+      "artillery-88": {
+        "cases": 8,
+        "B": {
+          "stopped": 8,
+          "degraded": 0,
+          "penetrated": 0
+        },
+        "C": {
+          "stopped": 0,
+          "degraded": 8,
+          "penetrated": 0
+        },
+        "A_pressure_equilibrium": {
+          "stopped": 0,
+          "degraded": 0,
+          "penetrated": 8
+        },
+        "B_retained": {
+          "n": 8,
+          "mean": 0.033807119835102886,
+          "variance": 4.809616973747466e-06,
+          "std": 0.0021930838957384797,
+          "min": 0.031141298495606515,
+          "max": 0.03901404867891344
+        },
+        "C_retained": {
+          "n": 8,
+          "mean": 0.34789654728399033,
+          "variance": 8.563424786334736e-05,
+          "std": 0.009253877450201476,
+          "min": 0.33378803035482585,
+          "max": 0.35972022777228274
+        }
+      }
+    }
+  },
+  "zero_audit": {
+    "firearms": {
+      "coherence": 0,
+      "velocity": 0,
+      "threat": 0,
+      "min_coherence": 0.0557280900008412,
+      "elapsed_s": 92.78701782226562,
+      "C_states": {
+        "held_as_built": 500,
+        "inherent": 0,
+        "open_defect": 0,
+        "correction_trials": 0
+      }
+    },
+    "artillery": {
+      "coherence": 0,
+      "velocity": 0,
+      "threat": 0,
+      "min_coherence": 0.0557280900008412,
+      "elapsed_s": 36.90459442138672,
+      "cases": 199,
+      "C_states": {
+        "held_as_built": 199,
+        "inherent": 0,
+        "open_defect": 0,
+        "correction_trials": 0
+      }
+    },
+    "aegis_baselines_fresh": {
+      "coherence": 0,
+      "stored_energy": 0,
+      "burn_output": 0,
+      "min_coherence": 0.0557280900008412,
+      "elapsed_s": 8.700427293777466,
+      "note": "zero audit covers only the fresh baseline runs in this script; the catalogue re-grade reads the combination test's registers, whose own audit stands in its report (0 zeros)."
+    },
+    "combination_registers_reused": "the fusion catalogue re-grade reads the combination test's registers; that test's zero audit stands at 0 zeros over 10,624 runs (its REPORT.md)."
+  }
+}

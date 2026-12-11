@@ -1,0 +1,69 @@
+A destructive_interference done [13s]
+A dynamic_equilibrium done [32s]
+A pressure_equilibrium done [51s]
+A wave_field_nodes done [78s]
+B done [109s]
+C done: held 500, inherent 0, open 0, trials 0 [139s]
+{
+  "family": "firearms",
+  "drive": 8.0,
+  "threshold": 0.5618,
+  "cases": 500,
+  "A": {
+    "destructive_interference": {
+      "stopped": 287,
+      "degraded": 167,
+      "penetrated": 46,
+      "mean_retained_threat": 0.419709487028094
+    },
+    "dynamic_equilibrium": {
+      "stopped": 0,
+      "degraded": 500,
+      "penetrated": 0,
+      "mean_retained_threat": 0.34577114953688254
+    },
+    "pressure_equilibrium": {
+      "stopped": 392,
+      "degraded": 60,
+      "penetrated": 48,
+      "mean_retained_threat": 0.10716669884893887
+    },
+    "wave_field_nodes": {
+      "stopped": 103,
+      "degraded": 305,
+      "penetrated": 92,
+      "mean_retained_threat": 0.5488484314290777
+    }
+  },
+  "B": {
+    "stopped": 500,
+    "degraded": 0,
+    "penetrated": 0,
+    "mean_retained_threat": 0.011423643108753117
+  },
+  "C": {
+    "stopped": 337,
+    "degraded": 163,
+    "penetrated": 0,
+    "mean_retained_threat": 0.2211623304685162
+  },
+  "C_initial_matched": {
+    "stopped": 337,
+    "degraded": 163,
+    "penetrated": 0,
+    "mean_retained_threat": 0.2211623304685162
+  },
+  "C_states": {
+    "held_as_built": 500,
+    "inherent": 0,
+    "open_defect": 0,
+    "correction_trials": 0
+  },
+  "zero_audit": {
+    "coherence": 0,
+    "velocity": 0,
+    "threat": 0,
+    "min_coherence": 0.0557280900008412
+  },
+  "elapsed_s": 139.82993364334106
+}

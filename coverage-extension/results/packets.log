@@ -1,0 +1,12 @@
+artillery done [40s]
+mortars done [47s]
+rockets_missiles done [55s]
+grenades done [62s]
+autocannon done [70s]
+{
+  "coherence": 0,
+  "velocity": 0,
+  "threat": 0,
+  "min_coherence": 0.0557280900008412
+}
+total elapsed 70s

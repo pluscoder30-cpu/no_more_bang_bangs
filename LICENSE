@@ -4,7 +4,7 @@
 
 **Copyright (c) 1998-2026 Christopher David Ayotte (born October 14th, 1998) — Soul Code [425, 434, 266, 775]. All rights reserved. Copyrighted with the Field of the Universe.**
 
-**This copy of this Agreement accompanies PHI STILLPOINT.** In this copy, the Work identified in Sections 1, 2.1, and 21 expressly includes PHI STILLPOINT created on 10 December 2026 and described in Section 21.1, alongside the Work identified in the original release of this Agreement.
+**This copy of this Agreement accompanies AEGIS STILLPOINT NULLIFICATION.** In this copy, the Work identified in Sections 1, 2.1, and 21 expressly includes AEGIS STILLPOINT NULLIFICATION created on 10 December 2026 and described in Section 21.1, alongside the Work identified in the original release of this Agreement.
 
 ---
 
@@ -29,7 +29,7 @@ This License Agreement ("Agreement") governs the use, reproduction, modification
 - The **Compression Method** and all related algorithms;
 - All **research papers, philosophical reframings, historical corrections, and geometric models** 
 - All **files, devices, diagrams, everything obtaining to these zip folders phi-the-world-rebuilt.zip, THE_FIELD_CANON.zip** authored by the Licensor.
-- The **PHI STILLPOINT** — the **field firearms shield** created by the Licensor on **10 December 2026**, in which a projectile's coherence as a directed packet is taken below the level at which it can arrive as one: the **four candidate methods** (destructive interference, dynamic equilibrium, pressure equilibrium, and wave-field nodes, each implemented in the Licensor's field physics and tested against the others), the **field engine** (the packet stepper — the Eq 1 carrier recursion and the Eq 2 emergence gate carried to a projectile packet), the **scenario catalogue** (the 500 firearms scenarios — named cartridges at their published muzzle figures and parameterised variants), the **ballistic standards census** (the real-world ballistic-protection standards converted into testable conditions in the Licensor's physics), the **test batteries** (one battery per convertible standard, with their per-test records), the **shield daemon** (the deliverable program), and the **findings record** (the method comparison, the static-versus-field readouts, and the papers) — every part of PHI STILLPOINT is part of the Work;
+- The **AEGIS STILLPOINT NULLIFICATION** — the **combined shield system** created by the Licensor on **10 December 2026**, in which the two shields of the family, **PHI AEGIS™** (the fusion shield) and **PHI STILLPOINT™** (the firearms shield), are composed into one field: the **combination engines** (both shields' method sets composed in one shield under one gate, in the plain composition and in the nullification form — the matched dynamic waveform with its correction loop), the **combination test** (the two shields measured alone and composed across both threat corpora — 500 firearms cases and 500 fusion cases — with its per-case records), the **coverage extension** (the threat classes the parent records did not carry, built on stated reference parameters and, for plasma weapons, declared design parameters: fission weapons and primaries, a bomb as one case, chemical and conventional explosive bombs, artillery covered whole across its 25 calibre classes, mortars, rockets and missiles, grenades, autocannon, and plasma weapons), the **converted corporate batteries** (the corporate batteries of both parent shields converted to the combination and run in the STATIC | MOTION | THE DIFFERENCE form, each battery carrying its WHAT THE STATIC HID finding), and the **energy-weapons batteries** (the directed-energy standards converted into batteries against the combination, with the shield's written answers) — every part of AEGIS STILLPOINT NULLIFICATION is part of the Work;
 
 The Licensor holds **full copyright and intellectual property rights** to the Work. This Agreement is intended to:
 
@@ -65,7 +65,7 @@ verified status of the Work.
 
 ## 2. DEFINITIONS
 
-**2.1 "Work"** means all copyrightable material, code, algorithms, mathematical formulations, writings, and geometric descriptions authored by the Licensor and identified as subject to this Agreement. The Work expressly includes PHI STILLPOINT identified in Sections 1 and 21.1 — the four candidate methods in the Licensor's field physics, the field engine and the shield daemon, the scenario catalogue, the ballistic standards census, the test batteries and their records, and the findings record — as contained in the project in which this copy of this Agreement appears.
+**2.1 "Work"** means all copyrightable material, code, algorithms, mathematical formulations, writings, and geometric descriptions authored by the Licensor and identified as subject to this Agreement. The Work expressly includes AEGIS STILLPOINT NULLIFICATION identified in Sections 1 and 21.1 — the combination engines, the combination test, the coverage extension, the converted corporate batteries, and the energy-weapons batteries — as contained in the project in which this copy of this Agreement appears.
 
 **2.2 "Natural Person"** means an individual human being, acting in a personal, non‑commercial capacity.
 
@@ -606,7 +606,7 @@ By using, copying, modifying, or distributing the Work, the user irrevocably acc
 The "Work" as defined in Section 1, and every term, grant, restriction, obligation,
 and protection of this Agreement, applies with full force to **the entire contents of
 the Licensor's public repository** published at `github.com/pluscoder30-cpu/Living-Phi-Physics`
-(and any successor or mirror repository, and any fork thereof), and with equal force to **the entire PHI STILLPOINT project** — the project in which this copy of this Agreement appears as its `LICENSE` file, containing PHI STILLPOINT identified in Sections 1 and 2.1 of this Agreement (and any successor or mirror of that project, and any copy thereof) — including but not limited to:
+(and any successor or mirror repository, and any fork thereof), and with equal force to **the entire AEGIS STILLPOINT NULLIFICATION project** — the project in which this copy of this Agreement appears as its `LICENSE` file, containing AEGIS STILLPOINT NULLIFICATION identified in Sections 1 and 2.1 of this Agreement (and any successor or mirror of that project, and any copy thereof) — including but not limited to:
 
 - **Every file, directory, subdirectory, and archive** in the repository, at every depth,
   whether presently existing or added in the future, including the compressed archive
@@ -692,7 +692,7 @@ the Licensor's public repository** published at `github.com/pluscoder30-cpu/Livi
 - **All future additions** — any file, document, claim, code, or material added to the
   repository at any future time is automatically and immediately part of the Work and
   subject to this Agreement, without any further action by the Licensor.
-- **PHI STILLPOINT** — every file of the PHI STILLPOINT project is part of the Work, including but not limited to: **the engine and methods** (`src/` — the field physics core, the packet engine, the four candidate methods, the catalogue generator, the batch runner, the batteries and their runner, and the shield daemon), **the catalogue** (`data/` — the 500 firearms scenarios), **the research** (`research/` — the ballistic standards census, the conversion of the four methods into the Licensor's physics, and the catalogue notes), **the results** (`results/` — the 500-case runs under both thresholds, the battery records, and the reports), **the papers** (`papers/` — the static-flaw findings paper), **the tests** (`tests/`), and **the project's front door** (`README.md`, `PLAN.md`, and this `LICENSE`);
+- **AEGIS STILLPOINT NULLIFICATION** — every file of the AEGIS STILLPOINT NULLIFICATION project is part of the Work, including but not limited to: **the combination engines** (`src/` — the firearms composition runner and the fusion composition runner), **the combination test** (`REPORT.md` and `results/` — the test's report and its full results register, summaries, and failures register), **the coverage extension** (`coverage-extension/` — its report, its case builders, its runners, and its results), **the converted corporate batteries** (`corporate-batteries/` — its report, its runners, and its results), **the energy-weapons batteries** (`energy-weapons/` — its report, the shield's written answers, its runners, and its results), and **the project's front door** (`README.md` and this `LICENSE`);
 
 **21.2 The LICENSE document itself.**
 
