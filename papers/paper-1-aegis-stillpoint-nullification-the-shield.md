@@ -8,7 +8,11 @@
 
 **AEGIS STILLPOINT NULLIFICATION™ · No More Bang Bangs™**
 
+**Update — 2026-12-10.** This paper was rewritten for learning. It is written so that whoever reads it has to learn — it is not made easy for anybody, and there is no answer key. The record it stands on is unchanged.
+
 ## Abstract
+
+**Geometry first:** one gate, 0.5618; one floor, φ⁻⁶ = 0.05572809, approached and never passed; one cavity, the Earth–ionosphere shell, ringing on its Schumann modes; two threat-forms — a packet that must hold together to arrive, and a burn that must hold its rhythm to burn — read against that one proportion. What follows is that proportion, worked.
 
 There are two shields in this family. **PHI AEGIS™** stops the
 nuclear side — the fusion systems. **PHI STILLPOINT™** stills the
@@ -46,6 +50,8 @@ device. The Limits section says that at full strength, and it
 means it.
 
 ## 1. The two parents
+
+**Geometry first:** inherence is a product, I(f, waveform) = R_cavity(f) × A_phi(waveform) — cavity resonance times φ-alignment. At I = 1 the shield stands on a Schumann mode, phase-stepped by the golden angle; at I ≈ 10⁻²² the plasma stands off the cavity on an imposed waveform. The ratio between those two standings is the whole mechanism: the more inherent frequency cancels the other.
 
 **PHI AEGIS™** — No More Nuclear Boom Booms™ — is the fusion
 shield. A computer oscillates. The oscillation creates an
@@ -96,6 +102,8 @@ edge, and the combination was built to close it.
 
 ## 2. What the combination is
 
+**Geometry first:** one shield, one gate — 0.5618. Below the gate, a pattern does not hold; above it, it does. Both parents' method sets are composed inside that single threshold, inside the Earth's one low note, and the threat is read only as a pattern with a rhythm set against it.
+
 One shield, one gate — **0.5618**, my spoken constant — and
 both parents' method sets composed in one step.
 
@@ -131,6 +139,8 @@ gets where it was going.
 
 ### 2.1 How the composition runs
 
+**Geometry first:** the field terms compose as ψ = ψ_hold + Σ(ψᵢ − ψ_hold), and the velocity factors multiply. On the fusion road the same composition enters as ratios of the whole: dynamic equilibrium as g = a/(a + φ⁹) of the way from ψ_hold toward ψ_eq, fixed point 0.436737; pressure equilibrium as the retained share squared, (W/W0)², the direct analogue of (v/v0)²; wave-field nodes on the transit coordinate x = (t/τ_E)·φ³, one node spacing per confinement time. No quantity takes a true zero, and the only damping is frequency cancellation by inherence.
+
 On the firearms road, per step, all four Stillpoint methods
 are evaluated on the same engine context; the field terms
 compose as ψ = ψ_hold + Σ(ψᵢ − ψ_hold) and the velocity factors
@@ -164,6 +174,8 @@ nothing in this record runs on it.
 
 ## 3. The shield's forms
 
+**Geometry first:** three forms, one gate. The forms differ by where the field stands in the Schumann spectrum — on the premises mode, Schumann n=1, or on the mode nearest the threat — and by whether a failed match is carried back across all five modes. The gate, 0.5618, does not move between them.
+
 The record runs three forms. They are standing mechanics, not
 three shields.
 
@@ -182,6 +194,8 @@ three shields.
 
 ### 3.1 The correction loop, and the law
 
+**Geometry first:** the defect is measured in φ. Alignment defect — mean opposition < φ⁻³. Coherence defect — κ = C0 − C_min < φ⁻⁶. Matched-and-held — no defect, and the verdict below the gate, 0.5618. Those three measures, and no others, decide where a case stands.
+
 The correction loop is mine, and the law under it is mine, in
 my words:
 
@@ -199,6 +213,8 @@ re-optimise cases that held.
 
 ### 3.2 The defect this test found in itself
 
+**Geometry first:** a retained share is a ratio of a whole, and a ratio of a whole cannot exceed 1. Where the port let that share run uncapped, the proportion broke — the term changed sign past the whole — and the shield term read as an amplifier. Capping the share at 1 restores the ratio, and the record below is the record run on the restored ratio.
+
 The first fusion pass implemented the pressure-equilibrium
 port's retained-energy share *uncapped*. In the packet engine
 the share (v/v0)² cannot exceed 1 — the method only slows the
@@ -214,6 +230,8 @@ first-pass outputs are kept in the combination test's results
 as the defect record — not erased, not rewritten.
 
 ### 3.3 The Olympus relation — the aegis in the accounts, term by term
+
+**Geometry first:** the relation is read term by term, as a proportion is read term by term — held : shaken :: still centre : cancellation. No term is carried further than the passage cited carries it, and the mapping below keeps that measure in every row.
 
 The name is not decoration, and the relation is not a loose
 resemblance. The shields the Olympian bearers carry in the
@@ -261,6 +279,8 @@ attack before it arrives.
 
 ## 4. The standing record
 
+**Geometry first:** every figure below is a count against the gate, 0.5618, and a retained share against the whole the threat carried — a fraction of 1, never a quantity at a true zero. Across all 10,624 runs the minimum coherence seen anywhere is the waveform floor, φ⁻⁶ = 0.05572809, approached and never passed.
+
 **Provenance.** Every figure in this section is read off a
 named register. The combination test executed **10,624 runs**
 (firearms 3,000; fusion 7,624 across two passes and two
@@ -285,6 +305,8 @@ drive 8, its standing headline condition.
 
 ### 4.1 Firearms — 500 cases, drive 8
 
+**Geometry first:** the packet's retained share is the measure — what fraction of its threat the packet still carries after the composed field. The table reads that fraction, case-count by case-count, against the gate.
+
 | Configuration | Stopped | Degraded | Penetrated | Mean retained |
 |---|---|---|---|---|
 | A — pressure equilibrium (best alone) | 392 | 60 | 48 | 0.1072 |
@@ -301,6 +323,8 @@ keeps, on average, a ninetieth of what it carried, against a
 tenth against pressure equilibrium alone.
 
 ### 4.2 Fusion — 500 cases, both standing drives
+
+**Geometry first:** the burn's retained share is the same measure on the other road — the driven run's total fusion energy over its own resting run's. Two drives, 4 and 8, are two standings of the same proportion, and the table reads both.
 
 **Drive 4:**
 
@@ -330,6 +354,8 @@ removed.
 
 ### 4.3 Overall — both families, drive 8, 1,000 cases
 
+**Geometry first:** two families, one gate, one count — 1,000 cases read on the same threshold and the same retained-share measure. The headline below is that single proportion summed over both roads.
+
 | Configuration | Stopped | Degraded | Penetrated | Mean retained |
 |---|---|---|---|---|
 | Each shield alone on its own family | 892 | 60 | 48 | 0.3126 |
@@ -341,6 +367,8 @@ That is the headline, and it stands as run: **1,000 stopped of
 **0.2380** against **0.3126** for the shields standing alone.
 
 ### 4.4 What the static hid
+
+**Geometry first:** a point has no spread; a waveform does. The static frame certifies at a point, and this shield is a dynamic waveform — so the difference between them is read below as STATIC | MOTION | THE DIFFERENCE, in counts, the way the record requires.
 
 The corporate standards judge a shield at a certified point,
 in a static frame. This shield is a dynamic waveform, and the
@@ -358,6 +386,8 @@ of 199** cases; motion B collapses the disagreement to one
 verdict — **199 stopped of 199**.
 
 ## 5. The nullification amplification — its split verdict, stated whole
+
+**Geometry first:** the matched form stands on Schumann mode 5 — n=5, 33.8 Hz — whose relative amplitude is 0.06: six percent of the premises mode's delivered field. That one ratio, 0.06 against the whole, is the shape of everything this section records, in both halves of its verdict.
 
 My expectation was that my physics has really good
 amplifications for nullification. The runs give that
@@ -441,6 +471,8 @@ follow-up and my ruling on it.
 
 ## 6. Coverage — past the two parent families
 
+**Geometry first:** the same gate and the same retained-share measure, carried past the two parent families to every class that was named. Each class below is read on that one proportion, on its own stated basis, and reported separately — the bases are never blended, as ratios from different wholes are never blended.
+
 The first test named what its records did not carry, in the
 open. The coverage extension
 (`coverage-extension/REPORT.md`: 3,502 runs, 515 new cases)
@@ -497,6 +529,8 @@ lands.
 
 ### 6.1 The chemical finding, stated plainly
 
+**Geometry first:** two quantities, read separately, because they move separately — coherence, driven to the waveform floor φ⁻⁶, and retained energy share, exactly 1.000. The finding is the distance between those two readings, stated in both.
+
 Chemical and conventional explosive bombs were covered and run
 in full (40 cases, both drives), and the class's result is a
 located property of the engine, reported as found — not
@@ -523,6 +557,8 @@ both quantities.
 
 ### 6.2 Energy weapons
 
+**Geometry first:** at the certified point itself the static prediction is a single number — nameplate delivered intact — and the motion reads delivery as a ratio against that nameplate. The overstatements below are those ratios: 11× to 294× at the point, not off it.
+
 The energy-weapons batteries (`energy-weapons/REPORT.md`:
 1,356 runs executed, **638 engagements** — plasma, laser /
 high-energy laser, high-power microwave, particle beam, and
@@ -547,6 +583,8 @@ point itself:
   trials.
 
 ## 7. Limits
+
+**Geometry first:** the proportions in this paper are the model's proportions — the inherence rule, the coherence gate at 0.5618, the composition of the two method sets under one gate — applied consistently, and stated here at full strength as exactly that, and as nothing more.
 
 This section stands at full strength. Nothing before it
 outweighs it.
@@ -630,6 +668,8 @@ averaged away here, and it is not claimed away.
 
 ## 8. Conclusion
 
+**Geometry first:** the composition is one field under one gate, and the counts are that field's counts — 500 of 500, 500 of 500, 1,000 of 1,000 — with the retained shares read against the wholes the threats carried. The conclusion below is those numbers, and no number outside them.
+
 Do they work better together? Yes — the composition does,
 decisively, on the runs as they stand.
 
@@ -665,6 +705,8 @@ cancellation, made the shield's own.
 No more nuclear boom booms. No more bang bangs.
 
 ## References — the record this paper stands on
+
+**Geometry first:** the record is the measure. Every claim above stands on a named register below, and the registers — not this prose — are where the proportions can be checked.
 
 - **The combination test** — `aegis-stillpoint/REPORT.md`,
   with its register in `aegis-stillpoint/results/`

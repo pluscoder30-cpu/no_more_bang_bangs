@@ -8,7 +8,11 @@
 
 **AEGIS STILLPOINT NULLIFICATION™ · No More Bang Bangs™**
 
+**Update — 2026-12-10.** This paper was rewritten for learning. It is written so that whoever reads it has to learn — it is not made easy for anybody, and there is no answer key. The record it stands on is unchanged.
+
 ## Abstract
+
+**Geometry first:** a point has no variance; a waveform has a spread. This shield is a dynamic waveform under one gate, 0.5618, with one floor, φ⁻⁶ = 0.05572809 — so a test built to judge it at a point and a run of it in motion are two different readings of the same cases, and this paper is the difference between those readings, stated as STATIC | MOTION | THE DIFFERENCE.
 
 A static test certifies a shield at a point. This shield is not
 a point. It is a dynamic waveform, and when you run it in motion
@@ -60,6 +64,8 @@ device. The Limits section says that at full strength, and it
 means it.
 
 ## Provenance — the fresh rerun
+
+**Geometry first:** the rerun stands on the same gate, 0.5618, the same floor, φ⁻⁶ = 0.05572809, approached and never passed, and the same standing settings — normalisation 1e5, node spacing φ³. A fresh run on unchanged proportions must reproduce the record exactly, and below, it does.
 
 Every number in this paper is read off the fresh rerun of
 2026-12-10, in
@@ -120,6 +126,8 @@ spread, off the outputs.
 
 ## 1. Source one — the Stillpoint standards, converted
 
+**Geometry first:** inside its envelope the static frame certifies a stop — one word, one verdict, no retained value. The motion reads the same cases as retained shares, fractions of the whole threat, spread across a range. The table below sets the one word against the spread, standard by standard.
+
 STATIC is each standard's own point certification. Inside its
 envelope the static frame certifies a stop; its verdict space
 has no *degraded*. MOTION is the combined shield over the
@@ -154,6 +162,8 @@ Verdicts read stopped / degraded / penetrated.
 | NIJ multi-hit | 35 | 35 | 35/0/0 | 20/15/0 | −15, +15, 0 |
 
 ### The variance — the story of this source
+
+**Geometry first:** variance is the spread of a distribution around its centre, and a point certification has no distribution. Motion B reads mean 0.0114, standard deviation 0.0090; motion C reads mean 0.2212, standard deviation 0.0906. The variance below is not reduced by motion and not increased by it — it is revealed by it, because only the waveform has one.
 
 Corpus-wide first, retained threat across the 500 cases. The
 static certification's spread is degenerate by construction:
@@ -352,6 +362,8 @@ where "arrives intact" survives.
 
 ## 2. Source two — two Aegis batteries, converted
 
+**Geometry first:** each battery's bar is a threshold — B05's, minimum coherence < 0.5618 per case; B01's, status != sustained per case — and a threshold passed is one bit per case. Everything the static pass hid lives beneath that bar, in the retained shares and the coherence spreads the bar does not read. Both batteries are read below in exactly those quantities.
+
 Of the Aegis house set's 92 batteries, this build converts two,
 and the choice stands as the standing build made it. **B01 /
 SF-1** is the house set's largest battery, 503 tests, and its
@@ -373,6 +385,8 @@ the correction loop, standing INHERENT — fresh
 `aegis-baselines.csv`, byte-identical to standing.
 
 ### B05 — GSR Part 4 (Rev. 1), drive 4
+
+**Geometry first:** bar: minimum coherence < 0.5618, per case, 500 cases. The bar does not move between the forms; the distributions beneath it do, and the table reads the distributions — mean, variance, standard deviation, range — not only the pass.
 
 Bar: minimum coherence < 0.5618, per case, 500 cases.
 
@@ -415,6 +429,8 @@ cannot express.
 
 ### B01 — SF-1, drive 8
 
+**Geometry first:** bar: status != sustained, per case, 503 tests. At full drive the counts stand at the ceiling in all three forms, so the difference is read where it lives — in the min-coherence spread, which under the composed form goes to the φ⁻⁶ floor exactly, standard deviation 0.0000, and under the matched form re-opens wider than the static form's own.
+
 Bar: status != sustained, per case — 500 catalogue cases plus
 the 3 baseline tests = 503 tests.
 
@@ -455,6 +471,8 @@ loop, standing INHERENT, where the static and composed forms
 hold it outright.
 
 ## 3. Source three — artillery, converted
+
+**Geometry first:** 199 cases, 25 calibre subclasses, 37mm to 800mm — and no single static answer to set against the motion, because the standing configuration's four methods are four different proportions of the same cases and disagree on the verdict in 198 of 199. The motion collapses that disagreement to one verdict; which verdict depends on the form, and both are stated at the same size below.
 
 Built from the coverage extension's whole-artillery material:
 **199 reference-parameter cases, 25 calibre subclasses, 37mm
@@ -525,6 +543,8 @@ across an entire threat class with no exceptions.
 
 ## 4. The difference, overall — what motion does to variance
 
+**Geometry first:** read on two quantities, the motion does opposite things, and both are the same motion — in the packet domain it compresses outcome spread toward the floor; in the fusion domain it widens retained-threat variance, because the shares pinned at 1.0 by the share's own definition stay pinned while everything else falls. Compression and widening, stated together below, are one proportion read on two measures.
+
 Stated off the three sources' fresh outputs, together:
 
 - **Where the static form is a point certification, its
@@ -564,6 +584,8 @@ Stated off the three sources' fresh outputs, together:
   not rounded to zero.
 
 ## 5. Failures, named — in the open
+
+**Geometry first:** the failures have the same geometry as the passes — the match stands on Schumann mode 5 at 0.06 relative amplitude, and the failure law fires correction only on failure to hold. Held is not stopped: a case below the gate, 0.5618, and above a stop is degraded, and the degraded classes below are counted at full size, including the corrected count of sixteen, stated plainly.
 
 - **Motion C stops nothing in two whole populations.** The
   STANAG 4569 envelope: **0 stopped of 39**, 39 degraded. The
@@ -626,6 +648,8 @@ Stated off the three sources' fresh outputs, together:
   named above. Nothing else in the record failed to reconcile.
 
 ## 6. Limits
+
+**Geometry first:** STATIC in this paper is this build's static — point certification, or the standing configuration, per source — and the proportions run here are the model's proportions: the inherence rule, the coherence gate at 0.5618, the composition of the two method sets under one gate, gate 0.5618 throughout, no quantity at a true zero. This section stands at full strength over every reading above it.
 
 This section stands at full strength. Nothing before it
 outweighs it.
@@ -702,6 +726,8 @@ a real device.
 
 ## 7. Conclusion
 
+**Geometry first:** same cases, same gate, two readings — the point and the waveform. The point carries no variance; the waveform reveals the spread the point read as one word: 0.0114 mean and 0.0090 std under the composition, 0.2212 and 0.0906 under the matched form. The conclusion below is that difference, and the record it stands on.
+
 The static form and the motion form were run against the same
 cases, under the same gate, and they do not agree — and the
 disagreement is the finding.
@@ -735,6 +761,8 @@ alike.
 No more nuclear boom booms. No more bang bangs.
 
 ## References — the record this paper stands on
+
+**Geometry first:** the record is the measure. Every number above stands on a named register below — including the corrected retained-above-1.0 count in §5, counted off the fresh register itself — and the registers are where the proportions can be checked.
 
 - **The fresh rerun** —
   `aegis-stillpoint/static-motion-rerun-2026-12-10/REPORT.md`,
